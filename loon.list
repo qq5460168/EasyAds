@@ -1,6 +1,6 @@
 # Loon规则由GOODBYEADS生成
-# 更新时间(北京时间): 2026-11-29 08:59:36
-# 规则统计: 总计145590条 (IP:146 DOMAIN:0 SUFFIX:145444 KEYWORD:0)
+# 更新时间(北京时间): 2026-11-29 20:50:50
+# 规则统计: 总计145587条 (IP:146 DOMAIN:0 SUFFIX:145441 KEYWORD:0)
 
 # IP规则
 IP-CIDR,10.130.208.223,REJECT,no-resolve
@@ -6500,7 +6500,6 @@ DOMAIN-SUFFIX,HG321.CC,REJECT
 DOMAIN-SUFFIX,I9z.cn,REJECT
 DOMAIN-SUFFIX,IMTY.US,REJECT
 DOMAIN-SUFFIX,JK98.CC,REJECT
-DOMAIN-SUFFIX,Media.net,REJECT
 DOMAIN-SUFFIX,a-ads.com,REJECT
 DOMAIN-SUFFIX,a-api.skz.dev,REJECT
 DOMAIN-SUFFIX,a-counter.kiev.ua,REJECT
@@ -19108,7 +19107,6 @@ DOMAIN-SUFFIX,api.liumingye.cn,REJECT
 DOMAIN-SUFFIX,api.loadcrate.icu,REJECT
 DOMAIN-SUFFIX,api.luckyorange.com,REJECT
 DOMAIN-SUFFIX,api.mediation.amberweather.com,REJECT
-DOMAIN-SUFFIX,api.megvii.com,REJECT
 DOMAIN-SUFFIX,api.melonity.gg,REJECT
 DOMAIN-SUFFIX,api.metrike.com,REJECT
 DOMAIN-SUFFIX,api.miguvideo.com,REJECT
@@ -79943,6 +79941,7 @@ DOMAIN-SUFFIX,media.ignitium.com,REJECT
 DOMAIN-SUFFIX,media.jointreport-switch.com,REJECT
 DOMAIN-SUFFIX,media.leahy-ifp.com,REJECT
 DOMAIN-SUFFIX,media.mobpartner.mobi,REJECT
+DOMAIN-SUFFIX,media.net,REJECT
 DOMAIN-SUFFIX,media.netpositive.hu,REJECT
 DOMAIN-SUFFIX,media.netrefer.com,REJECT
 DOMAIN-SUFFIX,media.olmiweb.com,REJECT
@@ -92430,7 +92429,6 @@ DOMAIN-SUFFIX,passirdrowns.com,REJECT
 DOMAIN-SUFFIX,passivealexis.com,REJECT
 DOMAIN-SUFFIX,passivecollaboratefrontier.com,REJECT
 DOMAIN-SUFFIX,passport-log.youku.com,REJECT
-DOMAIN-SUFFIX,passport.kuaishou.com,REJECT
 DOMAIN-SUFFIX,passtechusa.com,REJECT
 DOMAIN-SUFFIX,passwordrecovery.cn,REJECT
 DOMAIN-SUFFIX,passwordslayoutvest.com,REJECT
@@ -126486,7 +126484,6 @@ DOMAIN-SUFFIX,tracot.com,REJECT
 DOMAIN-SUFFIX,tractorspeiled.cyou,REJECT
 DOMAIN-SUFFIX,tracyspb.com,REJECT
 DOMAIN-SUFFIX,tradbypass.com,REJECT
-DOMAIN-SUFFIX,trade.taobao.com,REJECT
 DOMAIN-SUFFIX,tradeadexchange.com,REJECT
 DOMAIN-SUFFIX,tradeccl.com,REJECT
 DOMAIN-SUFFIX,tradertimerz.media,REJECT

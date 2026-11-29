@@ -1,6 +1,6 @@
 # EasyAds 纯域名列表
-# 生成时间: 2026-11-29 08:59:36（北京时间）
-# 共 145587 个域名
+# 生成时间: 2026-11-29 20:50:50（北京时间）
+# 共 145584 个域名
 
 0.myikas.com
 0.net.easyjet.com
@@ -19097,7 +19097,6 @@ api.liumingye.cn
 api.loadcrate.icu
 api.luckyorange.com
 api.mediation.amberweather.com
-api.megvii.com
 api.melonity.gg
 api.metrike.com
 api.miguvideo.com
@@ -92426,7 +92425,6 @@ passirdrowns.com
 passivealexis.com
 passivecollaboratefrontier.com
 passport-log.youku.com
-passport.kuaishou.com
 passtechusa.com
 passwordrecovery.cn
 passwordslayoutvest.com
@@ -126481,7 +126479,6 @@ tracot.com
 tractorspeiled.cyou
 tracyspb.com
 tradbypass.com
-trade.taobao.com
 tradeadexchange.com
 tradeccl.com
 tradertimerz.media

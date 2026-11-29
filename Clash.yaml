@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-11-29 08:59:37（北京时间）
-# 规则总数: 145645
+# 更新时间: 2026-11-29 20:50:52（北京时间）
+# 规则总数: 145642
 
 payload:
   - '0.myikas.com'
@@ -6505,7 +6505,6 @@ payload:
   - 'I9z.cn'
   - 'IMTY.US'
   - 'JK98.CC'
-  - 'Media.net'
   - 'a-ads.com'
   - 'a-api.skz.dev'
   - 'a-counter.kiev.ua'
@@ -19114,7 +19113,6 @@ payload:
   - 'api.loadcrate.icu'
   - 'api.luckyorange.com'
   - 'api.mediation.amberweather.com'
-  - 'api.megvii.com'
   - 'api.melonity.gg'
   - 'api.metrike.com'
   - 'api.miguvideo.com'
@@ -79983,6 +79981,7 @@ payload:
   - 'media.jointreport-switch.com'
   - 'media.leahy-ifp.com'
   - 'media.mobpartner.mobi'
+  - 'media.net'
   - 'media.netpositive.hu'
   - 'media.netrefer.com'
   - 'media.olmiweb.com'
@@ -92476,7 +92475,6 @@ payload:
   - 'passivealexis.com'
   - 'passivecollaboratefrontier.com'
   - 'passport-log.youku.com'
-  - 'passport.kuaishou.com'
   - 'passtechusa.com'
   - 'passwordrecovery.cn'
   - 'passwordslayoutvest.com'
@@ -126534,7 +126532,6 @@ payload:
   - 'tractorspeiled.cyou'
   - 'tracyspb.com'
   - 'tradbypass.com'
-  - 'trade.taobao.com'
   - 'tradeadexchange.com'
   - 'tradeccl.com'
   - 'tradertimerz.media'

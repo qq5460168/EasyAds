@@ -1,6 +1,6 @@
 # Adclose规则 - 自动生成
-# 更新时间: 2026-11-29 08:59:38（北京时间）
-# 规则总数: 145645
+# 更新时间: 2026-11-29 20:50:53（北京时间）
+# 规则总数: 145642
 
 domain, 0.myikas.com
 domain, 0.net.easyjet.com
@@ -6504,7 +6504,6 @@ domain, HG321.CC
 domain, I9z.cn
 domain, IMTY.US
 domain, JK98.CC
-domain, Media.net
 domain, a-ads.com
 domain, a-api.skz.dev
 domain, a-counter.kiev.ua
@@ -19113,7 +19112,6 @@ domain, api.liumingye.cn
 domain, api.loadcrate.icu
 domain, api.luckyorange.com
 domain, api.mediation.amberweather.com
-domain, api.megvii.com
 domain, api.melonity.gg
 domain, api.metrike.com
 domain, api.miguvideo.com
@@ -79982,6 +79980,7 @@ domain, media.ignitium.com
 domain, media.jointreport-switch.com
 domain, media.leahy-ifp.com
 domain, media.mobpartner.mobi
+domain, media.net
 domain, media.netpositive.hu
 domain, media.netrefer.com
 domain, media.olmiweb.com
@@ -92475,7 +92474,6 @@ domain, passirdrowns.com
 domain, passivealexis.com
 domain, passivecollaboratefrontier.com
 domain, passport-log.youku.com
-domain, passport.kuaishou.com
 domain, passtechusa.com
 domain, passwordrecovery.cn
 domain, passwordslayoutvest.com
@@ -126533,7 +126531,6 @@ domain, tracot.com
 domain, tractorspeiled.cyou
 domain, tracyspb.com
 domain, tradbypass.com
-domain, trade.taobao.com
 domain, tradeadexchange.com
 domain, tradeccl.com
 domain, tradertimerz.media

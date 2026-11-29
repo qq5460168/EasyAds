@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-11-29 08:59:38（北京时间）
-# 规则总数: 145645
+# 更新时间: 2026-11-29 20:50:53（北京时间）
+# 规则总数: 145642
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -6504,7 +6504,6 @@
 0.0.0.0 I9z.cn
 0.0.0.0 IMTY.US
 0.0.0.0 JK98.CC
-0.0.0.0 Media.net
 0.0.0.0 a-ads.com
 0.0.0.0 a-api.skz.dev
 0.0.0.0 a-counter.kiev.ua
@@ -19113,7 +19112,6 @@
 0.0.0.0 api.loadcrate.icu
 0.0.0.0 api.luckyorange.com
 0.0.0.0 api.mediation.amberweather.com
-0.0.0.0 api.megvii.com
 0.0.0.0 api.melonity.gg
 0.0.0.0 api.metrike.com
 0.0.0.0 api.miguvideo.com
@@ -79982,6 +79980,7 @@
 0.0.0.0 media.jointreport-switch.com
 0.0.0.0 media.leahy-ifp.com
 0.0.0.0 media.mobpartner.mobi
+0.0.0.0 media.net
 0.0.0.0 media.netpositive.hu
 0.0.0.0 media.netrefer.com
 0.0.0.0 media.olmiweb.com
@@ -92475,7 +92474,6 @@
 0.0.0.0 passivealexis.com
 0.0.0.0 passivecollaboratefrontier.com
 0.0.0.0 passport-log.youku.com
-0.0.0.0 passport.kuaishou.com
 0.0.0.0 passtechusa.com
 0.0.0.0 passwordrecovery.cn
 0.0.0.0 passwordslayoutvest.com
@@ -126533,7 +126531,6 @@
 0.0.0.0 tractorspeiled.cyou
 0.0.0.0 tracyspb.com
 0.0.0.0 tradbypass.com
-0.0.0.0 trade.taobao.com
 0.0.0.0 tradeadexchange.com
 0.0.0.0 tradeccl.com
 0.0.0.0 tradertimerz.media
