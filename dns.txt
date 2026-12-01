@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2026-12-01 04:41:51（北京时间）
+# Generated on 2026-12-01 21:19:58（北京时间）
 
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
