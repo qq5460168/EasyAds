@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2026-12-01 21:19:58（北京时间）
+# Generated on 2026-12-02 21:25:59（北京时间）
 
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
@@ -16479,6 +16479,8 @@
 ||adsrv.kurogames.com^
 ||config.ab.qq.com^
 ||richmedia.video.qq.com^
+||pemsrv.com^
+||dstmsz.click^
 ||usnorbert.com^
 ||cloudflareinsights.com^
 ||reke.at.sohu.com^
@@ -60340,7 +60342,6 @@
 ||pelsalsouglee.net^
 ||pemicanshaggy.help^
 ||pempia.sbs^
-||pemsrv.com^
 ||pemtairitoads.net^
 ||penaikaucmu.net^
 ||penancynudistcaliver.cfd^

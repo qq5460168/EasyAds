@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-01 21:20:00（北京时间）
-# 规则总数: 145642
+# 更新时间: 2026-12-02 21:26:02（北京时间）
+# 规则总数: 145643
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -42740,6 +42740,7 @@
 0.0.0.0 dstat.sex
 0.0.0.0 dstbekdf.xyz
 0.0.0.0 dstbunkfw.xyz
+0.0.0.0 dstmsz.click
 0.0.0.0 dstoppedtotalkto.com
 0.0.0.0 dstwqyrpnqc.xyz
 0.0.0.0 dstxbkucueshb.online

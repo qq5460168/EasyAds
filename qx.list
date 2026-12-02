@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-01 21:19:58（北京时间）
+# 更新时间: 2026-12-02 21:25:59（北京时间）
 
 DOMAIN,ad.jia.360.cn,reject
 DOMAIN,ad.life.360.cn,reject
@@ -16435,6 +16435,8 @@ DOMAIN,abtest.ytkjsh.com,reject
 DOMAIN,adsrv.kurogames.com,reject
 DOMAIN,config.ab.qq.com,reject
 DOMAIN,richmedia.video.qq.com,reject
+DOMAIN,pemsrv.com,reject
+DOMAIN,dstmsz.click,reject
 DOMAIN,usnorbert.com,reject
 DOMAIN,cloudflareinsights.com,reject
 DOMAIN,reke.at.sohu.com,reject
@@ -60292,7 +60294,6 @@ DOMAIN,peloricmilched.cfd,reject
 DOMAIN,pelsalsouglee.net,reject
 DOMAIN,pemicanshaggy.help,reject
 DOMAIN,pempia.sbs,reject
-DOMAIN,pemsrv.com,reject
 DOMAIN,pemtairitoads.net,reject
 DOMAIN,penaikaucmu.net,reject
 DOMAIN,penancynudistcaliver.cfd,reject

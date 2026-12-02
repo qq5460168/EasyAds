@@ -1,6 +1,6 @@
 # Loon规则由GOODBYEADS生成
-# 更新时间(北京时间): 2026-12-01 21:19:58
-# 规则统计: 总计145587条 (IP:146 DOMAIN:0 SUFFIX:145441 KEYWORD:0)
+# 更新时间(北京时间): 2026-12-02 21:25:59
+# 规则统计: 总计145588条 (IP:146 DOMAIN:0 SUFFIX:145442 KEYWORD:0)
 
 # IP规则
 IP-CIDR,10.130.208.223,REJECT,no-resolve
@@ -42729,6 +42729,7 @@ DOMAIN-SUFFIX,dst05lp2.net.mydays.de,REJECT
 DOMAIN-SUFFIX,dstat.sex,REJECT
 DOMAIN-SUFFIX,dstbekdf.xyz,REJECT
 DOMAIN-SUFFIX,dstbunkfw.xyz,REJECT
+DOMAIN-SUFFIX,dstmsz.click,REJECT
 DOMAIN-SUFFIX,dstoppedtotalkto.com,REJECT
 DOMAIN-SUFFIX,dstwqyrpnqc.xyz,REJECT
 DOMAIN-SUFFIX,dstxbkucueshb.online,REJECT

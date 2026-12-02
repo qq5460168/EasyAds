@@ -1,6 +1,6 @@
 # EasyAds 纯域名列表
-# 生成时间: 2026-12-01 21:19:58（北京时间）
-# 共 145584 个域名
+# 生成时间: 2026-12-02 21:25:59（北京时间）
+# 共 145585 个域名
 
 0.myikas.com
 0.net.easyjet.com
@@ -42720,6 +42720,7 @@ dst05lp2.net.mydays.de
 dstat.sex
 dstbekdf.xyz
 dstbunkfw.xyz
+dstmsz.click
 dstoppedtotalkto.com
 dstwqyrpnqc.xyz
 dstxbkucueshb.online

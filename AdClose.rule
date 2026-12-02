@@ -1,6 +1,6 @@
 # Adclose规则 - 自动生成
-# 更新时间: 2026-12-01 21:20:01（北京时间）
-# 规则总数: 145642
+# 更新时间: 2026-12-02 21:26:02（北京时间）
+# 规则总数: 145643
 
 domain, 0.myikas.com
 domain, 0.net.easyjet.com
@@ -42740,6 +42740,7 @@ domain, dst05lp2.net.mydays.de
 domain, dstat.sex
 domain, dstbekdf.xyz
 domain, dstbunkfw.xyz
+domain, dstmsz.click
 domain, dstoppedtotalkto.com
 domain, dstwqyrpnqc.xyz
 domain, dstxbkucueshb.online

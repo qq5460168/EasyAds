@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-12-01 21:20:00（北京时间）
-# 规则总数: 145642
+# 更新时间: 2026-12-02 21:26:01（北京时间）
+# 规则总数: 145643
 
 payload:
   - '0.myikas.com'
@@ -42741,6 +42741,7 @@ payload:
   - 'dstat.sex'
   - 'dstbekdf.xyz'
   - 'dstbunkfw.xyz'
+  - 'dstmsz.click'
   - 'dstoppedtotalkto.com'
   - 'dstwqyrpnqc.xyz'
   - 'dstxbkucueshb.online'
