@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-07 13:28:42（北京时间）
-# 规则总数: 145643
+# 更新时间: 2026-12-08 05:15:34（北京时间）
+# 规则总数: 145657
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -1074,6 +1074,7 @@
 0.0.0.0 196a5595bc.e0b2d6a445.com
 0.0.0.0 19706903.xyz
 0.0.0.0 197c4632ea.com
+0.0.0.0 197kpdz.com
 0.0.0.0 198-144-189-90.cprapid.com
 0.0.0.0 198558.com
 0.0.0.0 1991482557.rsc.cdn77.org
@@ -1465,6 +1466,7 @@
 0.0.0.0 2024jphatomenesys35.top
 0.0.0.0 2024jphatomenesys36.top
 0.0.0.0 2025.notifysrv.com
+0.0.0.0 2028.com
 0.0.0.0 2028345.com
 0.0.0.0 202ch.com
 0.0.0.0 202m.com
@@ -1712,6 +1714,7 @@
 0.0.0.0 253669vqx.com
 0.0.0.0 2540166.chalknation.com
 0.0.0.0 254a.com
+0.0.0.0 254kpdz.com
 0.0.0.0 2551910ed4.com
 0.0.0.0 2560.fd.mobile.tv.sms13.de
 0.0.0.0 25662zubo23739.com
@@ -2021,6 +2024,7 @@
 0.0.0.0 2s2enegt0.de
 0.0.0.0 2sexy.ro
 0.0.0.0 2sli.cc
+0.0.0.0 2sm5n37w3l.moxfyzi.net
 0.0.0.0 2smarttracker.com
 0.0.0.0 2smt6mfgo.de
 0.0.0.0 2spdo6g9h.de
@@ -2163,6 +2167,7 @@
 0.0.0.0 30dcf.com
 0.0.0.0 30dd07ff57.f680e0bdca.com
 0.0.0.0 30e7ff2c41.com
+0.0.0.0 30es.cc
 0.0.0.0 30f7833815.83b016defa.com
 0.0.0.0 30hardcore.galleryprogram.com
 0.0.0.0 30hccor10.de
@@ -29921,6 +29926,7 @@
 0.0.0.0 cdn.wwads.cn
 0.0.0.0 cdn.wwfx.xyz
 0.0.0.0 cdn.xbcpcn.com
+0.0.0.0 cdn.xedwnq.top
 0.0.0.0 cdn.xianchengyou.com
 0.0.0.0 cdn.xiangkanwang.com
 0.0.0.0 cdn.xianliao.me
@@ -58172,6 +58178,7 @@
 0.0.0.0 hcyzmspsootbf.website
 0.0.0.0 hczbwlxihsjoc.website
 0.0.0.0 hczvwi.soldejaneiro.com
+0.0.0.0 hd-static.wieuc.com
 0.0.0.0 hd.acr0b2tdiffer.ru
 0.0.0.0 hd.jiedaibao.com
 0.0.0.0 hd.pe.fr
@@ -59431,6 +59438,7 @@
 0.0.0.0 hlygsp.modivo.ro
 0.0.0.0 hlzncxmu.icu
 0.0.0.0 hlzyb.cn
+0.0.0.0 hm-tjj.1vztxr.com
 0.0.0.0 hm.baidu.com
 0.0.0.0 hm.l.qq.com
 0.0.0.0 hm5ark.mar-5-hma-1-narc.ru
@@ -109780,6 +109788,7 @@
 0.0.0.0 slidexperimentalimmoral.com
 0.0.0.0 slidingblijver.cyou
 0.0.0.0 slidorganic.com
+0.0.0.0 sliehjgflisjnfe.672163.coupons
 0.0.0.0 sliestcutbankdalaga.qpon
 0.0.0.0 slietap.com
 0.0.0.0 slifterserest.qpon
@@ -121942,6 +121951,7 @@
 0.0.0.0 tfzozf.xyz
 0.0.0.0 tg.1155t.cn
 0.0.0.0 tg.52digua.com
+0.0.0.0 tg.cn
 0.0.0.0 tg.jifen.2345.com
 0.0.0.0 tg.loclog.cn
 0.0.0.0 tg.m.37.com
@@ -128107,6 +128117,8 @@
 0.0.0.0 tw0ihhb04.com
 0.0.0.0 tw13b093.sandai.net
 0.0.0.0 tw1gx9.leafjump.ru
+0.0.0.0 tw35.cc
+0.0.0.0 tw42.cc
 0.0.0.0 tw7bcy6z.darkf0rm.ru
 0.0.0.0 tw926.lu8eti5chkom.ru
 0.0.0.0 twa735xojg.com
@@ -138309,6 +138321,7 @@
 0.0.0.0 www.gutphewlittleoddly.com
 0.0.0.0 www.gw100-10.com
 0.0.0.0 www.haag0some.com
+0.0.0.0 www.hacg.icu
 0.0.0.0 www.haig7anax.com
 0.0.0.0 www.hairyalligatorviolently.com
 0.0.0.0 www.half1hell.com
@@ -139105,6 +139118,7 @@
 0.0.0.0 wxtspwphcswxd.site
 0.0.0.0 wxtz.houmags.com
 0.0.0.0 wxuhixbauh.xyz
+0.0.0.0 wxunz.275976.coupons
 0.0.0.0 wxvaosdozpome.site
 0.0.0.0 wxwdpvolofgdt.site
 0.0.0.0 wxwm1.ikuailian.com

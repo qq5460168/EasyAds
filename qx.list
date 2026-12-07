@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-07 13:28:40（北京时间）
+# 更新时间: 2026-12-08 05:15:30（北京时间）
 
 DOMAIN,ad.jia.360.cn,reject
 DOMAIN,ad.life.360.cn,reject
@@ -1461,6 +1461,21 @@ DOMAIN,p2peye.com,reject
 DOMAIN,rongzi.com,reject
 DOMAIN,9fgroup.com,reject
 DOMAIN,9fbank.com,reject
+DOMAIN,tw35.cc,reject
+DOMAIN,30es.cc,reject
+DOMAIN,tw42.cc,reject
+DOMAIN,2sm5n37w3l.moxfyzi.net,reject
+DOMAIN,cdn.xedwnq.top,reject
+DOMAIN,www.hacg.icu,reject
+DOMAIN,tg.cn,reject
+DOMAIN,143.cc,reject
+DOMAIN,2028.com,reject
+DOMAIN,254kpdz.com,reject
+DOMAIN,sliehjgflisjnfe.672163.coupons,reject
+DOMAIN,wxunz.275976.coupons,reject
+DOMAIN,hm-tjj.1vztxr.com,reject
+DOMAIN,hd-static.wieuc.com,reject
+DOMAIN,197kpdz.com,reject
 DOMAIN,i1.go2yd.com,reject
 DOMAIN,tb6999.com,reject
 DOMAIN,256kpdz.com,reject
@@ -17113,7 +17128,6 @@ DOMAIN,13afemc28.com,reject
 DOMAIN,13f75y9m2v21nu.cfd,reject
 DOMAIN,13kub.com,reject
 DOMAIN,13p76nnir.de,reject
-DOMAIN,143.cc,reject
 DOMAIN,14381834.xyz,reject
 DOMAIN,14474f114f.com,reject
 DOMAIN,1463.info,reject

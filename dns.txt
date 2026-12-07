@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2026-12-07 13:28:39（北京时间）
+# Generated on 2026-12-08 05:15:30（北京时间）
 
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
@@ -1468,6 +1468,21 @@
 ||rongzi.com^
 ||9fgroup.com^
 ||9fbank.com^
+||tw35.cc^
+||30es.cc^
+||tw42.cc^
+||2sm5n37w3l.moxfyzi.net^
+||cdn.xedwnq.top^
+||www.hacg.icu^
+||tg.cn^
+||143.cc^
+||2028.com^
+||254kpdz.com^
+||sliehjgflisjnfe.672163.coupons^
+||wxunz.275976.coupons^
+||hm-tjj.1vztxr.com^
+||hd-static.wieuc.com^
+||197kpdz.com^
 ||i1.go2yd.com^
 ||tb6999.com^
 ||256kpdz.com^
@@ -17161,7 +17176,6 @@
 ||13f75y9m2v21nu.cfd^
 ||13kub.com^
 ||13p76nnir.de^
-||143.cc^
 ||14381834.xyz^
 ||14474f114f.com^
 ||1463.info^

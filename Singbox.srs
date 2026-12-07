@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-07 13:28:42（北京时间）
-# 规则总数: 145643
+# 更新时间: 2026-12-08 05:15:33（北京时间）
+# 规则总数: 145657
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -1075,6 +1075,7 @@ domain: 19580.pictures, policy: reject
 domain: 196a5595bc.e0b2d6a445.com, policy: reject
 domain: 19706903.xyz, policy: reject
 domain: 197c4632ea.com, policy: reject
+domain: 197kpdz.com, policy: reject
 domain: 198-144-189-90.cprapid.com, policy: reject
 domain: 198558.com, policy: reject
 domain: 1991482557.rsc.cdn77.org, policy: reject
@@ -1466,6 +1467,7 @@ domain: 2024111518.xiaoyaoge25.top, policy: reject
 domain: 2024jphatomenesys35.top, policy: reject
 domain: 2024jphatomenesys36.top, policy: reject
 domain: 2025.notifysrv.com, policy: reject
+domain: 2028.com, policy: reject
 domain: 2028345.com, policy: reject
 domain: 202ch.com, policy: reject
 domain: 202m.com, policy: reject
@@ -1713,6 +1715,7 @@ domain: 253.com, policy: reject
 domain: 253669vqx.com, policy: reject
 domain: 2540166.chalknation.com, policy: reject
 domain: 254a.com, policy: reject
+domain: 254kpdz.com, policy: reject
 domain: 2551910ed4.com, policy: reject
 domain: 2560.fd.mobile.tv.sms13.de, policy: reject
 domain: 25662zubo23739.com, policy: reject
@@ -2022,6 +2025,7 @@ domain: 2rwonuh.com, policy: reject
 domain: 2s2enegt0.de, policy: reject
 domain: 2sexy.ro, policy: reject
 domain: 2sli.cc, policy: reject
+domain: 2sm5n37w3l.moxfyzi.net, policy: reject
 domain: 2smarttracker.com, policy: reject
 domain: 2smt6mfgo.de, policy: reject
 domain: 2spdo6g9h.de, policy: reject
@@ -2164,6 +2168,7 @@ domain: 30d5shnjq.de, policy: reject
 domain: 30dcf.com, policy: reject
 domain: 30dd07ff57.f680e0bdca.com, policy: reject
 domain: 30e7ff2c41.com, policy: reject
+domain: 30es.cc, policy: reject
 domain: 30f7833815.83b016defa.com, policy: reject
 domain: 30hardcore.galleryprogram.com, policy: reject
 domain: 30hccor10.de, policy: reject
@@ -29922,6 +29927,7 @@ domain: cdn.wuyou.ca, policy: reject
 domain: cdn.wwads.cn, policy: reject
 domain: cdn.wwfx.xyz, policy: reject
 domain: cdn.xbcpcn.com, policy: reject
+domain: cdn.xedwnq.top, policy: reject
 domain: cdn.xianchengyou.com, policy: reject
 domain: cdn.xiangkanwang.com, policy: reject
 domain: cdn.xianliao.me, policy: reject
@@ -58173,6 +58179,7 @@ domain: hcyyuzdpkzkvh.site, policy: reject
 domain: hcyzmspsootbf.website, policy: reject
 domain: hczbwlxihsjoc.website, policy: reject
 domain: hczvwi.soldejaneiro.com, policy: reject
+domain: hd-static.wieuc.com, policy: reject
 domain: hd.acr0b2tdiffer.ru, policy: reject
 domain: hd.jiedaibao.com, policy: reject
 domain: hd.pe.fr, policy: reject
@@ -59432,6 +59439,7 @@ domain: hlxyidqacaivu.site, policy: reject
 domain: hlygsp.modivo.ro, policy: reject
 domain: hlzncxmu.icu, policy: reject
 domain: hlzyb.cn, policy: reject
+domain: hm-tjj.1vztxr.com, policy: reject
 domain: hm.baidu.com, policy: reject
 domain: hm.l.qq.com, policy: reject
 domain: hm5ark.mar-5-hma-1-narc.ru, policy: reject
@@ -109781,6 +109789,7 @@ domain: slidesimmure.com, policy: reject
 domain: slidexperimentalimmoral.com, policy: reject
 domain: slidingblijver.cyou, policy: reject
 domain: slidorganic.com, policy: reject
+domain: sliehjgflisjnfe.672163.coupons, policy: reject
 domain: sliestcutbankdalaga.qpon, policy: reject
 domain: slietap.com, policy: reject
 domain: slifterserest.qpon, policy: reject
@@ -121943,6 +121952,7 @@ domain: tfzfvrvsmczvl.website, policy: reject
 domain: tfzozf.xyz, policy: reject
 domain: tg.1155t.cn, policy: reject
 domain: tg.52digua.com, policy: reject
+domain: tg.cn, policy: reject
 domain: tg.jifen.2345.com, policy: reject
 domain: tg.loclog.cn, policy: reject
 domain: tg.m.37.com, policy: reject
@@ -128108,6 +128118,8 @@ domain: tw.wpu.sh, policy: reject
 domain: tw0ihhb04.com, policy: reject
 domain: tw13b093.sandai.net, policy: reject
 domain: tw1gx9.leafjump.ru, policy: reject
+domain: tw35.cc, policy: reject
+domain: tw42.cc, policy: reject
 domain: tw7bcy6z.darkf0rm.ru, policy: reject
 domain: tw926.lu8eti5chkom.ru, policy: reject
 domain: twa735xojg.com, policy: reject
@@ -138310,6 +138322,7 @@ domain: www.gtcslt-di2.com, policy: reject
 domain: www.gutphewlittleoddly.com, policy: reject
 domain: www.gw100-10.com, policy: reject
 domain: www.haag0some.com, policy: reject
+domain: www.hacg.icu, policy: reject
 domain: www.haig7anax.com, policy: reject
 domain: www.hairyalligatorviolently.com, policy: reject
 domain: www.half1hell.com, policy: reject
@@ -139106,6 +139119,7 @@ domain: wxtldkydabpmz.online, policy: reject
 domain: wxtspwphcswxd.site, policy: reject
 domain: wxtz.houmags.com, policy: reject
 domain: wxuhixbauh.xyz, policy: reject
+domain: wxunz.275976.coupons, policy: reject
 domain: wxvaosdozpome.site, policy: reject
 domain: wxwdpvolofgdt.site, policy: reject
 domain: wxwm1.ikuailian.com, policy: reject
