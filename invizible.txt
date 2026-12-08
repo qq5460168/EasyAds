@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-08 17:12:52（北京时间）
-# 规则总数: 145657
+# 更新时间: 2026-12-09 06:53:18（北京时间）
+# 规则总数: 145671
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -1339,6 +1339,7 @@
 1vrz8y2kyblejpv852k.cfd block
 1vvmu70s.amberflume.ru block
 1vyt1eguj27.ommasign.com block
+1vztxr.com block
 1w73a5d.cn block
 1web.me block
 1weorpu.com block
@@ -1771,9 +1772,11 @@
 273343.com block
 27352a740a.com block
 274f265400.6dbc7ad876.com block
+275976.coupons block
 2759c90491.com block
 275aty.com block
 275rozmk1uibwi.cfd block
+278174.coupons block
 278838mcu.com block
 27aa17ec94.com block
 27bbww9uwoeczvptw.cfd block
@@ -2180,6 +2183,7 @@
 30tgh64jp.de block
 31.media.tumblr.com block
 3100056af7.com block
+310715.coupons block
 310d07a348.27ec4b6fcf.com block
 310win.com block
 311034.xyz block
@@ -2281,6 +2285,7 @@
 3183551.notify6.com block
 3183803.notifysrv.com block
 3184333.notifysrv.com block
+318453.coupons block
 3185883.notifysrv.com block
 3188151.notifysrv.com block
 3188893.notifysrv.com block
@@ -3426,10 +3431,12 @@
 45.32.105.134 block
 450a.feet9.com block
 450day.com block
+451515.coupons block
 452tapgn.de block
 4533887e53.3999f86b91.com block
 4536e19398.com block
 4539496.notify6.com block
+454751.coupons block
 4547u5qms0m2um3rrum2wuo.xyz block
 45507.com block
 45564736.xyz block
@@ -3890,6 +3897,7 @@
 51.la block
 5101c555fc.com block
 510tl.com block
+511051.lifestyle block
 5110f56bf0.c3a36bbaca.com block
 5111734.notify6.com block
 5114166.notify6.com block
@@ -4149,6 +4157,7 @@
 56yk.com block
 57.com.cn block
 5707f9766c.com block
+571001.lifestyle block
 571bd84abf.756048c1ae.com block
 57352d918d.com block
 5736gg4.vip block
@@ -4650,8 +4659,10 @@
 6711.com block
 671c.pandasuite.io block
 671ca2a150.2997fa5a20.com block
+672163.coupons block
 6726lmym.top block
 6728812.com block
+673171.coupons block
 6764a4b67d.com block
 676759a2a4.com block
 67761.com block
@@ -6509,6 +6520,7 @@ HG321.CC block
 I9z.cn block
 IMTY.US block
 JK98.CC block
+Media.net block
 a-ads.com block
 a-api.skz.dev block
 a-counter.kiev.ua block
@@ -30003,6 +30015,7 @@ cdndns66.com block
 cdnfimgs.com block
 cdnflex.me block
 cdnfreemalva.com block
+cdng9d.vip block
 cdngain.com block
 cdnhorizon.nnmtools.com block
 cdnhst.xyz block
@@ -79989,7 +80002,6 @@ media.ignitium.com block
 media.jointreport-switch.com block
 media.leahy-ifp.com block
 media.mobpartner.mobi block
-media.net block
 media.netpositive.hu block
 media.netrefer.com block
 media.olmiweb.com block
@@ -130593,6 +130605,7 @@ urlgone.com block
 urlhausa.com block
 urlkwqi.cn block
 urls.api.twitter.com block
+urlsc.trafficmanager.net block
 urlshare.cn block
 urluchdisyoke.cyou block
 urmgui.nationsphotolab.com block
@@ -136366,6 +136379,7 @@ widow5blackfr.com block
 widowtea.com block
 wie.cl0udforge.ru block
 wietchxmqbvlo.site block
+wieuc.com block
 wieymjenebzsv.site block
 wifi188.com block
 wifiapi01.51y5.net block

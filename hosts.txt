@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-08 17:12:52（北京时间）
-# 规则总数: 145657
+# 更新时间: 2026-12-09 06:53:18（北京时间）
+# 规则总数: 145671
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -1339,6 +1339,7 @@
 0.0.0.0 1vrz8y2kyblejpv852k.cfd
 0.0.0.0 1vvmu70s.amberflume.ru
 0.0.0.0 1vyt1eguj27.ommasign.com
+0.0.0.0 1vztxr.com
 0.0.0.0 1w73a5d.cn
 0.0.0.0 1web.me
 0.0.0.0 1weorpu.com
@@ -1771,9 +1772,11 @@
 0.0.0.0 273343.com
 0.0.0.0 27352a740a.com
 0.0.0.0 274f265400.6dbc7ad876.com
+0.0.0.0 275976.coupons
 0.0.0.0 2759c90491.com
 0.0.0.0 275aty.com
 0.0.0.0 275rozmk1uibwi.cfd
+0.0.0.0 278174.coupons
 0.0.0.0 278838mcu.com
 0.0.0.0 27aa17ec94.com
 0.0.0.0 27bbww9uwoeczvptw.cfd
@@ -2180,6 +2183,7 @@
 0.0.0.0 30tgh64jp.de
 0.0.0.0 31.media.tumblr.com
 0.0.0.0 3100056af7.com
+0.0.0.0 310715.coupons
 0.0.0.0 310d07a348.27ec4b6fcf.com
 0.0.0.0 310win.com
 0.0.0.0 311034.xyz
@@ -2281,6 +2285,7 @@
 0.0.0.0 3183551.notify6.com
 0.0.0.0 3183803.notifysrv.com
 0.0.0.0 3184333.notifysrv.com
+0.0.0.0 318453.coupons
 0.0.0.0 3185883.notifysrv.com
 0.0.0.0 3188151.notifysrv.com
 0.0.0.0 3188893.notifysrv.com
@@ -3426,10 +3431,12 @@
 0.0.0.0 45.32.105.134
 0.0.0.0 450a.feet9.com
 0.0.0.0 450day.com
+0.0.0.0 451515.coupons
 0.0.0.0 452tapgn.de
 0.0.0.0 4533887e53.3999f86b91.com
 0.0.0.0 4536e19398.com
 0.0.0.0 4539496.notify6.com
+0.0.0.0 454751.coupons
 0.0.0.0 4547u5qms0m2um3rrum2wuo.xyz
 0.0.0.0 45507.com
 0.0.0.0 45564736.xyz
@@ -3890,6 +3897,7 @@
 0.0.0.0 51.la
 0.0.0.0 5101c555fc.com
 0.0.0.0 510tl.com
+0.0.0.0 511051.lifestyle
 0.0.0.0 5110f56bf0.c3a36bbaca.com
 0.0.0.0 5111734.notify6.com
 0.0.0.0 5114166.notify6.com
@@ -4149,6 +4157,7 @@
 0.0.0.0 56yk.com
 0.0.0.0 57.com.cn
 0.0.0.0 5707f9766c.com
+0.0.0.0 571001.lifestyle
 0.0.0.0 571bd84abf.756048c1ae.com
 0.0.0.0 57352d918d.com
 0.0.0.0 5736gg4.vip
@@ -4650,8 +4659,10 @@
 0.0.0.0 6711.com
 0.0.0.0 671c.pandasuite.io
 0.0.0.0 671ca2a150.2997fa5a20.com
+0.0.0.0 672163.coupons
 0.0.0.0 6726lmym.top
 0.0.0.0 6728812.com
+0.0.0.0 673171.coupons
 0.0.0.0 6764a4b67d.com
 0.0.0.0 676759a2a4.com
 0.0.0.0 67761.com
@@ -6509,6 +6520,7 @@
 0.0.0.0 I9z.cn
 0.0.0.0 IMTY.US
 0.0.0.0 JK98.CC
+0.0.0.0 Media.net
 0.0.0.0 a-ads.com
 0.0.0.0 a-api.skz.dev
 0.0.0.0 a-counter.kiev.ua
@@ -30003,6 +30015,7 @@
 0.0.0.0 cdnfimgs.com
 0.0.0.0 cdnflex.me
 0.0.0.0 cdnfreemalva.com
+0.0.0.0 cdng9d.vip
 0.0.0.0 cdngain.com
 0.0.0.0 cdnhorizon.nnmtools.com
 0.0.0.0 cdnhst.xyz
@@ -79989,7 +80002,6 @@
 0.0.0.0 media.jointreport-switch.com
 0.0.0.0 media.leahy-ifp.com
 0.0.0.0 media.mobpartner.mobi
-0.0.0.0 media.net
 0.0.0.0 media.netpositive.hu
 0.0.0.0 media.netrefer.com
 0.0.0.0 media.olmiweb.com
@@ -130593,6 +130605,7 @@
 0.0.0.0 urlhausa.com
 0.0.0.0 urlkwqi.cn
 0.0.0.0 urls.api.twitter.com
+0.0.0.0 urlsc.trafficmanager.net
 0.0.0.0 urlshare.cn
 0.0.0.0 urluchdisyoke.cyou
 0.0.0.0 urmgui.nationsphotolab.com
@@ -136366,6 +136379,7 @@
 0.0.0.0 widowtea.com
 0.0.0.0 wie.cl0udforge.ru
 0.0.0.0 wietchxmqbvlo.site
+0.0.0.0 wieuc.com
 0.0.0.0 wieymjenebzsv.site
 0.0.0.0 wifi188.com
 0.0.0.0 wifiapi01.51y5.net

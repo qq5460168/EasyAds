@@ -1,6 +1,6 @@
 # EasyAds 纯域名列表
-# 生成时间: 2026-12-08 17:12:48（北京时间）
-# 共 145599 个域名
+# 生成时间: 2026-12-09 06:53:13（北京时间）
+# 共 145613 个域名
 
 0.myikas.com
 0.net.easyjet.com
@@ -1337,6 +1337,7 @@
 1vrz8y2kyblejpv852k.cfd
 1vvmu70s.amberflume.ru
 1vyt1eguj27.ommasign.com
+1vztxr.com
 1w73a5d.cn
 1web.me
 1weorpu.com
@@ -1767,9 +1768,11 @@
 273343.com
 27352a740a.com
 274f265400.6dbc7ad876.com
+275976.coupons
 2759c90491.com
 275aty.com
 275rozmk1uibwi.cfd
+278174.coupons
 278838mcu.com
 27aa17ec94.com
 27bbww9uwoeczvptw.cfd
@@ -2175,6 +2178,7 @@
 30tgh64jp.de
 31.media.tumblr.com
 3100056af7.com
+310715.coupons
 310d07a348.27ec4b6fcf.com
 310win.com
 311034.xyz
@@ -2276,6 +2280,7 @@
 3183551.notify6.com
 3183803.notifysrv.com
 3184333.notifysrv.com
+318453.coupons
 3185883.notifysrv.com
 3188151.notifysrv.com
 3188893.notifysrv.com
@@ -3421,10 +3426,12 @@
 45.32.105.134
 450a.feet9.com
 450day.com
+451515.coupons
 452tapgn.de
 4533887e53.3999f86b91.com
 4536e19398.com
 4539496.notify6.com
+454751.coupons
 4547u5qms0m2um3rrum2wuo.xyz
 45507.com
 45564736.xyz
@@ -3885,6 +3892,7 @@
 51.la
 5101c555fc.com
 510tl.com
+511051.lifestyle
 5110f56bf0.c3a36bbaca.com
 5111734.notify6.com
 5114166.notify6.com
@@ -4144,6 +4152,7 @@
 56yk.com
 57.com.cn
 5707f9766c.com
+571001.lifestyle
 571bd84abf.756048c1ae.com
 57352d918d.com
 5736gg4.vip
@@ -4645,8 +4654,10 @@
 6711.com
 671c.pandasuite.io
 671ca2a150.2997fa5a20.com
+672163.coupons
 6726lmym.top
 6728812.com
+673171.coupons
 6764a4b67d.com
 676759a2a4.com
 67761.com
@@ -29985,6 +29996,7 @@ cdndns66.com
 cdnfimgs.com
 cdnflex.me
 cdnfreemalva.com
+cdng9d.vip
 cdngain.com
 cdnhorizon.nnmtools.com
 cdnhst.xyz
@@ -130542,6 +130554,7 @@ urlgone.com
 urlhausa.com
 urlkwqi.cn
 urls.api.twitter.com
+urlsc.trafficmanager.net
 urlshare.cn
 urluchdisyoke.cyou
 urmgui.nationsphotolab.com
@@ -136314,6 +136327,7 @@ widow5blackfr.com
 widowtea.com
 wie.cl0udforge.ru
 wietchxmqbvlo.site
+wieuc.com
 wieymjenebzsv.site
 wifi188.com
 wifiapi01.51y5.net

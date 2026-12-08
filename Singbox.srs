@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-08 17:12:51（北京时间）
-# 规则总数: 145657
+# 更新时间: 2026-12-09 06:53:17（北京时间）
+# 规则总数: 145671
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -1340,6 +1340,7 @@ domain: 1vpuev9xcwniqw.cfd, policy: reject
 domain: 1vrz8y2kyblejpv852k.cfd, policy: reject
 domain: 1vvmu70s.amberflume.ru, policy: reject
 domain: 1vyt1eguj27.ommasign.com, policy: reject
+domain: 1vztxr.com, policy: reject
 domain: 1w73a5d.cn, policy: reject
 domain: 1web.me, policy: reject
 domain: 1weorpu.com, policy: reject
@@ -1772,9 +1773,11 @@ domain: 27330e2525.44cd912290.com, policy: reject
 domain: 273343.com, policy: reject
 domain: 27352a740a.com, policy: reject
 domain: 274f265400.6dbc7ad876.com, policy: reject
+domain: 275976.coupons, policy: reject
 domain: 2759c90491.com, policy: reject
 domain: 275aty.com, policy: reject
 domain: 275rozmk1uibwi.cfd, policy: reject
+domain: 278174.coupons, policy: reject
 domain: 278838mcu.com, policy: reject
 domain: 27aa17ec94.com, policy: reject
 domain: 27bbww9uwoeczvptw.cfd, policy: reject
@@ -2181,6 +2184,7 @@ domain: 30se9p8a0.de, policy: reject
 domain: 30tgh64jp.de, policy: reject
 domain: 31.media.tumblr.com, policy: reject
 domain: 3100056af7.com, policy: reject
+domain: 310715.coupons, policy: reject
 domain: 310d07a348.27ec4b6fcf.com, policy: reject
 domain: 310win.com, policy: reject
 domain: 311034.xyz, policy: reject
@@ -2282,6 +2286,7 @@ domain: 3181932.notifysrv.com, policy: reject
 domain: 3183551.notify6.com, policy: reject
 domain: 3183803.notifysrv.com, policy: reject
 domain: 3184333.notifysrv.com, policy: reject
+domain: 318453.coupons, policy: reject
 domain: 3185883.notifysrv.com, policy: reject
 domain: 3188151.notifysrv.com, policy: reject
 domain: 3188893.notifysrv.com, policy: reject
@@ -3427,10 +3432,12 @@ domain: 45.135.194.29.ptr.pfcloud.network, policy: reject
 domain: 45.32.105.134, policy: reject
 domain: 450a.feet9.com, policy: reject
 domain: 450day.com, policy: reject
+domain: 451515.coupons, policy: reject
 domain: 452tapgn.de, policy: reject
 domain: 4533887e53.3999f86b91.com, policy: reject
 domain: 4536e19398.com, policy: reject
 domain: 4539496.notify6.com, policy: reject
+domain: 454751.coupons, policy: reject
 domain: 4547u5qms0m2um3rrum2wuo.xyz, policy: reject
 domain: 45507.com, policy: reject
 domain: 45564736.xyz, policy: reject
@@ -3891,6 +3898,7 @@ domain: 51.com, policy: reject
 domain: 51.la, policy: reject
 domain: 5101c555fc.com, policy: reject
 domain: 510tl.com, policy: reject
+domain: 511051.lifestyle, policy: reject
 domain: 5110f56bf0.c3a36bbaca.com, policy: reject
 domain: 5111734.notify6.com, policy: reject
 domain: 5114166.notify6.com, policy: reject
@@ -4150,6 +4158,7 @@ domain: 56vy1dgpv6s.net, policy: reject
 domain: 56yk.com, policy: reject
 domain: 57.com.cn, policy: reject
 domain: 5707f9766c.com, policy: reject
+domain: 571001.lifestyle, policy: reject
 domain: 571bd84abf.756048c1ae.com, policy: reject
 domain: 57352d918d.com, policy: reject
 domain: 5736gg4.vip, policy: reject
@@ -4651,8 +4660,10 @@ domain: 670t5x.cn, policy: reject
 domain: 6711.com, policy: reject
 domain: 671c.pandasuite.io, policy: reject
 domain: 671ca2a150.2997fa5a20.com, policy: reject
+domain: 672163.coupons, policy: reject
 domain: 6726lmym.top, policy: reject
 domain: 6728812.com, policy: reject
+domain: 673171.coupons, policy: reject
 domain: 6764a4b67d.com, policy: reject
 domain: 676759a2a4.com, policy: reject
 domain: 67761.com, policy: reject
@@ -6510,6 +6521,7 @@ domain: HG321.CC, policy: reject
 domain: I9z.cn, policy: reject
 domain: IMTY.US, policy: reject
 domain: JK98.CC, policy: reject
+domain: Media.net, policy: reject
 domain: a-ads.com, policy: reject
 domain: a-api.skz.dev, policy: reject
 domain: a-counter.kiev.ua, policy: reject
@@ -30004,6 +30016,7 @@ domain: cdndns66.com, policy: reject
 domain: cdnfimgs.com, policy: reject
 domain: cdnflex.me, policy: reject
 domain: cdnfreemalva.com, policy: reject
+domain: cdng9d.vip, policy: reject
 domain: cdngain.com, policy: reject
 domain: cdnhorizon.nnmtools.com, policy: reject
 domain: cdnhst.xyz, policy: reject
@@ -79990,7 +80003,6 @@ domain: media.ignitium.com, policy: reject
 domain: media.jointreport-switch.com, policy: reject
 domain: media.leahy-ifp.com, policy: reject
 domain: media.mobpartner.mobi, policy: reject
-domain: media.net, policy: reject
 domain: media.netpositive.hu, policy: reject
 domain: media.netrefer.com, policy: reject
 domain: media.olmiweb.com, policy: reject
@@ -130594,6 +130606,7 @@ domain: urlgone.com, policy: reject
 domain: urlhausa.com, policy: reject
 domain: urlkwqi.cn, policy: reject
 domain: urls.api.twitter.com, policy: reject
+domain: urlsc.trafficmanager.net, policy: reject
 domain: urlshare.cn, policy: reject
 domain: urluchdisyoke.cyou, policy: reject
 domain: urmgui.nationsphotolab.com, policy: reject
@@ -136367,6 +136380,7 @@ domain: widow5blackfr.com, policy: reject
 domain: widowtea.com, policy: reject
 domain: wie.cl0udforge.ru, policy: reject
 domain: wietchxmqbvlo.site, policy: reject
+domain: wieuc.com, policy: reject
 domain: wieymjenebzsv.site, policy: reject
 domain: wifi188.com, policy: reject
 domain: wifiapi01.51y5.net, policy: reject
