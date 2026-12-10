@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! 规则更新时间: 2026-12-09 16:47:58
-! 有效规则数量: 159938 条
+! 规则更新时间: 2026-12-10 10:02:00
+! 有效规则数量: 159998 条
 ! 项目地址: https://github.com/qq5460168/EasyAds
 ! 请不要删除此头部，用于规则识别和更新
 
@@ -1471,6 +1471,65 @@
 ||rongzi.com^
 ||9fgroup.com^
 ||9fbank.com^
+||hm4onf39cr0b.cc^
+||shturl.c^
+||sx-common-all.volcgtm.com^
+||musicserver.haitangw.cc^
+||qt.haitangw.net^
+||nres-adg-static.pstatic.net^
+||tdnsstic1.cn^
+||gateway.sogou.com^
+||cstat.g.aaplimg.com^
+||ynuf.aliapp.org^
+||w2.bpaykwai.com.queniuiy.com^
+||ctrace.sogaha.cn^
+||kbd-metrics-cn.heytapmobi.com^
+||accounts.feishu.cn.queniurc.com^
+||ztb-quicktracking-api.zj.gov.cn^
+||log.qishui.com^
+||ias-feeds-cn.heytapmobi.com^
+||abtest-z.qtfm.cn^
+||c.adtest.cn^
+||6678888.xyz^
+||direct.ali-tj.applog-lb-v3.lf.bytelb.net^
+||d2-pro.a.kwimgs.com.queniukr.com^
+||v22.kwaicdn.com.wsdvs.com.redmid.com^
+||vhs.wwstat.com.lan^
+||quicktracking-api.bigdatacq.com^
+||lf26-open-ma-pkg-sign.bytemastatic.com^
+||slssba.dmpdmp.com^
+||log.gd121.cn^
+||adtrack.qianwen.com^
+||1823296844.share.123865.com^
+||w2.paykwai.com.queniukr.com^
+||advmonitor.tantanapp.com^
+||i-monetization.finzfin.com^
+||go.dshtui.com^
+||magicmarketing-drcn.platform.hihonorcloud.com^
+||aidx.api.moji.com^
+||ali.push.yximgs.com.queniulf.com^
+||iota.coloros.com^
+||promotion.pddpic.com^
+||gather.colorfulclouds.net^
+||sophon.howxm.com^
+||5f68628d0fb9cdc5-b60e7c2dedba259a.jomoxc.com^
+||pro.m.jd-ad.info^
+||sensorsdata.xunyou.mobi^
+||multi-az-ulog.gifshow.com^
+||cdn.leadmoad.com^
+||ws03.push.yximgs.com^
+||kspc.push.yximgs.com^
+||marketingapi.hellobike.com^
+||s1-hb1az3-idc-music-promote.kuaishou.cn^
+||umdc.aliapp.org.lan^
+||ut.xiaojukeji.com^
+||iceudpstat.xdrtc.com^
+||applog.uc.cn.lan^
+||ubt.hellobike.com^
+||uc-track-gl.heytapmobi.com^
+||api.qishui.com.230b2a2545cfa773.queniuck.com^
+||tracking.dlbrowser.com^
+||tg.123709.xyz^
 ||672163.coupons^
 ||275976.coupons^
 ||454751.coupons^
@@ -16788,46 +16847,46 @@
 142.250.152.188     alt8-mtalk.google.com
 180.163.151.161     dl.google.com
 180.163.150.33      dl.l.google.com
-140.82.113.25                 alive.github.com
+140.82.112.25                 alive.github.com
 20.205.243.168                api.github.com
-140.82.112.21                 api.individual.githubcopilot.com
-185.199.111.133               avatars.githubusercontent.com
-185.199.111.133               avatars0.githubusercontent.com
-185.199.111.133               avatars1.githubusercontent.com
-185.199.111.133               avatars2.githubusercontent.com
-185.199.111.133               avatars3.githubusercontent.com
-185.199.111.133               avatars4.githubusercontent.com
-185.199.111.133               avatars5.githubusercontent.com
-185.199.111.133               camo.githubusercontent.com
-140.82.112.22                 central.github.com
-185.199.111.133               cloud.githubusercontent.com
-57.155.223.241                codeload.github.com
+140.82.113.22                 api.individual.githubcopilot.com
+185.199.108.133               avatars.githubusercontent.com
+185.199.108.133               avatars0.githubusercontent.com
+185.199.108.133               avatars1.githubusercontent.com
+185.199.108.133               avatars2.githubusercontent.com
+185.199.108.133               avatars3.githubusercontent.com
+185.199.108.133               avatars4.githubusercontent.com
+185.199.108.133               avatars5.githubusercontent.com
+185.199.108.133               camo.githubusercontent.com
+140.82.113.22                 central.github.com
+185.199.108.133               cloud.githubusercontent.com
+20.205.243.165                codeload.github.com
 140.82.113.22                 collector.github.com
-185.199.111.133               desktop.githubusercontent.com
-185.199.111.133               favicons.githubusercontent.com
+185.199.108.133               desktop.githubusercontent.com
+185.199.108.133               favicons.githubusercontent.com
 57.155.223.240                gist.github.com
-16.182.39.226                 github-cloud.s3.amazonaws.com
-54.231.133.218                github-com.s3.amazonaws.com
-52.216.61.146                 github-production-release-asset-2e65be.s3.amazonaws.com
-54.231.131.210                github-production-repository-file-5c1aeb.s3.amazonaws.com
-52.216.250.240                github-production-user-asset-6210df.s3.amazonaws.com
-185.199.111.105               github.blog
-20.247.166.64                 github.com
+52.217.126.50                 github-cloud.s3.amazonaws.com
+52.216.56.26                  github-com.s3.amazonaws.com
+54.231.130.242                github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.253.171                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.183.88                  github-production-user-asset-6210df.s3.amazonaws.com
+185.199.110.105               github.blog
+20.205.243.166                github.com
 140.82.112.18                 github.community
-185.199.110.215               github.githubassets.com
-140.248.129.194               github.global.ssl.fastly.net
-185.199.111.153               github.io
-185.199.111.133               github.map.fastly.net
-185.199.111.153               githubstatus.com
-140.82.112.26                 live.github.com
-185.199.111.133               media.githubusercontent.com
-185.199.111.133               objects.githubusercontent.com
+185.199.109.215               github.githubassets.com
+146.75.45.194                 github.global.ssl.fastly.net
+185.199.108.153               github.io
+185.199.108.133               github.map.fastly.net
+185.199.108.153               githubstatus.com
+140.82.112.25                 live.github.com
+185.199.108.133               media.githubusercontent.com
+185.199.108.133               objects.githubusercontent.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-185.199.111.133               raw.githubusercontent.com
-185.199.111.133               user-images.githubusercontent.com
-150.171.110.106               vscode.dev
-140.82.114.21                 education.github.com
-185.199.111.133               private-user-images.githubusercontent.com
+185.199.108.133               raw.githubusercontent.com
+185.199.108.133               user-images.githubusercontent.com
+150.171.110.100               vscode.dev
+140.82.112.21                 education.github.com
+185.199.108.133               private-user-images.githubusercontent.com
 43.206.62.10 ck.jp.ap.valuecommerce.com
 23.192.47.137 www.rakuten.co.jp
 133.237.176.198 hb.afl.rakuten.co.jp
@@ -157973,6 +158032,7 @@
 @@||cibntv.net^
 @@||qr.cp31.ott.cibntv.net^
 @@||heyi-acs.cp31.ott.cibntv.net^
+@@||mo.baidu.com^
 @@||api.map.baidu.com^
 @@||map.baidu.com^
 @@||its.map.baidu.com^
