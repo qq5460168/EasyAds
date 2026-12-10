@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-10 10:02:00（北京时间）
-# 规则总数: 145730
+# 更新时间: 2026-12-11 03:06:29（北京时间）
+# 规则总数: 145728
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -1618,6 +1618,7 @@
 0.0.0.0 23.195.91.195
 0.0.0.0 23.231.151.252
 0.0.0.0 23.83.67.164
+0.0.0.0 230b2a2545cfa773.queniuck.com
 0.0.0.0 2317786.com
 0.0.0.0 23263.ooo
 0.0.0.0 2330.com
@@ -19171,7 +19172,6 @@
 0.0.0.0 api.push.daoyoudao.com
 0.0.0.0 api.push.le.com
 0.0.0.0 api.qcmm07.com
-0.0.0.0 api.qishui.com.230b2a2545cfa773.queniuck.com
 0.0.0.0 api.qttunion.com
 0.0.0.0 api.qvpublish.com
 0.0.0.0 api.ra2.xlmc.sec.miui.com
@@ -58152,7 +58152,6 @@
 0.0.0.0 hcdjy.xyz
 0.0.0.0 hcdnd101.sme
 0.0.0.0 hcdnpe.iareduceri.ro
-0.0.0.0 hcdnw123.vip.foreign.cdnhwcibv122.com
 0.0.0.0 hcfarche.help
 0.0.0.0 hcfbcuapo.com
 0.0.0.0 hcg.cloudreach.ru
@@ -121359,7 +121358,6 @@
 0.0.0.0 tdlorohhj.com
 0.0.0.0 tdmogwlkwcgiu.site
 0.0.0.0 tdnqgundzquge.website
-0.0.0.0 tdnsstic1.cn
 0.0.0.0 tdoqiajej.xyz
 0.0.0.0 tdor-smetrics.td.com
 0.0.0.0 tdp1.vivabox.es

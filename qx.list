@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-10 10:01:57（北京时间）
+# 更新时间: 2026-12-11 03:06:27（北京时间）
 
 DOMAIN,ad.jia.360.cn,reject
 DOMAIN,ad.life.360.cn,reject
@@ -1467,7 +1467,6 @@ DOMAIN,sx-common-all.volcgtm.com,reject
 DOMAIN,musicserver.haitangw.cc,reject
 DOMAIN,qt.haitangw.net,reject
 DOMAIN,nres-adg-static.pstatic.net,reject
-DOMAIN,tdnsstic1.cn,reject
 DOMAIN,gateway.sogou.com,reject
 DOMAIN,cstat.g.aaplimg.com,reject
 DOMAIN,ynuf.aliapp.org,reject
@@ -1517,7 +1516,7 @@ DOMAIN,iceudpstat.xdrtc.com,reject
 DOMAIN,applog.uc.cn.lan,reject
 DOMAIN,ubt.hellobike.com,reject
 DOMAIN,uc-track-gl.heytapmobi.com,reject
-DOMAIN,api.qishui.com.230b2a2545cfa773.queniuck.com,reject
+DOMAIN,230b2a2545cfa773.queniuck.com,reject
 DOMAIN,tracking.dlbrowser.com,reject
 DOMAIN,tg.123709.xyz,reject
 DOMAIN,672163.coupons,reject
@@ -1552,6 +1551,14 @@ DOMAIN,197kpdz.com,reject
 DOMAIN,i1.go2yd.com,reject
 DOMAIN,tb6999.com,reject
 DOMAIN,256kpdz.com,reject
+DOMAIN,3.se2208hu.cc,reject
+DOMAIN,m1e3hifb.wbzr100.com,reject
+DOMAIN,yrdgycacwd18.com,reject
+DOMAIN,jsppfqzqv.mcapxr.cn,reject
+DOMAIN,cdppdgwrq.mcapxr.cn,reject
+DOMAIN,6hqp8y5w.idtad523.top,reject
+DOMAIN,gbe29fb.cdn.zjedge.xopo11ek.com,reject
+DOMAIN,s1dxptru.boey2012.com,reject
 DOMAIN,k3l.cn,reject
 DOMAIN,vip.k3l.cn,reject
 DOMAIN,hnr.scjpqut.cn,reject

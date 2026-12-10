@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-10 10:02:00（北京时间）
-# 规则总数: 145730
+# 更新时间: 2026-12-11 03:06:29（北京时间）
+# 规则总数: 145728
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -1618,6 +1618,7 @@
 23.195.91.195 block
 23.231.151.252 block
 23.83.67.164 block
+230b2a2545cfa773.queniuck.com block
 2317786.com block
 23263.ooo block
 2330.com block
@@ -19171,7 +19172,6 @@ api.pubfinity.com block
 api.push.daoyoudao.com block
 api.push.le.com block
 api.qcmm07.com block
-api.qishui.com.230b2a2545cfa773.queniuck.com block
 api.qttunion.com block
 api.qvpublish.com block
 api.ra2.xlmc.sec.miui.com block
@@ -58152,7 +58152,6 @@ hccms.com.cn block
 hcdjy.xyz block
 hcdnd101.sme block
 hcdnpe.iareduceri.ro block
-hcdnw123.vip.foreign.cdnhwcibv122.com block
 hcfarche.help block
 hcfbcuapo.com block
 hcg.cloudreach.ru block
@@ -121359,7 +121358,6 @@ tdkaapcziaoty.website block
 tdlorohhj.com block
 tdmogwlkwcgiu.site block
 tdnqgundzquge.website block
-tdnsstic1.cn block
 tdoqiajej.xyz block
 tdor-smetrics.td.com block
 tdp1.vivabox.es block

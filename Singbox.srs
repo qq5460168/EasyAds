@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-10 10:01:59（北京时间）
-# 规则总数: 145730
+# 更新时间: 2026-12-11 03:06:29（北京时间）
+# 规则总数: 145728
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -1619,6 +1619,7 @@ domain: 23.109.87.123, policy: reject
 domain: 23.195.91.195, policy: reject
 domain: 23.231.151.252, policy: reject
 domain: 23.83.67.164, policy: reject
+domain: 230b2a2545cfa773.queniuck.com, policy: reject
 domain: 2317786.com, policy: reject
 domain: 23263.ooo, policy: reject
 domain: 2330.com, policy: reject
@@ -19172,7 +19173,6 @@ domain: api.pubfinity.com, policy: reject
 domain: api.push.daoyoudao.com, policy: reject
 domain: api.push.le.com, policy: reject
 domain: api.qcmm07.com, policy: reject
-domain: api.qishui.com.230b2a2545cfa773.queniuck.com, policy: reject
 domain: api.qttunion.com, policy: reject
 domain: api.qvpublish.com, policy: reject
 domain: api.ra2.xlmc.sec.miui.com, policy: reject
@@ -58153,7 +58153,6 @@ domain: hccms.com.cn, policy: reject
 domain: hcdjy.xyz, policy: reject
 domain: hcdnd101.sme, policy: reject
 domain: hcdnpe.iareduceri.ro, policy: reject
-domain: hcdnw123.vip.foreign.cdnhwcibv122.com, policy: reject
 domain: hcfarche.help, policy: reject
 domain: hcfbcuapo.com, policy: reject
 domain: hcg.cloudreach.ru, policy: reject
@@ -121360,7 +121359,6 @@ domain: tdkaapcziaoty.website, policy: reject
 domain: tdlorohhj.com, policy: reject
 domain: tdmogwlkwcgiu.site, policy: reject
 domain: tdnqgundzquge.website, policy: reject
-domain: tdnsstic1.cn, policy: reject
 domain: tdoqiajej.xyz, policy: reject
 domain: tdor-smetrics.td.com, policy: reject
 domain: tdp1.vivabox.es, policy: reject

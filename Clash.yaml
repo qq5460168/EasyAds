@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-12-10 10:01:59（北京时间）
-# 规则总数: 145730
+# 更新时间: 2026-12-11 03:06:28（北京时间）
+# 规则总数: 145728
 
 payload:
   - '0.myikas.com'
@@ -1619,6 +1619,7 @@ payload:
   - '23.195.91.195'
   - '23.231.151.252'
   - '23.83.67.164'
+  - '230b2a2545cfa773.queniuck.com'
   - '2317786.com'
   - '23263.ooo'
   - '2330.com'
@@ -19172,7 +19173,6 @@ payload:
   - 'api.push.daoyoudao.com'
   - 'api.push.le.com'
   - 'api.qcmm07.com'
-  - 'api.qishui.com.230b2a2545cfa773.queniuck.com'
   - 'api.qttunion.com'
   - 'api.qvpublish.com'
   - 'api.ra2.xlmc.sec.miui.com'
@@ -58153,7 +58153,6 @@ payload:
   - 'hcdjy.xyz'
   - 'hcdnd101.sme'
   - 'hcdnpe.iareduceri.ro'
-  - 'hcdnw123.vip.foreign.cdnhwcibv122.com'
   - 'hcfarche.help'
   - 'hcfbcuapo.com'
   - 'hcg.cloudreach.ru'
@@ -121360,7 +121359,6 @@ payload:
   - 'tdlorohhj.com'
   - 'tdmogwlkwcgiu.site'
   - 'tdnqgundzquge.website'
-  - 'tdnsstic1.cn'
   - 'tdoqiajej.xyz'
   - 'tdor-smetrics.td.com'
   - 'tdp1.vivabox.es'

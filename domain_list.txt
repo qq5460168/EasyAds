@@ -1,6 +1,6 @@
 # EasyAds 纯域名列表
-# 生成时间: 2026-12-10 10:01:56（北京时间）
-# 共 145672 个域名
+# 生成时间: 2026-12-11 03:06:27（北京时间）
+# 共 145679 个域名
 
 0.myikas.com
 0.net.easyjet.com
@@ -1616,6 +1616,7 @@
 23.195.91.195
 23.231.151.252
 23.83.67.164
+230b2a2545cfa773.queniuck.com
 2317786.com
 23263.ooo
 2330.com
@@ -2093,6 +2094,7 @@
 3.cn
 3.guidaye.com
 3.hlg102a.cc
+3.se2208hu.cc
 3.ssqzj.com
 3.www.02952346.xyz
 3.www.09284291.xyz
@@ -4840,6 +4842,7 @@
 6h6pdph56.com
 6hcht7x5.bohem1apred0m.ru
 6hejing.cn
+6hqp8y5w.idtad523.top
 6hrfl.gjgn5bwhpn4jx99og4py5yervch.cfd
 6huu.com
 6i.bracket-fern.ru
@@ -19156,7 +19159,6 @@ api.pubfinity.com
 api.push.daoyoudao.com
 api.push.le.com
 api.qcmm07.com
-api.qishui.com.230b2a2545cfa773.queniuck.com
 api.qttunion.com
 api.qvpublish.com
 api.ra2.xlmc.sec.miui.com
@@ -30056,6 +30058,7 @@ cdp.asia
 cdp.cifinancial.com
 cdp.cloud.unity.cn
 cdp.yna.co.kr
+cdppdgwrq.mcapxr.cn
 cdptracker.hocmai.com.vn
 cdr.r0cketf2rm.ru
 cdrhialzwntyu.store
@@ -53168,6 +53171,7 @@ gbcxsgsjbemty.site
 gbdifgyealbpd.site
 gbdkbtuzvqrun.fun
 gbdoyxqikbvfigb.xyz
+gbe29fb.cdn.zjedge.xopo11ek.com
 gbede.com
 gbedxtcoyviwt.space
 gbengene.com
@@ -68096,6 +68100,7 @@ jsonads.upnerd.net
 jsonatm-wss.broker.tplay.qq.com
 jspg.cc
 jspgnugrjlvar.xyz
+jsppfqzqv.mcapxr.cn
 jspqms.bellevue-ferienhaus.de
 jsqlysrsrfauh.website
 jsqmt.qq.c
@@ -76950,6 +76955,7 @@ m17d1e83q.com
 m18.d7mbbmer1d.ru
 m1c8.quartz-ace.ru
 m1dr52xc.windbioom.ru
+m1e3hifb.wbzr100.com
 m1jm3nzf2.com
 m1mqxniout5wul4jv99ikjcjmve.rest
 m1neqpy21w9hgm.cfd
@@ -104874,6 +104880,7 @@ s18a.biz
 s1918.cc
 s19a.biz
 s1cta.com
+s1dxptru.boey2012.com
 s1m.mediav.com
 s1m4nohq.de
 s1r.zerkalo.io
@@ -121307,7 +121314,6 @@ tdkaapcziaoty.website
 tdlorohhj.com
 tdmogwlkwcgiu.site
 tdnqgundzquge.website
-tdnsstic1.cn
 tdoqiajej.xyz
 tdor-smetrics.td.com
 tdp1.vivabox.es
@@ -143198,6 +143204,7 @@ yr-names.click
 yr2spd4ucy.com
 yraexzjnxasnz.site
 yrbkentraps.life
+yrdgycacwd18.com
 yrdsdifwwlicc.site
 yrduojmxtuhqs.space
 yrepmy.jochen-schweizer.de

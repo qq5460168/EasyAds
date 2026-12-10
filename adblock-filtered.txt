@@ -1471,7 +1471,6 @@
 ||musicserver.haitangw.cc^
 ||qt.haitangw.net^
 ||nres-adg-static.pstatic.net^
-||tdnsstic1.cn^
 ||gateway.sogou.com^
 ||cstat.g.aaplimg.com^
 ||ynuf.aliapp.org^
@@ -1521,7 +1520,7 @@
 ||applog.uc.cn.lan^
 ||ubt.hellobike.com^
 ||uc-track-gl.heytapmobi.com^
-||api.qishui.com.230b2a2545cfa773.queniuck.com^
+||230b2a2545cfa773.queniuck.com^
 ||tracking.dlbrowser.com^
 ||tg.123709.xyz^
 ||672163.coupons^
@@ -1556,6 +1555,14 @@
 ||i1.go2yd.com^
 ||tb6999.com^
 ||256kpdz.com^
+||3.se2208hu.cc^
+||m1e3hifb.wbzr100.com^
+||yrdgycacwd18.com^
+||jsppfqzqv.mcapxr.cn^
+||cdppdgwrq.mcapxr.cn^
+||6hqp8y5w.idtad523.top^
+||gbe29fb.cdn.zjedge.xopo11ek.com^
+||s1dxptru.boey2012.com^
 ||k3l.cn^
 ||vip.k3l.cn^
 ||hnr.scjpqut.cn^

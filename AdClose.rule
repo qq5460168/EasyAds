@@ -1,6 +1,6 @@
 # Adclose规则 - 自动生成
-# 更新时间: 2026-12-10 10:02:00（北京时间）
-# 规则总数: 145730
+# 更新时间: 2026-12-11 03:06:29（北京时间）
+# 规则总数: 145728
 
 domain, 0.myikas.com
 domain, 0.net.easyjet.com
@@ -1618,6 +1618,7 @@ domain, 23.109.87.123
 domain, 23.195.91.195
 domain, 23.231.151.252
 domain, 23.83.67.164
+domain, 230b2a2545cfa773.queniuck.com
 domain, 2317786.com
 domain, 23263.ooo
 domain, 2330.com
@@ -19171,7 +19172,6 @@ domain, api.pubfinity.com
 domain, api.push.daoyoudao.com
 domain, api.push.le.com
 domain, api.qcmm07.com
-domain, api.qishui.com.230b2a2545cfa773.queniuck.com
 domain, api.qttunion.com
 domain, api.qvpublish.com
 domain, api.ra2.xlmc.sec.miui.com
@@ -58152,7 +58152,6 @@ domain, hccms.com.cn
 domain, hcdjy.xyz
 domain, hcdnd101.sme
 domain, hcdnpe.iareduceri.ro
-domain, hcdnw123.vip.foreign.cdnhwcibv122.com
 domain, hcfarche.help
 domain, hcfbcuapo.com
 domain, hcg.cloudreach.ru
@@ -121359,7 +121358,6 @@ domain, tdkaapcziaoty.website
 domain, tdlorohhj.com
 domain, tdmogwlkwcgiu.site
 domain, tdnqgundzquge.website
-domain, tdnsstic1.cn
 domain, tdoqiajej.xyz
 domain, tdor-smetrics.td.com
 domain, tdp1.vivabox.es
