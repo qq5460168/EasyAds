@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-13 07:34:30（北京时间）
-# 规则总数: 145728
+# 更新时间: 2026-12-13 18:59:46（北京时间）
+# 规则总数: 145734
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -1279,6 +1279,7 @@ domain: 1p9i3v5kwynuc6k86.cfd, policy: reject
 domain: 1pamm.ru, policy: reject
 domain: 1paujqtq9.com, policy: reject
 domain: 1phwsssa.t0rchbasil.ru, policy: reject
+domain: 1pondo.com, policy: reject
 domain: 1pqfa71mc.de, policy: reject
 domain: 1ps6e7sort397gy9.edge46.testandtarget.omniture.com, policy: reject
 domain: 1pt7wq8di.com, policy: reject
@@ -25707,6 +25708,7 @@ domain: bloom331.top, policy: reject
 domain: bloomreach.co, policy: reject
 domain: bloomscrappy.cfd, policy: reject
 domain: bloomshift.takeoverspring.in.net, policy: reject
+domain: bloomw6f.pbrzakk.com.cn, policy: reject
 domain: blotchinvestigation.com, policy: reject
 domain: blotecardthumb.com, policy: reject
 domain: blottermorabit.cyou, policy: reject
@@ -68811,6 +68813,7 @@ domain: k4myh5.go1dkamy5hev.ru, policy: reject
 domain: k4n7a3n.favour128influen.coupons, policy: reject
 domain: k4q8m.plum8express.coupons, policy: reject
 domain: k50.rtl2.de, policy: reject
+domain: k50202.com, policy: reject
 domain: k5567.vip, policy: reject
 domain: k55p9ka2.de, policy: reject
 domain: k5802.com, policy: reject
@@ -69216,6 +69219,7 @@ domain: kdxlpbysvcnsv.site, policy: reject
 domain: kdxnbakqw.net, policy: reject
 domain: kdyqqaaksjlaq.com, policy: reject
 domain: kdzzxxjgdhgqm.online, policy: reject
+domain: ke5qjayz.nxudxjlgxep.love2077.com, policy: reject
 domain: ke824071.xyz, policy: reject
 domain: keaehnqqllvkj.online, policy: reject
 domain: keajs.com, policy: reject
@@ -115840,6 +115844,7 @@ domain: st.vq.ku6.cn, policy: reject
 domain: st.wir-entdecken-bayern.de, policy: reject
 domain: st.yandexadexchange.net, policy: reject
 domain: st.yengo.com, policy: reject
+domain: st09.cc, policy: reject
 domain: st0ne-rn.mile163stone.coupons, policy: reject
 domain: st0ne-vvyrd.stone48tyranny.coupons, policy: reject
 domain: st0nsy.sun5t0ne.ru, policy: reject
@@ -145384,6 +145389,7 @@ domain: ztumuvofzbfe.com, policy: reject
 domain: ztvbtdnljmbaa.website, policy: reject
 domain: ztvlz.fapnado.xxx, policy: reject
 domain: ztvzfq.com, policy: reject
+domain: ztwykw36.com, policy: reject
 domain: ztwynkeinevag.website, policy: reject
 domain: ztxbd.com, policy: reject
 domain: ztxh-bj.com, policy: reject

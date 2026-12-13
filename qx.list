@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-13 07:34:28（北京时间）
+# 更新时间: 2026-12-13 18:59:44（北京时间）
 
 DOMAIN,ad.jia.360.cn,reject
 DOMAIN,ad.life.360.cn,reject
@@ -1860,6 +1860,12 @@ DOMAIN,www.vvvtl.com,reject
 DOMAIN,vvvtl.com,reject
 DOMAIN,www.665tl.com,reject
 DOMAIN,665tl.com,reject
+DOMAIN,1pondo.com,reject
+DOMAIN,st09.cc,reject
+DOMAIN,bloomw6f.pbrzakk.com.cn,reject
+DOMAIN,ke5qjayz.nxudxjlgxep.love2077.com,reject
+DOMAIN,ztwykw36.com,reject
+DOMAIN,k50202.com,reject
 DOMAIN,tt.cn,reject
 DOMAIN,ad-channel.diwodiwo.xyz,reject
 DOMAIN,ad.api.3g.youku.com,reject

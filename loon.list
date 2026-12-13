@@ -1,6 +1,6 @@
 # Loon规则由GOODBYEADS生成
-# 更新时间(北京时间): 2026-12-13 07:34:28
-# 规则统计: 总计145682条 (IP:146 DOMAIN:0 SUFFIX:145536 KEYWORD:0)
+# 更新时间(北京时间): 2026-12-13 18:59:45
+# 规则统计: 总计145688条 (IP:146 DOMAIN:0 SUFFIX:145542 KEYWORD:0)
 
 # IP规则
 IP-CIDR,10.130.208.223,REJECT,no-resolve
@@ -1365,6 +1365,7 @@ DOMAIN-SUFFIX,1p9i3v5kwynuc6k86.cfd,REJECT
 DOMAIN-SUFFIX,1pamm.ru,REJECT
 DOMAIN-SUFFIX,1paujqtq9.com,REJECT
 DOMAIN-SUFFIX,1phwsssa.t0rchbasil.ru,REJECT
+DOMAIN-SUFFIX,1pondo.com,REJECT
 DOMAIN-SUFFIX,1pqfa71mc.de,REJECT
 DOMAIN-SUFFIX,1ps6e7sort397gy9.edge46.testandtarget.omniture.com,REJECT
 DOMAIN-SUFFIX,1pt7wq8di.com,REJECT
@@ -25701,6 +25702,7 @@ DOMAIN-SUFFIX,bloom331.top,REJECT
 DOMAIN-SUFFIX,bloomreach.co,REJECT
 DOMAIN-SUFFIX,bloomscrappy.cfd,REJECT
 DOMAIN-SUFFIX,bloomshift.takeoverspring.in.net,REJECT
+DOMAIN-SUFFIX,bloomw6f.pbrzakk.com.cn,REJECT
 DOMAIN-SUFFIX,blotchinvestigation.com,REJECT
 DOMAIN-SUFFIX,blotecardthumb.com,REJECT
 DOMAIN-SUFFIX,blottermorabit.cyou,REJECT
@@ -68785,6 +68787,7 @@ DOMAIN-SUFFIX,k4myh5.go1dkamy5hev.ru,REJECT
 DOMAIN-SUFFIX,k4n7a3n.favour128influen.coupons,REJECT
 DOMAIN-SUFFIX,k4q8m.plum8express.coupons,REJECT
 DOMAIN-SUFFIX,k50.rtl2.de,REJECT
+DOMAIN-SUFFIX,k50202.com,REJECT
 DOMAIN-SUFFIX,k5567.vip,REJECT
 DOMAIN-SUFFIX,k55p9ka2.de,REJECT
 DOMAIN-SUFFIX,k5802.com,REJECT
@@ -69190,6 +69193,7 @@ DOMAIN-SUFFIX,kdxlpbysvcnsv.site,REJECT
 DOMAIN-SUFFIX,kdxnbakqw.net,REJECT
 DOMAIN-SUFFIX,kdyqqaaksjlaq.com,REJECT
 DOMAIN-SUFFIX,kdzzxxjgdhgqm.online,REJECT
+DOMAIN-SUFFIX,ke5qjayz.nxudxjlgxep.love2077.com,REJECT
 DOMAIN-SUFFIX,ke824071.xyz,REJECT
 DOMAIN-SUFFIX,keaehnqqllvkj.online,REJECT
 DOMAIN-SUFFIX,keajs.com,REJECT
@@ -115800,6 +115804,7 @@ DOMAIN-SUFFIX,st.vq.ku6.cn,REJECT
 DOMAIN-SUFFIX,st.wir-entdecken-bayern.de,REJECT
 DOMAIN-SUFFIX,st.yandexadexchange.net,REJECT
 DOMAIN-SUFFIX,st.yengo.com,REJECT
+DOMAIN-SUFFIX,st09.cc,REJECT
 DOMAIN-SUFFIX,st0ne-rn.mile163stone.coupons,REJECT
 DOMAIN-SUFFIX,st0ne-vvyrd.stone48tyranny.coupons,REJECT
 DOMAIN-SUFFIX,st0nsy.sun5t0ne.ru,REJECT
@@ -145340,6 +145345,7 @@ DOMAIN-SUFFIX,ztumuvofzbfe.com,REJECT
 DOMAIN-SUFFIX,ztvbtdnljmbaa.website,REJECT
 DOMAIN-SUFFIX,ztvlz.fapnado.xxx,REJECT
 DOMAIN-SUFFIX,ztvzfq.com,REJECT
+DOMAIN-SUFFIX,ztwykw36.com,REJECT
 DOMAIN-SUFFIX,ztwynkeinevag.website,REJECT
 DOMAIN-SUFFIX,ztxbd.com,REJECT
 DOMAIN-SUFFIX,ztxh-bj.com,REJECT

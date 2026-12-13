@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-13 07:34:30（北京时间）
-# 规则总数: 145728
+# 更新时间: 2026-12-13 18:59:47（北京时间）
+# 规则总数: 145734
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -1278,6 +1278,7 @@
 0.0.0.0 1pamm.ru
 0.0.0.0 1paujqtq9.com
 0.0.0.0 1phwsssa.t0rchbasil.ru
+0.0.0.0 1pondo.com
 0.0.0.0 1pqfa71mc.de
 0.0.0.0 1ps6e7sort397gy9.edge46.testandtarget.omniture.com
 0.0.0.0 1pt7wq8di.com
@@ -25706,6 +25707,7 @@
 0.0.0.0 bloomreach.co
 0.0.0.0 bloomscrappy.cfd
 0.0.0.0 bloomshift.takeoverspring.in.net
+0.0.0.0 bloomw6f.pbrzakk.com.cn
 0.0.0.0 blotchinvestigation.com
 0.0.0.0 blotecardthumb.com
 0.0.0.0 blottermorabit.cyou
@@ -68810,6 +68812,7 @@
 0.0.0.0 k4n7a3n.favour128influen.coupons
 0.0.0.0 k4q8m.plum8express.coupons
 0.0.0.0 k50.rtl2.de
+0.0.0.0 k50202.com
 0.0.0.0 k5567.vip
 0.0.0.0 k55p9ka2.de
 0.0.0.0 k5802.com
@@ -69215,6 +69218,7 @@
 0.0.0.0 kdxnbakqw.net
 0.0.0.0 kdyqqaaksjlaq.com
 0.0.0.0 kdzzxxjgdhgqm.online
+0.0.0.0 ke5qjayz.nxudxjlgxep.love2077.com
 0.0.0.0 ke824071.xyz
 0.0.0.0 keaehnqqllvkj.online
 0.0.0.0 keajs.com
@@ -115839,6 +115843,7 @@
 0.0.0.0 st.wir-entdecken-bayern.de
 0.0.0.0 st.yandexadexchange.net
 0.0.0.0 st.yengo.com
+0.0.0.0 st09.cc
 0.0.0.0 st0ne-rn.mile163stone.coupons
 0.0.0.0 st0ne-vvyrd.stone48tyranny.coupons
 0.0.0.0 st0nsy.sun5t0ne.ru
@@ -145383,6 +145388,7 @@
 0.0.0.0 ztvbtdnljmbaa.website
 0.0.0.0 ztvlz.fapnado.xxx
 0.0.0.0 ztvzfq.com
+0.0.0.0 ztwykw36.com
 0.0.0.0 ztwynkeinevag.website
 0.0.0.0 ztxbd.com
 0.0.0.0 ztxh-bj.com

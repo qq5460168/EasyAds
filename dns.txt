@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2026-12-13 07:34:27（北京时间）
+# Generated on 2026-12-13 18:59:44（北京时间）
 
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
@@ -1867,6 +1867,12 @@
 ||vvvtl.com^
 ||www.665tl.com^
 ||665tl.com^
+||1pondo.com^
+||st09.cc^
+||bloomw6f.pbrzakk.com.cn^
+||ke5qjayz.nxudxjlgxep.love2077.com^
+||ztwykw36.com^
+||k50202.com^
 ||tt.cn^
 ||ad-channel.diwodiwo.xyz^
 ||ad.api.3g.youku.com^
