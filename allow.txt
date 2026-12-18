@@ -1,5 +1,5 @@
 [Adblock Plus 2.0]
-! 规则更新时间: 2026-12-18 18:13:56
+! 规则更新时间: 2026-12-19 01:11:59
 ! 有效规则数量: 4457 条
 ! 项目地址: https://github.com/qq5460168/EasyAds
 ! 请不要删除此头部，用于规则识别和更新
@@ -1775,8 +1775,8 @@
 @@||ziyuan.guwendao.net^
 @@||zmde.yijoys.com^
 @@||zodgame.xyz^
-@@||v4-tube.adukwai.com^$important
-@@||v2-tube.adukwai.com^$important
+@@||v4-tube.adukwai.com^
+@@||v2-tube.adukwai.com^
 @@||alb-jjexm35p5nv4ven8gt.cn-shenzhen.alb.aliyuncsslb.com^
 @@||appcfg.v.qq.com^
 @@||m-api.uc.cn^
@@ -2223,6 +2223,7 @@
 @@||cibntv.net^
 @@||qr.cp31.ott.cibntv.net^
 @@||heyi-acs.cp31.ott.cibntv.net^
+@@||as.baidu.com^
 @@||mo.baidu.com^
 @@||api.map.baidu.com^
 @@||map.baidu.com^
@@ -2659,7 +2660,6 @@
 @@||mcdn.bilivideo.cn^
 @@||space.bilibili.com^
 @@||upos-sz-*.bilivideo.com^
-@@||dftoutiao.com^
 @@||mcs.snssdk.com^
 @@||v9-x.toutiaovod.com^
 @@||p9-sign.toutiaoimg.com^

@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-18 18:13:55（北京时间）
-# 规则总数: 145734
+# 更新时间: 2026-12-19 01:11:59（北京时间）
+# 规则总数: 145916
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -75,6 +75,7 @@
 00404850.xyz block
 00427011ae.com block
 004477.com block
+0046fgek.gg block
 005www11w.top block
 00601015.com block
 00609c257b.com block
@@ -1766,6 +1767,7 @@
 27.27166780.vip block
 27.darkw1re.ru block
 27.fr1zzlepit.ru block
+270.ag block
 2708mc.bo2cdk.com block
 2708tc.cw060d.com block
 271.ox6qoeg36fut1vlfooyq2vvtxhgcl.cfd block
@@ -6065,6 +6067,7 @@
 91lo3d60.com block
 91m86cthei7kj1l.cfd block
 91p20.space block
+91p789.com block
 91pions.com block
 91polkmj.com block
 91scjctf.com block
@@ -6927,6 +6930,7 @@ a.qunzou.com block
 a.quora.com block
 a.r8lnet.com block
 a.rb-ya.ru block
+a.realsrv.com block
 a.redbrickhealth.com block
 a.redd.porn block
 a.reissue2871.xyz block
@@ -11873,6 +11877,7 @@ aclordi.actonservice.com block
 aclsryosxhk.com block
 aclyjcwdjpqns.space block
 acm.dzwww.com block
+acm.miaozhen.com block
 acme.vidox.net block
 acms.saleseos.com block
 acmsa.com.ar block
@@ -12286,6 +12291,7 @@ ad.animeitaly.tv block
 ad.anuntis.com block
 ad.api.3g.tudou.com block
 ad.api.3g.youku.com block
+ad.api.io.mi.com block
 ad.api.mobile.youku.com block
 ad.api.moji.com block
 ad.api.yyapi.net block
@@ -12433,6 +12439,7 @@ ad.intools.dev block
 ad.iot.360.cn block
 ad.ipadview.com block
 ad.iplayer.org block
+ad.iqiyi.com block
 ad.iwhop.cn block
 ad.jamba.net block
 ad.jamster.co.uk block
@@ -12603,6 +12610,7 @@ ad.sunflower.vn block
 ad.sxp.smartclip.net block
 ad.szexneked.hu block
 ad.szhsx.net block
+ad.t.qq.com block
 ad.takasu.co.jp block
 ad.tatatimes.com block
 ad.tbn.ru block
@@ -12688,6 +12696,7 @@ ad.zdworks.com block
 ad.zetacx.net block
 ad.zhangyue.com block
 ad.zhidian3g.cn block
+ad.zhihu.com block
 ad.zhuanzhuan.com block
 ad.zijieapi.com block
 ad.zing.vn block
@@ -12988,6 +12997,7 @@ adcloud.jp block
 adcloud.net block
 adcn.stormw1ng.ru block
 adcolo.com block
+adcolony.cn block
 adcolony.com block
 adcome.cn block
 adconion.com block
@@ -13168,6 +13178,7 @@ adeptmight.pro block
 adeptoksuspicion.com block
 ader.mobi block
 adevbom.com block
+adevent.top block
 adeventtracker.spotify.com block
 adeventtrackermonitoring.spotify.com block
 adevppl.com block
@@ -13455,6 +13466,8 @@ admarket.mobi block
 admarketing.yahoo.net block
 admarketplace.net block
 admarvel.s3.amazonaws.com block
+admaster.cn block
+admaster.com block
 admaster.com.cn block
 admasters.media block
 admax.network block
@@ -13588,6 +13601,7 @@ adnami.io block
 adnami2.io block
 adncdn.net block
 adncdnend.azureedge.net block
+adnet.163.com block
 adnet.asahi.com block
 adnet.biz block
 adnet.de block
@@ -13776,6 +13790,7 @@ adping.qq.com block
 adpinion.com block
 adpionier.de block
 adplatform.vrtcal.com block
+adplay.tudou.com block
 adplus.goo.mx block
 adplushub.com block
 adpluto.com block
@@ -13931,6 +13946,7 @@ ads-thanhnien-vn.cdn.ampproject.org block
 ads-tracking.beop.io block
 ads-tracking.collectiveaudience.co block
 ads-trk.vidible.tv block
+ads-twitter.cn block
 ads-twitter.com block
 ads-union.jd.com block
 ads-video-1251524319.cos.ap-shanghai.myqcloud.com block
@@ -13939,6 +13955,7 @@ ads-video-qc.xhscdn.com block
 ads-vp5.xhscdn.com block
 ads-yallo-production.imgix.net block
 ads.123net.jp block
+ads.163.com block
 ads.1thegioi.vn block
 ads.568play.vn block
 ads.5ci.lt block
@@ -14240,6 +14257,7 @@ ads.program3.com block
 ads.proxibid.com block
 ads.psd2html.com block
 ads.pubmatic.com block
+ads.qq.com block
 ads.quoka.de block
 ads.raidrive.com block
 ads.reader.yueyouxs.com block
@@ -14318,6 +14336,8 @@ ads.ultraviewer.net block
 ads.uncrate.com block
 ads.undertone.com block
 ads.union.jd.com block
+ads.unity.cn block
+ads.unity.com block
 ads.usatoday.com block
 ads.uutest.cn block
 ads.v3mh.com block
@@ -14473,6 +14493,7 @@ adscholar.com block
 adscience.nl block
 adscienceltd.com block
 adsclick.qq.com block
+adsclick.youku.com block
 adsclick.yx.js.cn block
 adsco.re block
 adscore.com block
@@ -14668,7 +14689,9 @@ adsmind.gdtimg.com.svideolego-dk.sched.dcloudstc.com block
 adsmind.tc.qq.com block
 adsmind.ugdtimg.com block
 adsmo.ru block
+adsmogo.cn block
 adsmogo.com block
+adsmogo.org block
 adsmoloco.com block
 adsmrapi.imbc.com block
 adsnative.com block
@@ -14843,8 +14866,11 @@ adtd.parfumdreams.se block
 adtec.ru block
 adtech-events.bookmyshow.com block
 adtech-prod.nikecloud.com block
+adtech.cn block
+adtech.com block
 adtech.de block
 adtech.fr block
+adtech.net block
 adtech.us block
 adtech.vivimedia.it block
 adtech.yahooinc.com block
@@ -15054,6 +15080,7 @@ advertising-cdn.com block
 advertising-cdn.dpgmedia.cloud block
 advertising.amazon.com block
 advertising.apple.com block
+advertising.cn block
 advertising.com block
 advertising.goldseek.com block
 advertising.ntuplay.xyz block
@@ -15268,6 +15295,7 @@ adztech-delivery.reviveservers.com block
 adztech-images.reviveservers.com block
 ae-gb.mgid.com block
 ae-go.experian.com block
+ae.bdstatic.com block
 ae.cobweb.com block
 ae.iads.unity3d.com block
 ae.rstrix.com block
@@ -16655,6 +16683,7 @@ alhkanbodrbve.online block
 alhuyexms.xyz block
 ali-ad.a.yximgs.com block
 ali-p2p-v2.pull.yximgs.com block
+ali-p2p.pull.yximgs.com block
 ali-pro-origin-pull.kwai.net.iberostar.com block
 ali-pro-pull.kwai.net.iberostar.com block
 ali-stats.jpush.cn block
@@ -18188,6 +18217,7 @@ analytics.upworthy.com block
 analytics.urban-vpn.com block
 analytics.us.archive.org block
 analytics.us.tiktok.com block
+analytics.usecalcpro.com block
 analytics.uwindsor.ca block
 analytics.uxmetrics.com block
 analytics.valheimgamer.com block
@@ -18831,6 +18861,8 @@ ap.dongqiudi.com block
 ap.hibbett.com block
 ap.quadient.com block
 ap.shouta.co block
+ap.unity.cn block
+ap.unity.com block
 apac-go.experian.com block
 apac.adpinfo.com block
 apac.juniper.net block
@@ -19165,6 +19197,7 @@ api.nuitetoile.coupons block
 api.open.adsaide.cn block
 api.optimizely.com block
 api.orbit6crate.coupons block
+api.packmusicpro.fun block
 api.pingstart.com block
 api.playlet.qq.com block
 api.plyair.com block
@@ -19258,6 +19291,7 @@ api2.appsflyer.com block
 api2.boclinkads.com block
 api2.branch.io block
 api2.dealmoon.cn block
+api2.e.kuaishou.com block
 api2.kwaixiaodian.com block
 api2.play.cn block
 api3-normal-c.amemv.com block
@@ -19308,6 +19342,7 @@ apistat.wasu.cn block
 apistats.rg.ru block
 apitiny.net block
 apiv2.tiin.vn block
+apiv4.anythinktech.com block
 apiv4.subiz.com block
 apiwmda.58.com.cn block
 apiyd.my91app.com block
@@ -20396,6 +20431,7 @@ applinks.truckersnearby.com block
 applinks.xdressr.com block
 applinks.zerista.com block
 applog-perf.uc.cn block
+applog.bytedance.net block
 applog.lc.quark.cn block
 applog.mobike.com block
 applog.musical.ly block
@@ -20602,6 +20638,7 @@ apvroftoomqjy.site block
 apwip-dev.actonservice.com block
 apwip.actonservice.com block
 apwvpevrbwywa.space block
+apx.exelator.com block
 apxadtracking.net block
 apxcgyevjvkek.website block
 apxl.io block
@@ -27819,6 +27856,7 @@ bvr.snva.jp block
 bvraciedl.com block
 bvrigohidxggr.site block
 bvrukrud.com block
+bvrwsn.dkwadrat.pl block
 bvryckykikvhh.website block
 bvsfv6.com block
 bvsigljmlt.com block
@@ -28079,6 +28117,7 @@ bzqxze.remixshop.com block
 bzrbogvpueuwa.site block
 bzres.yigomob.com block
 bzrnuixuklcew.space block
+bzsfvi.fnacpro.com block
 bzuaqh.roan.nl block
 bzuh3qw6t7aq.top block
 bzvxbpkdhrzxw.online block
@@ -29121,6 +29160,7 @@ cas.bugly.qq.com block
 cas.clickability.com block
 cas.criteo.com block
 cas3bx.smartb0x.ru block
+casalemedia.cn block
 casalemedia.com block
 casalmedia.com block
 casaltyar.cfd block
@@ -29497,6 +29537,7 @@ ccportal.iad.apple.com block
 ccppiuwqqlkmu.online block
 ccpvyfutedboz.site block
 ccr.yxdown.com block
+ccrgt.com block
 ccrjgfkrpeifj.space block
 ccrsbdxgwiblm.site block
 ccs.cdocker401.com block
@@ -29608,6 +29649,7 @@ cdn-settings.segment.com block
 cdn-t.b5c1d2e8c9982e3b965a27ac72ru7284cc.com block
 cdn-test.mouseflow.com block
 cdn-thinkresult.revive-adserver.net block
+cdn-tos-cn.bytedance.net block
 cdn.004999.xyz block
 cdn.007moms.com block
 cdn.0i-i0.com block
@@ -30617,6 +30659,7 @@ chart.dk block
 chartactiveuncertain.com block
 chartbeat.com block
 chartbeat.net block
+chartboost.cn block
 chartboost.com block
 chartec.actonservice.com block
 charter.makere5ide7t.ru block
@@ -31772,6 +31815,7 @@ click.freepopnews.skin block
 click.gamersky.com block
 click.glamsquad.com block
 click.googleanalytics.com block
+click.hm.baidu.com block
 click.hooligapps.com block
 click.hunantv.com block
 click.instacartemail.com block
@@ -32338,10 +32382,12 @@ cm.jd.com block
 cm.kwad.com block
 cm.l.qq.com block
 cm.mct01.com block
+cm.miaozhen.com block
 cm.netseer.com block
 cm.nordvpn.com block
 cm.p4p.cn.yahoo.com block
 cm.passport.iqiyi.com block
+cm.pos.baidu.com block
 cm.prodo.com block
 cm5zpr3ljbkfnjolywmqp3v9oj98.rest block
 cm65.com block
@@ -33509,6 +33555,7 @@ connect.news.evergreenhealth.com block
 connect.nfd.hcahealthcare.com block
 connect.northoaks.org block
 connect.opendoorerp.com block
+connect.pacificprospect.com block
 connect.palomarhealth.org block
 connect.partner-connect.netapp.com block
 connect.pixellot.link block
@@ -33818,6 +33865,7 @@ content22.citibank.com.au block
 content22.citibankonline.com block
 content22.online.citi.com block
 contentabc.com block
+contentad.net block
 contentblanksupersede.com block
 contentcave.co.kr block
 contentclick.co.uk block
@@ -33831,6 +33879,7 @@ contents.pwc.com block
 contentspotions.com block
 contestjoe.com block
 context.hotline.ua block
+contextweb.cn block
 contextweb.com block
 contineljs.com block
 continentalgroup.net.in block
@@ -34554,11 +34603,14 @@ cpro.baidu.com block
 cpro.baidustatic.com block
 cpro.bdrmb.cn block
 cpro.fangtoo.com block
+cpro.tieba.baidu.com block
 cpro.xixiliya.cn block
 cpro.zhidao.baidu.com block
 cpro.zol.com.cn block
 cpro1.edushi.com block
+cpro2.baidu.cn block
 cpro2.baidu.com block
+cpro2.baidustatic.com block
 cpro88.vip block
 cps.360buy.com block
 cpscvonbgxn.com block
@@ -36167,6 +36219,8 @@ d.skk.moe block
 d.sondakika.com block
 d.sourcepoint.capitalfm.com block
 d.stay-app.com block
+d.tacticpromilitary.com.ua block
+d.tacticproua.bmplatform.com.ua block
 d.thelocal.com block
 d.tjgxzs.com block
 d.tonghua5.com block
@@ -38485,6 +38539,7 @@ data.sec.miui.com block
 data.securemetrics-apple.com block
 data.seeyouyima.com block
 data.segugio.it block
+data.semanticprofileemail.test.ajo.adobe.com block
 data.service.aware.com.au block
 data.service.cfs.com.au block
 data.service.colonialfirststate.com.au block
@@ -39992,6 +40047,7 @@ deyswaxer.help block
 dezcom.com block
 dezfu.com block
 dezna.online block
+df-mic.mob.com block
 df.huya.com block
 df.tanx.com block
 df0pmigc8xs70.cloudfront.net block
@@ -40011,6 +40067,7 @@ df77.com block
 df7d4eecab.ccc9c93083.com block
 df80k0z3fi8zg.cloudfront.net block
 df888.eastday.com block
+dfad.126.net block
 dfad.dfdaily.com block
 dfadas13.com block
 dfaikhkm.xyz block
@@ -41901,6 +41958,8 @@ dominservers.xyz block
 domipush.com block
 domnlk.com block
 domob.cn block
+domob.com.cn block
+domob.net block
 domobcdn.com block
 domorewithless.adp.ca block
 dompeterapp.com block
@@ -42075,6 +42134,7 @@ doublersnakes.qpon block
 doublestat.info block
 doublestatement.com block
 doubletag.run block
+doubleverify.cn block
 doubleverify.com block
 doubleview.online block
 doublyracism.com block
@@ -42758,6 +42818,7 @@ dsp.wtf block
 dsp.xapads.com block
 dsp.youdao.com block
 dsp5stero.com block
+dspimg.dftoutiao.com block
 dsplog-adnet.vivo.com.cn block
 dsplog.vivo.com.cn block
 dspmnt.autohome.com.cn block
@@ -46084,6 +46145,7 @@ en-gb.siemensplmevents.com block
 en-log.vietnamplus.vn block
 en-sg.siemensplmevents.com block
 en-us.coloplastcare.com block
+en.btcprofit.we-trck.com block
 en.shenyun.com block
 en.shenyun.org block
 en.taichuan.com block
@@ -49043,6 +49105,7 @@ fc28ca04e2.a89da11668.com block
 fc2plus.site block
 fc2ppvdb.live block
 fc3ppv.xyz block
+fc3tn.baidu.com block
 fc4dbbbab7.b46c27d3ea.com block
 fc5d7c4624.com block
 fc98798bca.a431d890c6.com block
@@ -53532,6 +53595,7 @@ genix-dk4.pages.dev block
 genmonet.com block
 genre-difficulty-whatever-responding.trycloudflare.com block
 genregluten.qpon block
+genretrucklooksvalueframe.net block
 genshuixue.com block
 gensonal.com block
 gentags.com block
@@ -53838,6 +53902,7 @@ get.vent.co block
 get.vero.co block
 get.vida.co block
 get.videokits.com block
+get.videoxke.com block
 get.viggo.com block
 get.viggo.energy block
 get.watchcat.app block
@@ -60787,6 +60852,7 @@ hvywllhiwgbjj.icu block
 hvyzobgbeoqgg.website block
 hw-ot-ad.a.yximgs.com block
 hw-p2p-pull.video-voip.com block
+hw-p2p-v2.pull.yximgs.com block
 hw-p2p.pull.yximgs.com block
 hw-t.hypers.com.cn block
 hw2umknokjpc5eiwe8353f.cfd block
@@ -61295,6 +61361,7 @@ iabgvi.usadosbr.com block
 iabusprivacy.pmc.com block
 iacasjezogonf.online block
 iachimocribral.qpon block
+iacpromotion.s3.amazonaws.com block
 iad-01.braze.com block
 iad-02.braze.com block
 iad-03.appboy.com block
@@ -61365,6 +61432,7 @@ iarekbazzdlqm.space block
 iarofhjdkxwyp.store block
 ias-feeds-cn.heytapmobi.com block
 iasbetaffiliates.com block
+iasds01.com block
 iasia99.com block
 iask.qq.com block
 iatoex.kahve.com block
@@ -63478,8 +63546,10 @@ indexad.net block
 indexedmesquit.help block
 indexeseconomicsenrage.com block
 indexeslaughter.com block
+indexexchange.com block
 indexstat.index.hu block
 indexstats.com block
+indexww.cn block
 indexww.com block
 india.notifysrv.com block
 indian-lotus.cc block
@@ -65361,6 +65431,7 @@ ironpebbleantecedent.com block
 ironpine.rockpine.in.net block
 ironsource.mobi block
 ironsrc.com block
+ironsrc.mobi block
 ironsteel.f2bricat9sar.ru block
 ironwood812.bargainbridge1.coupons block
 ironyjav09212026.shop block
@@ -66881,6 +66952,7 @@ jhroaxkfpczxw.website block
 jhsbmugmlukjf.online block
 jhtaueorxxjyg.online block
 jhtcdj.com block
+jhtt.720lu.com block
 jhuzffeiiargq.space block
 jhvchv.xyz block
 jhvhdrawls.cfd block
@@ -68582,6 +68654,7 @@ jxlichhgbkxmo.website block
 jxljlmikdnsfb.store block
 jxlnzhbmqfujt.online block
 jxlog.istreamsche.com block
+jxlog.ksads.com block
 jxlqgs.com block
 jxlujmgg.xyz block
 jxmiyrh.icu block
@@ -69603,6 +69676,7 @@ kighmh.nelson.nl block
 kihbjhizmskug.online block
 kihlajvambz.com block
 kihudevo.pro block
+kiiewncsjkmon.site block
 kiijuuntjunmd.site block
 kiitsl.icu block
 kijbwvznaofju.website block
@@ -72776,6 +72850,7 @@ liioyifwisc.com block
 liitwrz.icu block
 lijawxhfip.com block
 lijie.in block
+lijit.com block
 lijjk.space block
 lijqfqpdavjhs.store block
 lijunkai.com block
@@ -74431,6 +74506,7 @@ lnzsinagpafgv.website block
 lo42y56tmy.com block
 lo68g.darkw1re.ru block
 loachuvachu.net block
+load.gtm.maxgenomicproducts.com block
 load.lolsauce.net block
 load.nootiz.com block
 load77.exelator.com block
@@ -74524,6 +74600,7 @@ locketsauce.com block
 lockianquota.top block
 lockoophoossy.net block
 lockupaccede.com block
+locmodel.com block
 locnrivalry.qpon block
 locoesferrara.qpon block
 locooler-ageneral.com block
@@ -74587,6 +74664,7 @@ log-sg.capcutapi.com block
 log-stats.weathercn.com block
 log-tamnhin.kienthuc.net.vn block
 log-tb.isnssdk.com block
+log-tb.sgsnssdk.com block
 log-upload-eur.mihoyo.com block
 log-upload-os.hoyolab.com block
 log-upload-os.hoyoverse.com block
@@ -74746,6 +74824,7 @@ log.ngaynay.vn block
 log.nguoimuanha.vn block
 log.nhandan.vn block
 log.nhipcaudautu.vn block
+log.node.minigame.qq.com block
 log.nordot.jp block
 log.oceanzz.xyz block
 log.ohou.se block
@@ -75123,6 +75202,7 @@ logs.docnhanh.com.vn block
 logs.dradis.netflix.com block
 logs.dynamicauth.com block
 logs.gaana.com block
+logs.game.qq.com block
 logs.getfiddler.com block
 logs.gshopper.com block
 logs.hotstar.com block
@@ -76522,6 +76602,7 @@ m.52tushuo.com block
 m.551144.com block
 m.640640.com block
 m.649649.com block
+m.668mao.com block
 m.7180443.com block
 m.77vcd.com block
 m.937920.com block
@@ -77199,6 +77280,7 @@ madeupice.com block
 madeupteamspupil.com block
 madeupvigourpoll.com block
 madhouse.cn block
+madhouse.com.cn block
 madisonavenue.com block
 madisoncres.actonservice.com block
 madmanbiological.com block
@@ -79687,6 +79769,7 @@ mcore.vcgame.cn block
 mcozumxpo.com block
 mcp.tvinteractive.tv block
 mcppsh.com block
+mcprofits.com block
 mcpuwpsh.com block
 mcqmfeiuntlwk.space block
 mcqmsotpuwdem.site block
@@ -82020,6 +82103,7 @@ metrics5.dt.dbankcloud.ru block
 metricsinfo.edc.ca block
 metricsinfoqac.edc.ca block
 metricsishare.rediff.com block
+metricsjs.link block
 metricss.bibliotheek.nl block
 metricssecure.empiretoday.com block
 metricssecure.luna.com block
@@ -82572,6 +82656,7 @@ mioqjlrdufgro.website block
 miorokkyhdjna.store block
 mioymlvrhmlsk.online block
 mip.yuelvxing.com block
+mipcache.bdstatic.com block
 miphztgppumea.site block
 mipisesho.top block
 miplcxolehjqk.online block
@@ -83041,6 +83126,7 @@ mm51-tknm1582.vip block
 mm51-tneb1555.cc block
 mm51-tvhn1767.vip block
 mm9842.com block
+mmad.com block
 mmadsgadget.com block
 mmakalqmmprrl.website block
 mmarkhigh.actonservice.com block
@@ -83161,6 +83247,7 @@ mnevishant.cyou block
 mnevjhg.com block
 mnfqyj.corello.com.br block
 mng-ads.com block
+mng-ironsrc.com block
 mngjrn.cn block
 mngumsf.top block
 mnhgdifwfxvzt.website block
@@ -83247,6 +83334,7 @@ moanamberdrone.com block
 moanfultheelin.cfd block
 moaningfoe.com block
 moartraffic.com block
+moatads.cn block
 moatads.com block
 moatads.com.edgekey.net block
 moatsrheidae.cfd block
@@ -83264,8 +83352,11 @@ mob2.mymusic2025.com block
 mob2.welltastic-app.com block
 mobad.ijinshan.com block
 mobadme.jp block
+mobads-logs.baidu.cn block
 mobads-logs.baidu.com block
+mobads-logs.bcebos.com block
 mobads-pre-config.cdn.bcebos.com block
+mobads.baidu.cn block
 mobads.baidu.com block
 mobagent.com block
 mobaliyun.res.mgtv.com block
@@ -83961,6 +84052,7 @@ mpj97.com block
 mpjhcyxaczwoh.space block
 mpjtif.viabovag.nl block
 mpk01.com block
+mplat-ppcprotect.com block
 mplayeranyd.info block
 mplaylist-ads.zadn.vn block
 mplaylist-ads.zascdn.me block
@@ -84173,12 +84265,14 @@ ms.myyage.com block
 ms.topschooljobs.org block
 ms.vk.com block
 ms.vk.ru block
+ms.zzx9.cn block
 ms1.morganstanley.com block
 ms3t.club block
 ms4.applovin.com block
 ms4.applvn.com block
 msa-emea.secureforms.partnermcafee.com block
 msa-uki.secureforms.partnermcafee.com block
+msacsjzzitwgt.space block
 msaczvwcjetyq.online block
 msads.net block
 msadsscale.azureedge.net block
@@ -85116,6 +85210,7 @@ myyivaftgefsq.site block
 myzk1.com block
 myztaimlepqtz.site block
 myzwqwe12.com block
+mz.admaster.com.cn block
 mzaecupkjfnxx.online block
 mzarqhufj4.com block
 mzb60mu3z7.com block
@@ -85871,6 +85966,7 @@ neolit.cn block
 neoncsr21.net.anwalt.de block
 neonsbegstercollide.cfd block
 neosllc.actonservice.com block
+neoss.esentialmusicproductions.com block
 neousaunce.com block
 neowiv.brumbrum.it block
 nepasimoons.qpon block
@@ -86214,6 +86310,7 @@ newstodiscuss.com block
 newsunads.com block
 newswhose.com block
 newswifiapi.dfshurufa.com block
+newswifiapi.dftoutiao.com block
 newsyour.net block
 newt.javier.dev block
 newt.jordin.eu block
@@ -87034,6 +87131,7 @@ nnwsnkytkcojm.space block
 nnxslbpjhmjtf.website block
 nnxwdehjcjfrs.site block
 nnyejjtckhxkp.online block
+nnyy.la block
 nnztjoistgdfv.site block
 no.windowupdateservice.com block
 no2veeamggaseber.com block
@@ -87346,6 +87444,8 @@ nova.v0lticrum.ru block
 nova.v0xenridge.ru block
 nova3.redb1rth.ru block
 novadune.com block
+novamedicpro-ss.checkoutera.com block
+novamedicpro-ss.olladeals.com block
 novanet.vn block
 novaon.asia block
 novaon.vn block
@@ -90294,9 +90394,11 @@ openswarthylie.com block
 opentecs.com block
 opentelemetry-collector.shared-services.us-east-1.general.prod.wildlife.io block
 openx.angelsgroup.org.uk block
+openx.cn block
 openx.mondiale.co.uk block
 openx.motgame.vn block
 openx.net block
+openx.org block
 openx.tiesraides.lv block
 openxadexchange.com block
 openxenterprise.com block
@@ -90615,6 +90717,8 @@ origin.www.images.2.forms.healthcare.philips.com block
 origin1266.fun block
 original-broad.pro block
 originaldate.net block
+originalrect.top block
+originalvideoparent.style.top block
 origincracknerves.com block
 originsaerosat.cyou block
 origintube.com block
@@ -91414,6 +91518,8 @@ owxyadmgwqeqz.website block
 owzkvjjdnyjti.space block
 owzmdz.glamira.co.uk block
 owzppkkbfzkmu.site block
+ox-d.openx.net block
+ox-d.serving-sys.com block
 ox.bncounter.com block
 ox.first-law.com block
 ox.furaffinity.net block
@@ -91802,6 +91908,7 @@ p2pupgrade.gamedl.qq.com block
 p2wdb.com block
 p2yn.com block
 p3-ad-sign.byteimg.com block
+p3-ad-sign.byteimg.com.queniusy.com block
 p3-ad.adbkwai.com block
 p3-ad.adkwai.com block
 p3-ad.adukwai.com block
@@ -91970,6 +92077,7 @@ paejpopfa.xyz block
 paeonysugat.qpon block
 paeppk.spar-mit.com block
 pafiptuy.net block
+pafmvycsjgbxc.space block
 pafnel.cask-wander.ru block
 pafpaf.com block
 pafqud.g2un7makeup.ru block
@@ -92095,6 +92203,7 @@ pages.zenefits.com block
 pages2.marketo.com block
 pages2.rizap.jp block
 pagesense-collect.zoho.com block
+pageshow.dftoutiao.com block
 pagesocket.glam.com block
 pagespeed.report.qq.com block
 pageview.kgsz.cn block
@@ -92233,6 +92342,8 @@ pangake.club block
 pangarawatfiv.cyou block
 pangdasc.com block
 pangiuseable.com block
+pangle-b.io block
+pangle.cn block
 pangle.io block
 pangleglobal.com block
 pangolin-dsp-toutiao-b.com block
@@ -92261,6 +92372,8 @@ panocero.com block
 panorama.wixapps.net block
 panoramio.com block
 panpbibrvqyen.space block
+panplayable-toutiao-b.com block
+panplayable-toutiao.com block
 pansclub.xyz block
 pansywebsite.com block
 pantafives.com block
@@ -92835,6 +92948,7 @@ pclog.suishenyun.net block
 pcm-img.zhls.qq.com block
 pcm.symantec.com block
 pcmclks.com block
+pcminitj.dftoutiao.com block
 pcmlll.nyriidul.com block
 pcmlll.srlrjvz.com block
 pcmpcszarkerr.space block
@@ -93423,6 +93537,7 @@ pglephprff.com block
 pglstatp-sdk-toutiao.com block
 pglstatp-snssdk-toutiao.com block
 pglstatp-snssdk.com block
+pglstatp-toutiao-b.com block
 pglstatp-toutiao.com block
 pgmcdn.com block
 pgmediaserve.com block
@@ -93608,6 +93723,7 @@ phoneboothsabledomesticated.com block
 phonehalfmoonwild.com block
 phonetrack.hukumkaikka.in block
 phoneupstandingcatholic.com block
+phoniex.toutiao.com block
 phonsmidgen.qpon block
 phonydepth.com block
 phonyhardware.com block
@@ -95466,6 +95582,7 @@ poshhateful.com block
 poshmixture.pro block
 poshpulegol.qpon block
 posicionamientonatural.es block
+position.dftoutiao.com block
 position66.top block
 positional.ai block
 positive-ads.com block
@@ -95621,6 +95738,7 @@ ppcent.org block
 ppcmate.com block
 ppcnt.org block
 ppcnt.pro block
+ppcprotect.com block
 ppctraffic.co block
 ppdai.com block
 ppdaicdn.com block
@@ -97161,6 +97279,8 @@ publisherscantyusing.com block
 publishoccur.com block
 publize.net block
 publpush.com block
+pubmatic.asia block
+pubmatic.cn block
 pubmatic.com block
 pubmine.com block
 pubnation.com block
@@ -98141,6 +98261,7 @@ qcqfkzglgynfr.site block
 qcqobpxpeeiwh.store block
 qcra.cn block
 qcs6kxekav.com block
+qcsjqchatmwpj.space block
 qcsvxobneexyu.site block
 qcsxjvc.cn block
 qcszfukqffzqz.online block
@@ -99099,6 +99220,7 @@ qsblvjjutcbhh.buzz block
 qsbqxvdxhbnf.xyz block
 qsbz2011.com block
 qsccogecrwmdp.website block
+qscjc.athleticpropulsionlabs.com block
 qscvli.com block
 qsdknhddiadpk.space block
 qseacheby.xyz block
@@ -101847,6 +101969,7 @@ rettypholos.com block
 retvjxjrpetjy.site block
 retwineroncos.qpon block
 reubinlets.help block
+reuei.covertecproducts.com block
 reukandthisany.com block
 reukdmyat.org block
 reumhtksdekiz.online block
@@ -102244,6 +102367,7 @@ riftharp.com block
 rifyeldz.top block
 rigahums.cfd block
 rigapchevkews.site block
+rigel.baidustatic.com block
 riggaldfcp.qpon block
 riggishants.help block
 riggurgle.com block
@@ -103896,6 +104020,7 @@ rubensfleur.cfd block
 rubereroot.qpon block
 rubestdealfinder.com block
 rubicon-match.dotomi.com block
+rubicon.cn block
 rubiconproject.com block
 rubmdu.top block
 rubrafoz.com block
@@ -104480,6 +104605,7 @@ s.com2us.net block
 s.commissie.online block
 s.corporate.cemex.com block
 s.coveredsys.cn block
+s.cpro.baidu.com block
 s.cr-nielsen.com block
 s.crackedthecode.co block
 s.crme7srv.com block
@@ -107974,6 +108100,7 @@ server.m.pp.cn block
 server.megabrain.co block
 server.mikompa.sch.id block
 server.olliehorn.com block
+server.othenticproducts.com block
 server.realopmo.online block
 server.t0up.top block
 server.toeicswt.co.kr block
@@ -108058,6 +108185,7 @@ servingcdn.net block
 servingformatfaster.com block
 servo1.aut0ns2ving.ru block
 servote.de block
+servr.organicproductlaunch.com block
 servsserverz.com block
 servtraff97.com block
 servw.bid block
@@ -108321,6 +108449,7 @@ sgtm.casamundo.de block
 sgtm.comprend.com block
 sgtm.csas.cz block
 sgtm.depaul.edu block
+sgtm.fastracproducts.com block
 sgtm.fewoferien.de block
 sgtm.handyhuellen.de block
 sgtm.holidayhomes.com block
@@ -108336,6 +108465,7 @@ sgtm.milestonesys.com block
 sgtm.mon-maire.fr block
 sgtm.mycall.no block
 sgtm.myprotein.jp block
+sgtm.nauticpro.dk block
 sgtm.nisulaforest.com block
 sgtm.nordicbranch.com block
 sgtm.onecall.no block
@@ -109977,11 +110107,13 @@ sm.macys.com block
 sm.stjude.org block
 sm.sungardas.com block
 sm.sylectus.com block
+sm.toutiao.com block
 sm.trb.com block
 sm1.todgo.com block
 sm2.todgo.com block
 sm2kz.net block
 sm2ralisg.com block
+smaato.com block
 smaato.net block
 smabye.com block
 smac-ad.com block
@@ -110016,6 +110148,7 @@ smart2cnjuh34jb.com block
 smart4ads.com block
 smartad.10010.com block
 smartads.statsperform.com block
+smartadserver.cn block
 smartadserver.com block
 smartadtags.com block
 smartcam.adt-worldwide.com block
@@ -115086,12 +115219,16 @@ ss-01.com block
 ss.azuremagazine.com block
 ss.cnczjy.com block
 ss.cnnic.cn block
+ss.dentasonicpro.com block
 ss.esade.edu block
 ss.he9630.com block
+ss.idcprofessionals.com block
 ss.knet.cn block
+ss.macpro-la.com block
 ss.missyouxi.com block
 ss.mndsrv.com block
 ss.mrmnd.com block
+ss.novamedicpro.com block
 ss.nwemnd.com block
 ss.nwmnd.com block
 ss.photospecialist.at block
@@ -115521,6 +115658,7 @@ sss.wzjmr.com block
 sss.zbred.com block
 sssvd.china.com block
 sssxwsry.com block
+sst.altecproducts.com block
 sst.altenpflege-online.net block
 sst.babypark.nl block
 sst.brodo.com block
@@ -115529,6 +115667,9 @@ sst.colemanfurniture.com block
 sst.cooperativa.cl block
 sst.hostnet.nl block
 sst.mkb-brandstof.nl block
+sst.nordicprostore.com block
+sst.nordicprostore.se block
+sst.optimisticproductions.co.uk block
 sst.shopware.com block
 sst.thebanker.com block
 sst.vrijopnaam.nl block
@@ -116141,6 +116282,7 @@ stat.baike.com block
 stat.bankiros.ru block
 stat.bdc.ca block
 stat.bill.harding.blog block
+stat.bittly.cc block
 stat.botdetector.ru block
 stat.buyersedge.com.au block
 stat.caijing.com.cn block
@@ -120361,6 +120503,9 @@ tablingmorphew.shop block
 tabloidincapable.com block
 tabooedatellandensus.cfd block
 tabooedmong.qpon block
+taboola.asia block
+taboola.cn block
+taboola.com block
 taborhexeris.cyou block
 tabourswirled.cyou block
 tabqis.rea8erepr1nt.ru block
@@ -120388,6 +120533,7 @@ tacticwane.com block
 tactsbludged.cfd block
 tacwevvgrvnaq.space block
 tad.suning.com block
+tad.tencent.com block
 tad.tygem.com block
 tadlkyhryl.com block
 tadqis.gir1y5om.ru block
@@ -122623,6 +122769,7 @@ tiktok-ads.hara.vn block
 tiktok.tray.com.br block
 tiktokcdn1.xyz block
 tiktokmod012.ru block
+tiktokpangle-b.us block
 tiktokpangle.us block
 tikutiks.sbs block
 tikutokis.sbs block
@@ -123307,6 +123454,7 @@ tnc16-alisg.isnssdk.com block
 tnc16-normal-us-ttp.capcutapi.us block
 tnc16-useast1a.isnssdk.com block
 tnc3-aliec1.toutiaoapi.com block
+tnc3-aliec1.zijieapi.com block
 tnc3-aliec2.bytedance.com block
 tnc3-aliec2.snssdk.com block
 tnc3-aliec2.toutiaoapi.com block
@@ -123413,6 +123561,7 @@ toaviwoneshoot.com block
 toawaups.net block
 toawheewhori.com block
 toazdkl.top block
+tob-tracker.yximgs.com block
 tobaccosturgeon.com block
 tobaltoyon.com block
 tobapplog.ctobsnssdk.com block
@@ -123685,6 +123834,8 @@ topnews-24.com block
 topnewsfeeds.net block
 topnewsgo.com block
 topodat.info block
+toponad.com block
+toponadss.com block
 toponclick.com block
 toppage.vn block
 topperformance.xyz block
@@ -123769,6 +123920,7 @@ toshimtairteex.net block
 tosksprmwpkzf.site block
 tosswealthy.com block
 tostervar.shop block
+tosv.bytedance.com block
 total.xinmin.cn block
 totaladblock.com block
 totalmedia2.ynet.co.il block
@@ -123819,6 +123971,7 @@ toutiao.2haha.com block
 toutiao.jxnews.com.cn block
 toutiao.social block
 toutiao.xn--fiqs8s block
+toutiaopage.com block
 toutsavoir.f2bricat9sar.ru block
 touwhahouze.net block
 touwouvepsola.net block
@@ -124003,6 +124156,7 @@ tq5lkv5oqrv5kmq6n11.rest block
 tqbcvgkcizs.com block
 tqbdio.medicare.pt block
 tqcppxvxhbzgi.site block
+tqcsj.poponguards.com block
 tqctbjddb.xyz block
 tqd.ntpddq.com block
 tqdctl.xyz block
@@ -127296,6 +127450,7 @@ trk.planta.pt block
 trk.plantafin.fr block
 trk.plasticstoday.com block
 trk.playitviral.com block
+trk.pneumaticproducts.com block
 trk.powderandbulkshow.com block
 trk.powderandbulksolids.com block
 trk.powerdms.com block
@@ -128108,6 +128263,7 @@ tv-garden9.com block
 tv-static.scdn.co block
 tv-test.esvdigital.com block
 tv.code.jjyx.com block
+tv.qhdaohang.cn block
 tv.snssdk.com block
 tv.totaljobs.com block
 tvabqt.cn block
@@ -128316,6 +128472,7 @@ tx-data-u1.ubixioe.com block
 tx-kmpaudio.pull.yximgs.com block
 tx-p2p-pull.live-voip.com block
 tx-p2p-v2.pull.yximgs.com block
+tx-p2p.pull.yximgs.com block
 tx-pro-pull.kwai.net.iberostar.com block
 tx.a.kspkg.com block
 tx.lwinl.com block
@@ -128937,6 +129094,7 @@ udr.uol.com.br block
 udr9.livera.nl block
 udrig.com block
 udrnks.vedder-vedder.com block
+udrnvsgcsjqiv.site block
 udrvvx.kabum.com.br block
 udrwyjpwjfeg.com block
 udsf.cn block
@@ -129475,6 +129633,7 @@ ulog.imap.baidu.com block
 ulog.ksapisrv.com block
 ulog.kwai-pro.com block
 ulog.kwaipros.com block
+ulog.v6.gifshow.com block
 ulog1-us.kwai-pro.com block
 ulog2-us.kwaipros.com block
 ulogjs.gifshow.com block
@@ -129901,6 +130060,7 @@ unionadjs.com block
 unioncom.cc block
 uniondm.cz88.net block
 unionimage.baidu.com block
+unionstatis.dftoutiao.com block
 unionsy.com block
 uniowarvvdsto.website block
 unipaydl.wostore.cn block
@@ -130387,6 +130547,7 @@ uphoistorae.help block
 upholdtectrix.shop block
 uphzxdv.cn block
 upiwsqxrhnwzl.online block
+upjav.cc block
 upkbgqpuhghmx.com block
 upkcjnfnxeoru.website block
 upkmxceubeyuz.space block
@@ -131406,6 +131567,7 @@ uuiaoq.top block
 uuidksinc.net block
 uujhveglpo.xyz block
 uulucky.com block
+uulvgcsjoidbh.space block
 uumbahniwkyki.space block
 uun1vhle52vxofb3lmn.cfd block
 uun3l.br1ghtlake.ru block
@@ -131795,6 +131957,7 @@ v3.jiathis.com block
 v3019.com block
 v3g682uyzu6kp1n9.cfd block
 v3hiwk4pyxgjqc.cfd block
+v3mi.gdt.qq.com block
 v3pnvck24.com block
 v3t85n7xhzn15ktkrevlny2z5ocqc65m.rest block
 v3xv.fogtangent.ru block
@@ -134221,6 +134384,7 @@ vwbbphonljgrr.website block
 vwbjalrunlqrl.site block
 vwcbazbnsbpng.site block
 vwclwpzqgupbu.website block
+vwcsjufzjcqen.site block
 vwcwncsrsedyd.space block
 vwcxjwtgssxrl.space block
 vwcyuojicbvab.website block
@@ -134705,6 +134869,7 @@ wailinghassle.com block
 wailingslow.com block
 waimooweepi.net block
 wainfulcaspian.com block
+waipian18.com block
 waipirotombola.world block
 waishauglid.net block
 waisheph.com block
@@ -137576,6 +137741,8 @@ wrywcoocbugen.online block
 ws-br-cdn.kwai.net.iberostar.com block
 ws-goguardian.pusher.com block
 ws-keyboard.shouji.sogou.com block
+ws-p2p-v2.pull.yximgs.com block
+ws-p2p.pull.yximgs.com block
 ws-pro-pull.kwai.net.iberostar.com block
 ws.audioeye.com block
 ws.deal4harbor.coupons block
@@ -138078,6 +138245,7 @@ www.64786087.xyz block
 www.66-trk-srv.com block
 www.661kkm40uu6srww1mvso.xyz block
 www.665tl.com block
+www.668mao.com block
 www.66infra-strat.com block
 www.678tl.com block
 www.7-companycompany.com block
@@ -138103,6 +138271,7 @@ www.active-trk7.com block
 www.activisionnews.com block
 www.ad5lm.net block
 www.adgjl13.com block
+www.adintl.cn block
 www.adpinfo.com block
 www.adsage.cn block
 www.afmykaa.com block
@@ -138206,6 +138375,7 @@ www.cephei-b.com block
 www.ceseasons.com block
 www.cf.labanquepostale.fr block
 www.chainstayornerypsstgeez.com block
+www.chengzijianzhan.com block
 www.ches5sort.com block
 www.chic9usia.com block
 www.chip2gift.com block
@@ -138249,6 +138419,7 @@ www.crb-frm-71.com block
 www.create-tracking.com block
 www.csaladititkok.com block
 www.csicskalangos.com block
+www.csjplatform.com block
 www.csr31.net.anwalt.de block
 www.cten10010.com block
 www.cuba7tilt.com block
@@ -138294,11 +138465,13 @@ www.doll9jiva.com block
 www.domainanalytics.net block
 www.dragonib.com block
 www.dratblissfully.com block
+www.dsjgtwl.com block
 www.dtc-330d.com block
 www.dtc-v6t.com block
 www.dthvdr9.com block
 www.dump4barn.com block
 www.dwelllestcatch.com block
+www.eajyy.com block
 www.east2pony.com block
 www.easy0bark.com block
 www.easyadscontrol.com block
@@ -138493,6 +138666,7 @@ www.kp12a.top block
 www.kpr2exp21.com block
 www.kprbexp21.com block
 www.kq6mv8mpvs4m10r449nms6.xyz block
+www.kqagkeb.yachts block
 www.ksk-mjto-001.com block
 www.ksyrium0014.com block
 www.kukulm.com block
@@ -138671,6 +138845,7 @@ www.peak-ip-54.com block
 www.peak2poem.com block
 www.peep1alea.com block
 www.perk0mean.com block
+www.pianbb.com block
 www.pileevery.com block
 www.pkrchp001.com block
 www.pksanb.com block
@@ -138808,6 +138983,7 @@ www.shanhe99.cn block
 www.shinnyhelpfast.com block
 www.shoo5woop.com block
 www.shrfbdg004.com block
+www.silent-basis.pro block
 www.sinful-bad.pro block
 www.sioccu.com block
 www.skye6oner.com block
@@ -138864,6 +139040,7 @@ www.t5wm.cc block
 www.tank3pull.com block
 www.tbllem.com block
 www.tctakoh.com block
+www.tdmfast.com block
 www.telford.brandnewapp.pro block
 www.tensecross.pro block
 www.tent0mown.com block
@@ -138881,6 +139058,7 @@ www.tm1-001.com block
 www.toll6kerb.com block
 www.torn6back.com block
 www.toru0vane.com block
+www.toutiaopage.com block
 www.tr.bfc-mp.caisse-epargne.fr block
 www.trace-2000.com block
 www.track-web.net block
@@ -140087,6 +140265,7 @@ xixvvegwkskns.site block
 xixxntwestmfa.com block
 xiyp5.sp-1-nterpad.ru block
 xiznql.laredoute.it block
+xj-landing.gdtimg.com block
 xj.gdt.qq.com block
 xj.gtimg.cn block
 xj40666.vip block
@@ -140259,6 +140438,7 @@ xlrvkqeasdijx.space block
 xls.go.sohu.com block
 xlsfswiaqcrxc.xyz block
 xltdqkwaamxgg.website block
+xlucsjrgiunux.website block
 xludzt.alfastrah.ru block
 xlujbmaahnwxj.space block
 xluz.cn block
@@ -143050,6 +143230,7 @@ youle.tom.com block
 youle55.com block
 youliqds.com block
 youlouk.com block
+youmi.cn block
 youmi.net block
 youmijy.cn block
 youmsm.com block
@@ -144364,6 +144545,7 @@ zenoviagroup.com block
 zentrixads.com block
 zents10.top block
 zents7.top block
+zenzdgkh.orionedg.com block
 zenzuu.com block
 zeoideimorbus.cyou block
 zeookuv.xyz block
