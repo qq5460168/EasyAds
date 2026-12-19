@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-20 00:20:22（北京时间）
-# 规则总数: 145916
+# 更新时间: 2026-12-20 06:42:42（北京时间）
+# 规则总数: 145917
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -11561,6 +11561,7 @@
 0.0.0.0 abtest-z.qtfm.cn
 0.0.0.0 abtest.alibaba.com
 0.0.0.0 abtest.swrve.com
+0.0.0.0 abtest.volceapplog.com
 0.0.0.0 abtest.wtzw.com
 0.0.0.0 abtest.ytkjsh.com
 0.0.0.0 abtest3-misc-hl.zijieapi.com
@@ -12155,6 +12156,7 @@
 0.0.0.0 ad-balancer.net
 0.0.0.0 ad-beta.flipboard.com
 0.0.0.0 ad-bls-tracking.lemino.docomo.ne.jp
+0.0.0.0 ad-brand-activity.soulapp.cn
 0.0.0.0 ad-brix.com
 0.0.0.0 ad-cdn.qingting.fm
 0.0.0.0 ad-cdn.qtfm.cn
@@ -12185,6 +12187,7 @@
 0.0.0.0 ad-gb.mgid.com
 0.0.0.0 ad-ggtg-api.37.com.cn
 0.0.0.0 ad-h5-cdn.soulapp.cn
+0.0.0.0 ad-h5-fe.soulapp-inc.cn
 0.0.0.0 ad-h5-station-cdn.soulapp.cn
 0.0.0.0 ad-hatena.com
 0.0.0.0 ad-img.diyidan.net
@@ -12601,6 +12604,7 @@
 0.0.0.0 ad.smaato.net
 0.0.0.0 ad.smartclip.net
 0.0.0.0 ad.sohu.com
+0.0.0.0 ad.soulapp.cn
 0.0.0.0 ad.spielothek.so
 0.0.0.0 ad.spreaker.com
 0.0.0.0 ad.srvupads.com
@@ -15261,6 +15265,7 @@
 0.0.0.0 adxst.vivo.com.cn
 0.0.0.0 adxstatic.vivo.com.cn
 0.0.0.0 adxtag.online
+0.0.0.0 adxtool.sigmob.cn
 0.0.0.0 adxvip.com
 0.0.0.0 adxxx.biz
 0.0.0.0 adxzju.penti.com
@@ -16734,6 +16739,7 @@
 0.0.0.0 alinedio.shop
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 alini.de
+0.0.0.0 alink.volceapplog.com
 0.0.0.0 alinks.outcomes4me.com
 0.0.0.0 alipay.dajiadou6.com
 0.0.0.0 aliposite.site
@@ -18971,12 +18977,10 @@
 0.0.0.0 api-cfg.52qumao.com
 0.0.0.0 api-cfg.wtzw.com
 0.0.0.0 api-cloudfalcon.hismarttv.com
-0.0.0.0 api-cn.open.heytapmobi.com
 0.0.0.0 api-dc-prod-008.cyou
 0.0.0.0 api-dc2-prod-02.cyou
 0.0.0.0 api-dc2-prod-08.cyou
 0.0.0.0 api-dynhost.hismarttv.com
-0.0.0.0 api-e189.21cn.com
 0.0.0.0 api-eas.52qumao.com
 0.0.0.0 api-exc.hiaiabc.com
 0.0.0.0 api-exponea.o2.cz
@@ -18989,7 +18993,6 @@
 0.0.0.0 api-gps-em.hismarttv.com
 0.0.0.0 api-gps-na.hismarttv.com
 0.0.0.0 api-gps.hismarttv.com
-0.0.0.0 api-gw.wtzw.com
 0.0.0.0 api-hotjar.com
 0.0.0.0 api-hotmart-tracking-manager.hotmart.com
 0.0.0.0 api-htp.beizi.biz
@@ -19011,12 +19014,10 @@
 0.0.0.0 api-p4.yksdks.com
 0.0.0.0 api-pixels.easyadsapp.com
 0.0.0.0 api-push.in.meizu.com
-0.0.0.0 api-sc.wtzw.com
 0.0.0.0 api-share.mob.com
 0.0.0.0 api-shoppingguider.hismarttv.com
 0.0.0.0 api-shoulei-ssl.xunlei.com
 0.0.0.0 api-t.iqiyi.com
-0.0.0.0 api-ucc.soulapp.cn
 0.0.0.0 api-unisearch.hismarttv.com
 0.0.0.0 api-v3.mentamob.com
 0.0.0.0 api-vidaaasst.hismarttv.com
@@ -19119,13 +19120,11 @@
 0.0.0.0 api.exc.mob.com
 0.0.0.0 api.ezilax.com
 0.0.0.0 api.faba.pw
-0.0.0.0 api.fanqiesdk.com
 0.0.0.0 api.fastmoonclimbed.com
 0.0.0.0 api.files.link
 0.0.0.0 api.floatingcarforgotten.com
 0.0.0.0 api.flocktory.com
 0.0.0.0 api.flygame.io
-0.0.0.0 api.fqnovel.com
 0.0.0.0 api.fu.xcultur.com
 0.0.0.0 api.fuck.education
 0.0.0.0 api.fusepowered.com
@@ -19168,7 +19167,6 @@
 0.0.0.0 api.kwaizt.com
 0.0.0.0 api.leadbolt.net
 0.0.0.0 api.learnings.ai
-0.0.0.0 api.liumingye.cn
 0.0.0.0 api.loadcrate.icu
 0.0.0.0 api.luckyorange.com
 0.0.0.0 api.mediation.amberweather.com
@@ -19199,7 +19197,6 @@
 0.0.0.0 api.orbit6crate.coupons
 0.0.0.0 api.packmusicpro.fun
 0.0.0.0 api.pingstart.com
-0.0.0.0 api.playlet.qq.com
 0.0.0.0 api.plyair.com
 0.0.0.0 api.ppoi.org
 0.0.0.0 api.primecaster.net
@@ -19221,13 +19218,11 @@
 0.0.0.0 api.sae.systems
 0.0.0.0 api.scwsf.com
 0.0.0.0 api.shanghailingye.cn
-0.0.0.0 api.share.mob.com
 0.0.0.0 api.shinybirdwhispered.com
 0.0.0.0 api.shuzilm.cn
 0.0.0.0 api.similarweb.com
 0.0.0.0 api.sina.cn
 0.0.0.0 api.sleepingrockhappy.com
-0.0.0.0 api.sm.cn
 0.0.0.0 api.smartnews-ads.com
 0.0.0.0 api.smilingtrainyellow.com
 0.0.0.0 api.sprig.com
@@ -19295,13 +19290,7 @@
 0.0.0.0 api2.kwaixiaodian.com
 0.0.0.0 api2.play.cn
 0.0.0.0 api3-normal-c.amemv.com
-0.0.0.0 api3-normal-hl.fqnovel.com
-0.0.0.0 api3-normal-lf.fqnovel.com
-0.0.0.0 api3-normal-lq.fqnovel.com
 0.0.0.0 api3.branch.io
-0.0.0.0 api5-normal-hl.fqnovel.com
-0.0.0.0 api5-normal-lf.fqnovel.com
-0.0.0.0 api5-normal-lq.fqnovel.com
 0.0.0.0 api5-normal-quic-lf.ixigua.com
 0.0.0.0 api5-normal-sinfonlineb.dcarapi.com
 0.0.0.0 api7.tuisong.baidu.com
@@ -19377,6 +19366,7 @@
 0.0.0.0 apm.yahoo.co.jp
 0.0.0.0 apmcx60sm5.com
 0.0.0.0 apmplus.ap-southeast-1.volces.com
+0.0.0.0 apmplus.hybrid.cn
 0.0.0.0 apmplus.volces.com
 0.0.0.0 apmtihukajqmjxd.xyz
 0.0.0.0 apmtlvnuhj.xyz
@@ -30452,6 +30442,7 @@
 0.0.0.0 cfzbgrgqlwubd.space
 0.0.0.0 cfzcluhjpkjug.website
 0.0.0.0 cfzrh-xqwrv.site
+0.0.0.0 cg.oceanengine.com
 0.0.0.0 cgbpxcvnophfy.space
 0.0.0.0 cgbubdilqdjit.online
 0.0.0.0 cgcg01010ht.com
@@ -36206,6 +36197,7 @@
 0.0.0.0 d.nordvpn.com
 0.0.0.0 d.omsnative.de
 0.0.0.0 d.post-gazette.com
+0.0.0.0 d.qchannel03.cn
 0.0.0.0 d.reddit.com
 0.0.0.0 d.rexuebi.com
 0.0.0.0 d.rp-online.de
@@ -42126,6 +42118,7 @@
 0.0.0.0 doubleclick.ne.jp
 0.0.0.0 doubleclick.net
 0.0.0.0 doubleclick.tv002.com
+0.0.0.0 doublejump.top
 0.0.0.0 doublemax.net
 0.0.0.0 doublepimp.com
 0.0.0.0 doublepimpssl.com
@@ -42789,6 +42782,7 @@
 0.0.0.0 dsp-impr.youdao.com
 0.0.0.0 dsp-impr2.youdao.com
 0.0.0.0 dsp-service.admatic.de
+0.0.0.0 dsp-test-x.jd.com
 0.0.0.0 dsp-west.nativeads.com
 0.0.0.0 dsp-x.jd.com
 0.0.0.0 dsp-x.jd.com.gslb.qianxun.com
@@ -44136,7 +44130,6 @@
 0.0.0.0 eaoyilbmqypkz.site
 0.0.0.0 eap.big5.enorth.com.cn
 0.0.0.0 eap.enorth.com.cn
-0.0.0.0 eapi.tymcdn.com
 0.0.0.0 earbossysavvy.com
 0.0.0.0 earclipcopyboy.help
 0.0.0.0 eardepth-prisists.com
@@ -47047,7 +47040,6 @@
 0.0.0.0 esculicbottega.cyou
 0.0.0.0 escwxirouxscm.site
 0.0.0.0 escy55gxubl6.com
-0.0.0.0 esdk.tymcdn.com
 0.0.0.0 esdvzpaoagonm.online
 0.0.0.0 esdykv.com
 0.0.0.0 esemnjeptffjb.xyz
@@ -47075,7 +47067,6 @@
 0.0.0.0 esl.lovingforever.pro
 0.0.0.0 eslbahw.top
 0.0.0.0 esm.baidu.com
-0.0.0.0 esmapi.dangbei.net
 0.0.0.0 esmeceno.xyz
 0.0.0.0 esondvn.ehrydnmdoe.com
 0.0.0.0 espacoeducar-liza.leftmany.pro
@@ -47149,7 +47140,6 @@
 0.0.0.0 esvpnjdntgr.com
 0.0.0.0 esvrzoigbwpqg.site
 0.0.0.0 esvunifeyiqhk.website
-0.0.0.0 esw.tymcdn.com
 0.0.0.0 eswfsinghtywb.website
 0.0.0.0 eswnxpmlpj.xyz
 0.0.0.0 eswpfkuwyovtm.space
@@ -48330,12 +48320,6 @@
 0.0.0.0 eytotptf.com
 0.0.0.0 eytthwyiszpyd.site
 0.0.0.0 eyukzrfovohmi.space
-0.0.0.0 eyungameapi.tymcdn.com
-0.0.0.0 eyungamesdk.tymcdn.com
-0.0.0.0 eyungamesw.tymcdn.com
-0.0.0.0 eyunosapi.tymcdn.com
-0.0.0.0 eyunossdk.tymcdn.com
-0.0.0.0 eyunossw.tymcdn.com
 0.0.0.0 eyuqaovwllkth.space
 0.0.0.0 eyv4jnvu1gzi6zuq.cfd
 0.0.0.0 eyvpwdldzzrbk.space
@@ -49177,6 +49161,7 @@
 0.0.0.0 fd02872655.05b9daf35c.com
 0.0.0.0 fd1.eye.to
 0.0.0.0 fd2.eye.to
+0.0.0.0 fd2.qchannel03.cn
 0.0.0.0 fd2722b11f.com
 0.0.0.0 fd2c05ba60.83c62d9964.com
 0.0.0.0 fd2k1fa6oe.com
@@ -60450,6 +60435,8 @@
 0.0.0.0 htlbbzjjgmgye.space
 0.0.0.0 htlbid.com
 0.0.0.0 htliaproject.com
+0.0.0.0 htls.umeng.com
+0.0.0.0 htls.umengcloud.com
 0.0.0.0 htmgrl.jollyroom.no
 0.0.0.0 htmiikehhcspo.online
 0.0.0.0 html-load.cc
@@ -67067,6 +67054,7 @@
 0.0.0.0 jimjumssicle.cyou
 0.0.0.0 jimpaurgoucmogh.net
 0.0.0.0 jimpreissue.cyou
+0.0.0.0 jimu.tuia.cn
 0.0.0.0 jinair.nsc.jinair.com
 0.0.0.0 jinair.sc.jinair.com
 0.0.0.0 jinbao888.com
@@ -72468,7 +72456,6 @@
 0.0.0.0 lf3-developer.bytemastatic.com
 0.0.0.0 lf3-orange.byteorge.com
 0.0.0.0 lf3-reading.fqnovelpic.com
-0.0.0.0 lf3-reading.fqnovelstatic.com
 0.0.0.0 lf3-sf-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 lf3-short.bytetos.com
 0.0.0.0 lf3-webcastcdn-tos-sign.douyinstatic.com
@@ -74635,6 +74622,7 @@
 0.0.0.0 log-api.caoliao.net
 0.0.0.0 log-api.cli.im
 0.0.0.0 log-api.huxiu.com
+0.0.0.0 log-api.oceanengine.com
 0.0.0.0 log-api.pangolin-sdk-toutiao-b.com
 0.0.0.0 log-api.pangolin-sdk-toutiao.com
 0.0.0.0 log-api.sooplive.com
@@ -74847,6 +74835,7 @@
 0.0.0.0 log.prezi.com
 0.0.0.0 log.pullcenter.live
 0.0.0.0 log.pvpgang.com
+0.0.0.0 log.qchannel03.cn
 0.0.0.0 log.qishui.com
 0.0.0.0 log.quora.com
 0.0.0.0 log.qvb.qcloud.com
@@ -95965,12 +95954,15 @@
 0.0.0.0 prdqdbzquveuz.online
 0.0.0.0 prdredir.com
 0.0.0.0 prdwebcollector.ruetracking.com
+0.0.0.0 pre-aaid.umeng.com
 0.0.0.0 pre-app.dewu.com
 0.0.0.0 pre-app.soulapp-inc.cn
 0.0.0.0 pre-cache.video.iqiyi.com
 0.0.0.0 pre-employmentservices.adp.com
 0.0.0.0 pre-m.dewu.com
+0.0.0.0 pre-msg.umengcloud.com
 0.0.0.0 pre-sdk-config.alibaba-inc.com
+0.0.0.0 pre-ucc.umeng.com
 0.0.0.0 pre.03porno.com
 0.0.0.0 pre.102porno.club
 0.0.0.0 pre.102porno.net
@@ -96159,6 +96151,7 @@
 0.0.0.0 prettyfruit.pro
 0.0.0.0 prettysolution.pro
 0.0.0.0 prettytube.net
+0.0.0.0 preulogs.umeng.com
 0.0.0.0 preuquqre.com
 0.0.0.0 prevailharewandering.com
 0.0.0.0 prevalentalludedtore.com
@@ -96870,6 +96863,7 @@
 0.0.0.0 psissaifaust.net
 0.0.0.0 psiwauckiks.net
 0.0.0.0 pskuagktarplq.space
+0.0.0.0 pslog.umeng.com
 0.0.0.0 psma02.com
 0.0.0.0 psmastersendgrid.branch.rocks
 0.0.0.0 psmds.br1stlefax.ru
@@ -104357,6 +104351,7 @@
 0.0.0.0 rwzxotvyoolgc.website
 0.0.0.0 rwzxsuwwuijen.space
 0.0.0.0 rx-test.capsulecares.com
+0.0.0.0 rx.ad.haolints.com
 0.0.0.0 rx.capsulecares.com
 0.0.0.0 rxaap.actonservice.com
 0.0.0.0 rxaknawcahtqi.xyz
@@ -106863,7 +106858,9 @@
 0.0.0.0 sdkclick.mobile.sina.cn
 0.0.0.0 sdkconf.adbiding.com
 0.0.0.0 sdkconf.avlyun.com
+0.0.0.0 sdkconfig.ad.india.xiaomi.com
 0.0.0.0 sdkconfig.ad.intl.xiaomi.com
+0.0.0.0 sdkconfig.ad.rus.xiaomi.com
 0.0.0.0 sdkconfig.ad.xiaomi.com
 0.0.0.0 sdkconfig.ad.xiaomi.com.mshome.net
 0.0.0.0 sdkconfig.play.aiseet.atianqi.com
@@ -115629,6 +115626,7 @@
 0.0.0.0 ssp.rambler.ru
 0.0.0.0 ssp.rutube.ru
 0.0.0.0 ssp.seznam.cz
+0.0.0.0 ssp.soulapp.cn
 0.0.0.0 ssp.tadseeker.com
 0.0.0.0 ssp.tencentmusic.com
 0.0.0.0 ssp.thescenseproject.com
@@ -123570,6 +123568,7 @@
 0.0.0.0 tobecation.github.io
 0.0.0.0 tobewhilst.cfd
 0.0.0.0 tobipovsem.com
+0.0.0.0 toblog-alink.ctobsnssdk.com
 0.0.0.0 toblog.ctobsnssdk.com
 0.0.0.0 toblog.ctobsnssdk.com.lan
 0.0.0.0 toblog.snssdk.com
@@ -125679,6 +125678,7 @@
 0.0.0.0 track.shop.atleticodemadrid.com
 0.0.0.0 track.shop2market.com
 0.0.0.0 track.shrinkplus.com
+0.0.0.0 track.sigmob.cn
 0.0.0.0 track.simonton.com
 0.0.0.0 track.sitetag.us
 0.0.0.0 track.slickinbox.com
@@ -127723,6 +127723,7 @@
 0.0.0.0 trustyfine.com
 0.0.0.0 trustyfruit.com
 0.0.0.0 trustzonevpn.info
+0.0.0.0 truth.qchannel03.cn
 0.0.0.0 truthburlap.com
 0.0.0.0 trutheyesstab.com
 0.0.0.0 truthful-guard.pro
@@ -130092,6 +130093,7 @@
 0.0.0.0 universalgroup.com.vc
 0.0.0.0 universalgroup.vc
 0.0.0.0 universalsrc.com
+0.0.0.0 universe.ad.live
 0.0.0.0 universe7.top
 0.0.0.0 universityofinternetscience.com
 0.0.0.0 universityroadsidecircumstantial.com
@@ -131996,7 +131998,6 @@
 0.0.0.0 v6-fe-pack.pglstatp-toutiao.com
 0.0.0.0 v6-gdvod.kwaicdn.com
 0.0.0.0 v6-novelapp-nxyd.fqnovelvod.com
-0.0.0.0 v6-novelapp.fqnovelvod.com
 0.0.0.0 v62199.com
 0.0.0.0 v65hz4cb.b1ondepi8s.ru
 0.0.0.0 v66-ad.ndcjl.com

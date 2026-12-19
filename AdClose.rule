@@ -1,6 +1,6 @@
 # Adclose规则 - 自动生成
-# 更新时间: 2026-12-20 00:20:22（北京时间）
-# 规则总数: 145916
+# 更新时间: 2026-12-20 06:42:42（北京时间）
+# 规则总数: 145917
 
 domain, 0.myikas.com
 domain, 0.net.easyjet.com
@@ -11561,6 +11561,7 @@ domain, abtest-ch.snssdk.com
 domain, abtest-z.qtfm.cn
 domain, abtest.alibaba.com
 domain, abtest.swrve.com
+domain, abtest.volceapplog.com
 domain, abtest.wtzw.com
 domain, abtest.ytkjsh.com
 domain, abtest3-misc-hl.zijieapi.com
@@ -12155,6 +12156,7 @@ domain, ad-balancer.at
 domain, ad-balancer.net
 domain, ad-beta.flipboard.com
 domain, ad-bls-tracking.lemino.docomo.ne.jp
+domain, ad-brand-activity.soulapp.cn
 domain, ad-brix.com
 domain, ad-cdn.qingting.fm
 domain, ad-cdn.qtfm.cn
@@ -12185,6 +12187,7 @@ domain, ad-ga.nocode.com
 domain, ad-gb.mgid.com
 domain, ad-ggtg-api.37.com.cn
 domain, ad-h5-cdn.soulapp.cn
+domain, ad-h5-fe.soulapp-inc.cn
 domain, ad-h5-station-cdn.soulapp.cn
 domain, ad-hatena.com
 domain, ad-img.diyidan.net
@@ -12601,6 +12604,7 @@ domain, ad.smaad.jp
 domain, ad.smaato.net
 domain, ad.smartclip.net
 domain, ad.sohu.com
+domain, ad.soulapp.cn
 domain, ad.spielothek.so
 domain, ad.spreaker.com
 domain, ad.srvupads.com
@@ -15261,6 +15265,7 @@ domain, adxsrver.com
 domain, adxst.vivo.com.cn
 domain, adxstatic.vivo.com.cn
 domain, adxtag.online
+domain, adxtool.sigmob.cn
 domain, adxvip.com
 domain, adxxx.biz
 domain, adxzju.penti.com
@@ -16734,6 +16739,7 @@ domain, alimonylaterdevious.com
 domain, alinedio.shop
 domain, alineeleuterio.com.br
 domain, alini.de
+domain, alink.volceapplog.com
 domain, alinks.outcomes4me.com
 domain, alipay.dajiadou6.com
 domain, aliposite.site
@@ -18971,12 +18977,10 @@ domain, api-cf.nn.ci
 domain, api-cfg.52qumao.com
 domain, api-cfg.wtzw.com
 domain, api-cloudfalcon.hismarttv.com
-domain, api-cn.open.heytapmobi.com
 domain, api-dc-prod-008.cyou
 domain, api-dc2-prod-02.cyou
 domain, api-dc2-prod-08.cyou
 domain, api-dynhost.hismarttv.com
-domain, api-e189.21cn.com
 domain, api-eas.52qumao.com
 domain, api-exc.hiaiabc.com
 domain, api-exponea.o2.cz
@@ -18989,7 +18993,6 @@ domain, api-gd.hiaiabc.com
 domain, api-gps-em.hismarttv.com
 domain, api-gps-na.hismarttv.com
 domain, api-gps.hismarttv.com
-domain, api-gw.wtzw.com
 domain, api-hotjar.com
 domain, api-hotmart-tracking-manager.hotmart.com
 domain, api-htp.beizi.biz
@@ -19011,12 +19014,10 @@ domain, api-p4.mobsurl.com
 domain, api-p4.yksdks.com
 domain, api-pixels.easyadsapp.com
 domain, api-push.in.meizu.com
-domain, api-sc.wtzw.com
 domain, api-share.mob.com
 domain, api-shoppingguider.hismarttv.com
 domain, api-shoulei-ssl.xunlei.com
 domain, api-t.iqiyi.com
-domain, api-ucc.soulapp.cn
 domain, api-unisearch.hismarttv.com
 domain, api-v3.mentamob.com
 domain, api-vidaaasst.hismarttv.com
@@ -19119,13 +19120,11 @@ domain, api.eventbus.me
 domain, api.exc.mob.com
 domain, api.ezilax.com
 domain, api.faba.pw
-domain, api.fanqiesdk.com
 domain, api.fastmoonclimbed.com
 domain, api.files.link
 domain, api.floatingcarforgotten.com
 domain, api.flocktory.com
 domain, api.flygame.io
-domain, api.fqnovel.com
 domain, api.fu.xcultur.com
 domain, api.fuck.education
 domain, api.fusepowered.com
@@ -19168,7 +19167,6 @@ domain, api.koudaikj.com
 domain, api.kwaizt.com
 domain, api.leadbolt.net
 domain, api.learnings.ai
-domain, api.liumingye.cn
 domain, api.loadcrate.icu
 domain, api.luckyorange.com
 domain, api.mediation.amberweather.com
@@ -19199,7 +19197,6 @@ domain, api.optimizely.com
 domain, api.orbit6crate.coupons
 domain, api.packmusicpro.fun
 domain, api.pingstart.com
-domain, api.playlet.qq.com
 domain, api.plyair.com
 domain, api.ppoi.org
 domain, api.primecaster.net
@@ -19221,13 +19218,11 @@ domain, api.sa.hismarttv.com
 domain, api.sae.systems
 domain, api.scwsf.com
 domain, api.shanghailingye.cn
-domain, api.share.mob.com
 domain, api.shinybirdwhispered.com
 domain, api.shuzilm.cn
 domain, api.similarweb.com
 domain, api.sina.cn
 domain, api.sleepingrockhappy.com
-domain, api.sm.cn
 domain, api.smartnews-ads.com
 domain, api.smilingtrainyellow.com
 domain, api.sprig.com
@@ -19295,13 +19290,7 @@ domain, api2.e.kuaishou.com
 domain, api2.kwaixiaodian.com
 domain, api2.play.cn
 domain, api3-normal-c.amemv.com
-domain, api3-normal-hl.fqnovel.com
-domain, api3-normal-lf.fqnovel.com
-domain, api3-normal-lq.fqnovel.com
 domain, api3.branch.io
-domain, api5-normal-hl.fqnovel.com
-domain, api5-normal-lf.fqnovel.com
-domain, api5-normal-lq.fqnovel.com
 domain, api5-normal-quic-lf.ixigua.com
 domain, api5-normal-sinfonlineb.dcarapi.com
 domain, api7.tuisong.baidu.com
@@ -19377,6 +19366,7 @@ domain, apm.tnet.nl
 domain, apm.yahoo.co.jp
 domain, apmcx60sm5.com
 domain, apmplus.ap-southeast-1.volces.com
+domain, apmplus.hybrid.cn
 domain, apmplus.volces.com
 domain, apmtihukajqmjxd.xyz
 domain, apmtlvnuhj.xyz
@@ -30452,6 +30442,7 @@ domain, cfyxpuumqdcii.website
 domain, cfzbgrgqlwubd.space
 domain, cfzcluhjpkjug.website
 domain, cfzrh-xqwrv.site
+domain, cg.oceanengine.com
 domain, cgbpxcvnophfy.space
 domain, cgbubdilqdjit.online
 domain, cgcg01010ht.com
@@ -36206,6 +36197,7 @@ domain, d.nordprotect.com
 domain, d.nordvpn.com
 domain, d.omsnative.de
 domain, d.post-gazette.com
+domain, d.qchannel03.cn
 domain, d.reddit.com
 domain, d.rexuebi.com
 domain, d.rp-online.de
@@ -42126,6 +42118,7 @@ domain, doubleclick.host
 domain, doubleclick.ne.jp
 domain, doubleclick.net
 domain, doubleclick.tv002.com
+domain, doublejump.top
 domain, doublemax.net
 domain, doublepimp.com
 domain, doublepimpssl.com
@@ -42789,6 +42782,7 @@ domain, dsp-eu.nativeads.com
 domain, dsp-impr.youdao.com
 domain, dsp-impr2.youdao.com
 domain, dsp-service.admatic.de
+domain, dsp-test-x.jd.com
 domain, dsp-west.nativeads.com
 domain, dsp-x.jd.com
 domain, dsp-x.jd.com.gslb.qianxun.com
@@ -44136,7 +44130,6 @@ domain, eanresultancet.com
 domain, eaoyilbmqypkz.site
 domain, eap.big5.enorth.com.cn
 domain, eap.enorth.com.cn
-domain, eapi.tymcdn.com
 domain, earbossysavvy.com
 domain, earclipcopyboy.help
 domain, eardepth-prisists.com
@@ -47047,7 +47040,6 @@ domain, escueladefutbolargentino.fumblingvacation.pro
 domain, esculicbottega.cyou
 domain, escwxirouxscm.site
 domain, escy55gxubl6.com
-domain, esdk.tymcdn.com
 domain, esdvzpaoagonm.online
 domain, esdykv.com
 domain, esemnjeptffjb.xyz
@@ -47075,7 +47067,6 @@ domain, eskimi.com
 domain, esl.lovingforever.pro
 domain, eslbahw.top
 domain, esm.baidu.com
-domain, esmapi.dangbei.net
 domain, esmeceno.xyz
 domain, esondvn.ehrydnmdoe.com
 domain, espacoeducar-liza.leftmany.pro
@@ -47149,7 +47140,6 @@ domain, esveabkwjvkcj.space
 domain, esvpnjdntgr.com
 domain, esvrzoigbwpqg.site
 domain, esvunifeyiqhk.website
-domain, esw.tymcdn.com
 domain, eswfsinghtywb.website
 domain, eswnxpmlpj.xyz
 domain, eswpfkuwyovtm.space
@@ -48330,12 +48320,6 @@ domain, eysltgmwdejxnj.net
 domain, eytotptf.com
 domain, eytthwyiszpyd.site
 domain, eyukzrfovohmi.space
-domain, eyungameapi.tymcdn.com
-domain, eyungamesdk.tymcdn.com
-domain, eyungamesw.tymcdn.com
-domain, eyunosapi.tymcdn.com
-domain, eyunossdk.tymcdn.com
-domain, eyunossw.tymcdn.com
 domain, eyuqaovwllkth.space
 domain, eyv4jnvu1gzi6zuq.cfd
 domain, eyvpwdldzzrbk.space
@@ -49177,6 +49161,7 @@ domain, fd01ce9a02.0012e30263.com
 domain, fd02872655.05b9daf35c.com
 domain, fd1.eye.to
 domain, fd2.eye.to
+domain, fd2.qchannel03.cn
 domain, fd2722b11f.com
 domain, fd2c05ba60.83c62d9964.com
 domain, fd2k1fa6oe.com
@@ -60450,6 +60435,8 @@ domain, htl.bid
 domain, htlbbzjjgmgye.space
 domain, htlbid.com
 domain, htliaproject.com
+domain, htls.umeng.com
+domain, htls.umengcloud.com
 domain, htmgrl.jollyroom.no
 domain, htmiikehhcspo.online
 domain, html-load.cc
@@ -67067,6 +67054,7 @@ domain, jimjampatted.com
 domain, jimjumssicle.cyou
 domain, jimpaurgoucmogh.net
 domain, jimpreissue.cyou
+domain, jimu.tuia.cn
 domain, jinair.nsc.jinair.com
 domain, jinair.sc.jinair.com
 domain, jinbao888.com
@@ -72468,7 +72456,6 @@ domain, lf3-analytics.bytescm.com
 domain, lf3-developer.bytemastatic.com
 domain, lf3-orange.byteorge.com
 domain, lf3-reading.fqnovelpic.com
-domain, lf3-reading.fqnovelstatic.com
 domain, lf3-sf-be-pack-sign.pglstatp-toutiao.com
 domain, lf3-short.bytetos.com
 domain, lf3-webcastcdn-tos-sign.douyinstatic.com
@@ -74635,6 +74622,7 @@ domain, log-api-mn.huxiu.com
 domain, log-api.caoliao.net
 domain, log-api.cli.im
 domain, log-api.huxiu.com
+domain, log-api.oceanengine.com
 domain, log-api.pangolin-sdk-toutiao-b.com
 domain, log-api.pangolin-sdk-toutiao.com
 domain, log-api.sooplive.com
@@ -74847,6 +74835,7 @@ domain, log.popin.cc
 domain, log.prezi.com
 domain, log.pullcenter.live
 domain, log.pvpgang.com
+domain, log.qchannel03.cn
 domain, log.qishui.com
 domain, log.quora.com
 domain, log.qvb.qcloud.com
@@ -95965,12 +95954,15 @@ domain, prdohgp.cn
 domain, prdqdbzquveuz.online
 domain, prdredir.com
 domain, prdwebcollector.ruetracking.com
+domain, pre-aaid.umeng.com
 domain, pre-app.dewu.com
 domain, pre-app.soulapp-inc.cn
 domain, pre-cache.video.iqiyi.com
 domain, pre-employmentservices.adp.com
 domain, pre-m.dewu.com
+domain, pre-msg.umengcloud.com
 domain, pre-sdk-config.alibaba-inc.com
+domain, pre-ucc.umeng.com
 domain, pre.03porno.com
 domain, pre.102porno.club
 domain, pre.102porno.net
@@ -96159,6 +96151,7 @@ domain, pretty-sluts-nearby.com
 domain, prettyfruit.pro
 domain, prettysolution.pro
 domain, prettytube.net
+domain, preulogs.umeng.com
 domain, preuquqre.com
 domain, prevailharewandering.com
 domain, prevalentalludedtore.com
@@ -96870,6 +96863,7 @@ domain, psiravinsastouw.net
 domain, psissaifaust.net
 domain, psiwauckiks.net
 domain, pskuagktarplq.space
+domain, pslog.umeng.com
 domain, psma02.com
 domain, psmastersendgrid.branch.rocks
 domain, psmds.br1stlefax.ru
@@ -104357,6 +104351,7 @@ domain, rwzvqzvqkzowy.top
 domain, rwzxotvyoolgc.website
 domain, rwzxsuwwuijen.space
 domain, rx-test.capsulecares.com
+domain, rx.ad.haolints.com
 domain, rx.capsulecares.com
 domain, rxaap.actonservice.com
 domain, rxaknawcahtqi.xyz
@@ -106863,7 +106858,9 @@ domain, sdkclick.com
 domain, sdkclick.mobile.sina.cn
 domain, sdkconf.adbiding.com
 domain, sdkconf.avlyun.com
+domain, sdkconfig.ad.india.xiaomi.com
 domain, sdkconfig.ad.intl.xiaomi.com
+domain, sdkconfig.ad.rus.xiaomi.com
 domain, sdkconfig.ad.xiaomi.com
 domain, sdkconfig.ad.xiaomi.com.mshome.net
 domain, sdkconfig.play.aiseet.atianqi.com
@@ -115629,6 +115626,7 @@ domain, ssp.qq.com
 domain, ssp.rambler.ru
 domain, ssp.rutube.ru
 domain, ssp.seznam.cz
+domain, ssp.soulapp.cn
 domain, ssp.tadseeker.com
 domain, ssp.tencentmusic.com
 domain, ssp.thescenseproject.com
@@ -123570,6 +123568,7 @@ domain, tobapplog.volceapplog.com
 domain, tobecation.github.io
 domain, tobewhilst.cfd
 domain, tobipovsem.com
+domain, toblog-alink.ctobsnssdk.com
 domain, toblog.ctobsnssdk.com
 domain, toblog.ctobsnssdk.com.lan
 domain, toblog.snssdk.com
@@ -125679,6 +125678,7 @@ domain, track.sendo.vn
 domain, track.shop.atleticodemadrid.com
 domain, track.shop2market.com
 domain, track.shrinkplus.com
+domain, track.sigmob.cn
 domain, track.simonton.com
 domain, track.sitetag.us
 domain, track.slickinbox.com
@@ -127723,6 +127723,7 @@ domain, trustyable.com
 domain, trustyfine.com
 domain, trustyfruit.com
 domain, trustzonevpn.info
+domain, truth.qchannel03.cn
 domain, truthburlap.com
 domain, trutheyesstab.com
 domain, truthful-guard.pro
@@ -130092,6 +130093,7 @@ domain, universaldev.taylormadegolf.com
 domain, universalgroup.com.vc
 domain, universalgroup.vc
 domain, universalsrc.com
+domain, universe.ad.live
 domain, universe7.top
 domain, universityofinternetscience.com
 domain, universityroadsidecircumstantial.com
@@ -131996,7 +131998,6 @@ domain, v6-devs-data.dutils.com
 domain, v6-fe-pack.pglstatp-toutiao.com
 domain, v6-gdvod.kwaicdn.com
 domain, v6-novelapp-nxyd.fqnovelvod.com
-domain, v6-novelapp.fqnovelvod.com
 domain, v62199.com
 domain, v65hz4cb.b1ondepi8s.ru
 domain, v66-ad.ndcjl.com

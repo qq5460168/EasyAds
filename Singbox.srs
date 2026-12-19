@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-20 00:20:21（北京时间）
-# 规则总数: 145916
+# 更新时间: 2026-12-20 06:42:42（北京时间）
+# 规则总数: 145917
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -11562,6 +11562,7 @@ domain: abtest-ch.snssdk.com, policy: reject
 domain: abtest-z.qtfm.cn, policy: reject
 domain: abtest.alibaba.com, policy: reject
 domain: abtest.swrve.com, policy: reject
+domain: abtest.volceapplog.com, policy: reject
 domain: abtest.wtzw.com, policy: reject
 domain: abtest.ytkjsh.com, policy: reject
 domain: abtest3-misc-hl.zijieapi.com, policy: reject
@@ -12156,6 +12157,7 @@ domain: ad-balancer.at, policy: reject
 domain: ad-balancer.net, policy: reject
 domain: ad-beta.flipboard.com, policy: reject
 domain: ad-bls-tracking.lemino.docomo.ne.jp, policy: reject
+domain: ad-brand-activity.soulapp.cn, policy: reject
 domain: ad-brix.com, policy: reject
 domain: ad-cdn.qingting.fm, policy: reject
 domain: ad-cdn.qtfm.cn, policy: reject
@@ -12186,6 +12188,7 @@ domain: ad-ga.nocode.com, policy: reject
 domain: ad-gb.mgid.com, policy: reject
 domain: ad-ggtg-api.37.com.cn, policy: reject
 domain: ad-h5-cdn.soulapp.cn, policy: reject
+domain: ad-h5-fe.soulapp-inc.cn, policy: reject
 domain: ad-h5-station-cdn.soulapp.cn, policy: reject
 domain: ad-hatena.com, policy: reject
 domain: ad-img.diyidan.net, policy: reject
@@ -12602,6 +12605,7 @@ domain: ad.smaad.jp, policy: reject
 domain: ad.smaato.net, policy: reject
 domain: ad.smartclip.net, policy: reject
 domain: ad.sohu.com, policy: reject
+domain: ad.soulapp.cn, policy: reject
 domain: ad.spielothek.so, policy: reject
 domain: ad.spreaker.com, policy: reject
 domain: ad.srvupads.com, policy: reject
@@ -15262,6 +15266,7 @@ domain: adxsrver.com, policy: reject
 domain: adxst.vivo.com.cn, policy: reject
 domain: adxstatic.vivo.com.cn, policy: reject
 domain: adxtag.online, policy: reject
+domain: adxtool.sigmob.cn, policy: reject
 domain: adxvip.com, policy: reject
 domain: adxxx.biz, policy: reject
 domain: adxzju.penti.com, policy: reject
@@ -16735,6 +16740,7 @@ domain: alimonylaterdevious.com, policy: reject
 domain: alinedio.shop, policy: reject
 domain: alineeleuterio.com.br, policy: reject
 domain: alini.de, policy: reject
+domain: alink.volceapplog.com, policy: reject
 domain: alinks.outcomes4me.com, policy: reject
 domain: alipay.dajiadou6.com, policy: reject
 domain: aliposite.site, policy: reject
@@ -18972,12 +18978,10 @@ domain: api-cf.nn.ci, policy: reject
 domain: api-cfg.52qumao.com, policy: reject
 domain: api-cfg.wtzw.com, policy: reject
 domain: api-cloudfalcon.hismarttv.com, policy: reject
-domain: api-cn.open.heytapmobi.com, policy: reject
 domain: api-dc-prod-008.cyou, policy: reject
 domain: api-dc2-prod-02.cyou, policy: reject
 domain: api-dc2-prod-08.cyou, policy: reject
 domain: api-dynhost.hismarttv.com, policy: reject
-domain: api-e189.21cn.com, policy: reject
 domain: api-eas.52qumao.com, policy: reject
 domain: api-exc.hiaiabc.com, policy: reject
 domain: api-exponea.o2.cz, policy: reject
@@ -18990,7 +18994,6 @@ domain: api-gd.hiaiabc.com, policy: reject
 domain: api-gps-em.hismarttv.com, policy: reject
 domain: api-gps-na.hismarttv.com, policy: reject
 domain: api-gps.hismarttv.com, policy: reject
-domain: api-gw.wtzw.com, policy: reject
 domain: api-hotjar.com, policy: reject
 domain: api-hotmart-tracking-manager.hotmart.com, policy: reject
 domain: api-htp.beizi.biz, policy: reject
@@ -19012,12 +19015,10 @@ domain: api-p4.mobsurl.com, policy: reject
 domain: api-p4.yksdks.com, policy: reject
 domain: api-pixels.easyadsapp.com, policy: reject
 domain: api-push.in.meizu.com, policy: reject
-domain: api-sc.wtzw.com, policy: reject
 domain: api-share.mob.com, policy: reject
 domain: api-shoppingguider.hismarttv.com, policy: reject
 domain: api-shoulei-ssl.xunlei.com, policy: reject
 domain: api-t.iqiyi.com, policy: reject
-domain: api-ucc.soulapp.cn, policy: reject
 domain: api-unisearch.hismarttv.com, policy: reject
 domain: api-v3.mentamob.com, policy: reject
 domain: api-vidaaasst.hismarttv.com, policy: reject
@@ -19120,13 +19121,11 @@ domain: api.eventbus.me, policy: reject
 domain: api.exc.mob.com, policy: reject
 domain: api.ezilax.com, policy: reject
 domain: api.faba.pw, policy: reject
-domain: api.fanqiesdk.com, policy: reject
 domain: api.fastmoonclimbed.com, policy: reject
 domain: api.files.link, policy: reject
 domain: api.floatingcarforgotten.com, policy: reject
 domain: api.flocktory.com, policy: reject
 domain: api.flygame.io, policy: reject
-domain: api.fqnovel.com, policy: reject
 domain: api.fu.xcultur.com, policy: reject
 domain: api.fuck.education, policy: reject
 domain: api.fusepowered.com, policy: reject
@@ -19169,7 +19168,6 @@ domain: api.koudaikj.com, policy: reject
 domain: api.kwaizt.com, policy: reject
 domain: api.leadbolt.net, policy: reject
 domain: api.learnings.ai, policy: reject
-domain: api.liumingye.cn, policy: reject
 domain: api.loadcrate.icu, policy: reject
 domain: api.luckyorange.com, policy: reject
 domain: api.mediation.amberweather.com, policy: reject
@@ -19200,7 +19198,6 @@ domain: api.optimizely.com, policy: reject
 domain: api.orbit6crate.coupons, policy: reject
 domain: api.packmusicpro.fun, policy: reject
 domain: api.pingstart.com, policy: reject
-domain: api.playlet.qq.com, policy: reject
 domain: api.plyair.com, policy: reject
 domain: api.ppoi.org, policy: reject
 domain: api.primecaster.net, policy: reject
@@ -19222,13 +19219,11 @@ domain: api.sa.hismarttv.com, policy: reject
 domain: api.sae.systems, policy: reject
 domain: api.scwsf.com, policy: reject
 domain: api.shanghailingye.cn, policy: reject
-domain: api.share.mob.com, policy: reject
 domain: api.shinybirdwhispered.com, policy: reject
 domain: api.shuzilm.cn, policy: reject
 domain: api.similarweb.com, policy: reject
 domain: api.sina.cn, policy: reject
 domain: api.sleepingrockhappy.com, policy: reject
-domain: api.sm.cn, policy: reject
 domain: api.smartnews-ads.com, policy: reject
 domain: api.smilingtrainyellow.com, policy: reject
 domain: api.sprig.com, policy: reject
@@ -19296,13 +19291,7 @@ domain: api2.e.kuaishou.com, policy: reject
 domain: api2.kwaixiaodian.com, policy: reject
 domain: api2.play.cn, policy: reject
 domain: api3-normal-c.amemv.com, policy: reject
-domain: api3-normal-hl.fqnovel.com, policy: reject
-domain: api3-normal-lf.fqnovel.com, policy: reject
-domain: api3-normal-lq.fqnovel.com, policy: reject
 domain: api3.branch.io, policy: reject
-domain: api5-normal-hl.fqnovel.com, policy: reject
-domain: api5-normal-lf.fqnovel.com, policy: reject
-domain: api5-normal-lq.fqnovel.com, policy: reject
 domain: api5-normal-quic-lf.ixigua.com, policy: reject
 domain: api5-normal-sinfonlineb.dcarapi.com, policy: reject
 domain: api7.tuisong.baidu.com, policy: reject
@@ -19378,6 +19367,7 @@ domain: apm.tnet.nl, policy: reject
 domain: apm.yahoo.co.jp, policy: reject
 domain: apmcx60sm5.com, policy: reject
 domain: apmplus.ap-southeast-1.volces.com, policy: reject
+domain: apmplus.hybrid.cn, policy: reject
 domain: apmplus.volces.com, policy: reject
 domain: apmtihukajqmjxd.xyz, policy: reject
 domain: apmtlvnuhj.xyz, policy: reject
@@ -30453,6 +30443,7 @@ domain: cfyxpuumqdcii.website, policy: reject
 domain: cfzbgrgqlwubd.space, policy: reject
 domain: cfzcluhjpkjug.website, policy: reject
 domain: cfzrh-xqwrv.site, policy: reject
+domain: cg.oceanengine.com, policy: reject
 domain: cgbpxcvnophfy.space, policy: reject
 domain: cgbubdilqdjit.online, policy: reject
 domain: cgcg01010ht.com, policy: reject
@@ -36207,6 +36198,7 @@ domain: d.nordprotect.com, policy: reject
 domain: d.nordvpn.com, policy: reject
 domain: d.omsnative.de, policy: reject
 domain: d.post-gazette.com, policy: reject
+domain: d.qchannel03.cn, policy: reject
 domain: d.reddit.com, policy: reject
 domain: d.rexuebi.com, policy: reject
 domain: d.rp-online.de, policy: reject
@@ -42127,6 +42119,7 @@ domain: doubleclick.host, policy: reject
 domain: doubleclick.ne.jp, policy: reject
 domain: doubleclick.net, policy: reject
 domain: doubleclick.tv002.com, policy: reject
+domain: doublejump.top, policy: reject
 domain: doublemax.net, policy: reject
 domain: doublepimp.com, policy: reject
 domain: doublepimpssl.com, policy: reject
@@ -42790,6 +42783,7 @@ domain: dsp-eu.nativeads.com, policy: reject
 domain: dsp-impr.youdao.com, policy: reject
 domain: dsp-impr2.youdao.com, policy: reject
 domain: dsp-service.admatic.de, policy: reject
+domain: dsp-test-x.jd.com, policy: reject
 domain: dsp-west.nativeads.com, policy: reject
 domain: dsp-x.jd.com, policy: reject
 domain: dsp-x.jd.com.gslb.qianxun.com, policy: reject
@@ -44137,7 +44131,6 @@ domain: eanresultancet.com, policy: reject
 domain: eaoyilbmqypkz.site, policy: reject
 domain: eap.big5.enorth.com.cn, policy: reject
 domain: eap.enorth.com.cn, policy: reject
-domain: eapi.tymcdn.com, policy: reject
 domain: earbossysavvy.com, policy: reject
 domain: earclipcopyboy.help, policy: reject
 domain: eardepth-prisists.com, policy: reject
@@ -47048,7 +47041,6 @@ domain: escueladefutbolargentino.fumblingvacation.pro, policy: reject
 domain: esculicbottega.cyou, policy: reject
 domain: escwxirouxscm.site, policy: reject
 domain: escy55gxubl6.com, policy: reject
-domain: esdk.tymcdn.com, policy: reject
 domain: esdvzpaoagonm.online, policy: reject
 domain: esdykv.com, policy: reject
 domain: esemnjeptffjb.xyz, policy: reject
@@ -47076,7 +47068,6 @@ domain: eskimi.com, policy: reject
 domain: esl.lovingforever.pro, policy: reject
 domain: eslbahw.top, policy: reject
 domain: esm.baidu.com, policy: reject
-domain: esmapi.dangbei.net, policy: reject
 domain: esmeceno.xyz, policy: reject
 domain: esondvn.ehrydnmdoe.com, policy: reject
 domain: espacoeducar-liza.leftmany.pro, policy: reject
@@ -47150,7 +47141,6 @@ domain: esveabkwjvkcj.space, policy: reject
 domain: esvpnjdntgr.com, policy: reject
 domain: esvrzoigbwpqg.site, policy: reject
 domain: esvunifeyiqhk.website, policy: reject
-domain: esw.tymcdn.com, policy: reject
 domain: eswfsinghtywb.website, policy: reject
 domain: eswnxpmlpj.xyz, policy: reject
 domain: eswpfkuwyovtm.space, policy: reject
@@ -48331,12 +48321,6 @@ domain: eysltgmwdejxnj.net, policy: reject
 domain: eytotptf.com, policy: reject
 domain: eytthwyiszpyd.site, policy: reject
 domain: eyukzrfovohmi.space, policy: reject
-domain: eyungameapi.tymcdn.com, policy: reject
-domain: eyungamesdk.tymcdn.com, policy: reject
-domain: eyungamesw.tymcdn.com, policy: reject
-domain: eyunosapi.tymcdn.com, policy: reject
-domain: eyunossdk.tymcdn.com, policy: reject
-domain: eyunossw.tymcdn.com, policy: reject
 domain: eyuqaovwllkth.space, policy: reject
 domain: eyv4jnvu1gzi6zuq.cfd, policy: reject
 domain: eyvpwdldzzrbk.space, policy: reject
@@ -49178,6 +49162,7 @@ domain: fd01ce9a02.0012e30263.com, policy: reject
 domain: fd02872655.05b9daf35c.com, policy: reject
 domain: fd1.eye.to, policy: reject
 domain: fd2.eye.to, policy: reject
+domain: fd2.qchannel03.cn, policy: reject
 domain: fd2722b11f.com, policy: reject
 domain: fd2c05ba60.83c62d9964.com, policy: reject
 domain: fd2k1fa6oe.com, policy: reject
@@ -60451,6 +60436,8 @@ domain: htl.bid, policy: reject
 domain: htlbbzjjgmgye.space, policy: reject
 domain: htlbid.com, policy: reject
 domain: htliaproject.com, policy: reject
+domain: htls.umeng.com, policy: reject
+domain: htls.umengcloud.com, policy: reject
 domain: htmgrl.jollyroom.no, policy: reject
 domain: htmiikehhcspo.online, policy: reject
 domain: html-load.cc, policy: reject
@@ -67068,6 +67055,7 @@ domain: jimjampatted.com, policy: reject
 domain: jimjumssicle.cyou, policy: reject
 domain: jimpaurgoucmogh.net, policy: reject
 domain: jimpreissue.cyou, policy: reject
+domain: jimu.tuia.cn, policy: reject
 domain: jinair.nsc.jinair.com, policy: reject
 domain: jinair.sc.jinair.com, policy: reject
 domain: jinbao888.com, policy: reject
@@ -72469,7 +72457,6 @@ domain: lf3-analytics.bytescm.com, policy: reject
 domain: lf3-developer.bytemastatic.com, policy: reject
 domain: lf3-orange.byteorge.com, policy: reject
 domain: lf3-reading.fqnovelpic.com, policy: reject
-domain: lf3-reading.fqnovelstatic.com, policy: reject
 domain: lf3-sf-be-pack-sign.pglstatp-toutiao.com, policy: reject
 domain: lf3-short.bytetos.com, policy: reject
 domain: lf3-webcastcdn-tos-sign.douyinstatic.com, policy: reject
@@ -74636,6 +74623,7 @@ domain: log-api-mn.huxiu.com, policy: reject
 domain: log-api.caoliao.net, policy: reject
 domain: log-api.cli.im, policy: reject
 domain: log-api.huxiu.com, policy: reject
+domain: log-api.oceanengine.com, policy: reject
 domain: log-api.pangolin-sdk-toutiao-b.com, policy: reject
 domain: log-api.pangolin-sdk-toutiao.com, policy: reject
 domain: log-api.sooplive.com, policy: reject
@@ -74848,6 +74836,7 @@ domain: log.popin.cc, policy: reject
 domain: log.prezi.com, policy: reject
 domain: log.pullcenter.live, policy: reject
 domain: log.pvpgang.com, policy: reject
+domain: log.qchannel03.cn, policy: reject
 domain: log.qishui.com, policy: reject
 domain: log.quora.com, policy: reject
 domain: log.qvb.qcloud.com, policy: reject
@@ -95966,12 +95955,15 @@ domain: prdohgp.cn, policy: reject
 domain: prdqdbzquveuz.online, policy: reject
 domain: prdredir.com, policy: reject
 domain: prdwebcollector.ruetracking.com, policy: reject
+domain: pre-aaid.umeng.com, policy: reject
 domain: pre-app.dewu.com, policy: reject
 domain: pre-app.soulapp-inc.cn, policy: reject
 domain: pre-cache.video.iqiyi.com, policy: reject
 domain: pre-employmentservices.adp.com, policy: reject
 domain: pre-m.dewu.com, policy: reject
+domain: pre-msg.umengcloud.com, policy: reject
 domain: pre-sdk-config.alibaba-inc.com, policy: reject
+domain: pre-ucc.umeng.com, policy: reject
 domain: pre.03porno.com, policy: reject
 domain: pre.102porno.club, policy: reject
 domain: pre.102porno.net, policy: reject
@@ -96160,6 +96152,7 @@ domain: pretty-sluts-nearby.com, policy: reject
 domain: prettyfruit.pro, policy: reject
 domain: prettysolution.pro, policy: reject
 domain: prettytube.net, policy: reject
+domain: preulogs.umeng.com, policy: reject
 domain: preuquqre.com, policy: reject
 domain: prevailharewandering.com, policy: reject
 domain: prevalentalludedtore.com, policy: reject
@@ -96871,6 +96864,7 @@ domain: psiravinsastouw.net, policy: reject
 domain: psissaifaust.net, policy: reject
 domain: psiwauckiks.net, policy: reject
 domain: pskuagktarplq.space, policy: reject
+domain: pslog.umeng.com, policy: reject
 domain: psma02.com, policy: reject
 domain: psmastersendgrid.branch.rocks, policy: reject
 domain: psmds.br1stlefax.ru, policy: reject
@@ -104358,6 +104352,7 @@ domain: rwzvqzvqkzowy.top, policy: reject
 domain: rwzxotvyoolgc.website, policy: reject
 domain: rwzxsuwwuijen.space, policy: reject
 domain: rx-test.capsulecares.com, policy: reject
+domain: rx.ad.haolints.com, policy: reject
 domain: rx.capsulecares.com, policy: reject
 domain: rxaap.actonservice.com, policy: reject
 domain: rxaknawcahtqi.xyz, policy: reject
@@ -106864,7 +106859,9 @@ domain: sdkclick.com, policy: reject
 domain: sdkclick.mobile.sina.cn, policy: reject
 domain: sdkconf.adbiding.com, policy: reject
 domain: sdkconf.avlyun.com, policy: reject
+domain: sdkconfig.ad.india.xiaomi.com, policy: reject
 domain: sdkconfig.ad.intl.xiaomi.com, policy: reject
+domain: sdkconfig.ad.rus.xiaomi.com, policy: reject
 domain: sdkconfig.ad.xiaomi.com, policy: reject
 domain: sdkconfig.ad.xiaomi.com.mshome.net, policy: reject
 domain: sdkconfig.play.aiseet.atianqi.com, policy: reject
@@ -115630,6 +115627,7 @@ domain: ssp.qq.com, policy: reject
 domain: ssp.rambler.ru, policy: reject
 domain: ssp.rutube.ru, policy: reject
 domain: ssp.seznam.cz, policy: reject
+domain: ssp.soulapp.cn, policy: reject
 domain: ssp.tadseeker.com, policy: reject
 domain: ssp.tencentmusic.com, policy: reject
 domain: ssp.thescenseproject.com, policy: reject
@@ -123571,6 +123569,7 @@ domain: tobapplog.volceapplog.com, policy: reject
 domain: tobecation.github.io, policy: reject
 domain: tobewhilst.cfd, policy: reject
 domain: tobipovsem.com, policy: reject
+domain: toblog-alink.ctobsnssdk.com, policy: reject
 domain: toblog.ctobsnssdk.com, policy: reject
 domain: toblog.ctobsnssdk.com.lan, policy: reject
 domain: toblog.snssdk.com, policy: reject
@@ -125680,6 +125679,7 @@ domain: track.sendo.vn, policy: reject
 domain: track.shop.atleticodemadrid.com, policy: reject
 domain: track.shop2market.com, policy: reject
 domain: track.shrinkplus.com, policy: reject
+domain: track.sigmob.cn, policy: reject
 domain: track.simonton.com, policy: reject
 domain: track.sitetag.us, policy: reject
 domain: track.slickinbox.com, policy: reject
@@ -127724,6 +127724,7 @@ domain: trustyable.com, policy: reject
 domain: trustyfine.com, policy: reject
 domain: trustyfruit.com, policy: reject
 domain: trustzonevpn.info, policy: reject
+domain: truth.qchannel03.cn, policy: reject
 domain: truthburlap.com, policy: reject
 domain: trutheyesstab.com, policy: reject
 domain: truthful-guard.pro, policy: reject
@@ -130093,6 +130094,7 @@ domain: universaldev.taylormadegolf.com, policy: reject
 domain: universalgroup.com.vc, policy: reject
 domain: universalgroup.vc, policy: reject
 domain: universalsrc.com, policy: reject
+domain: universe.ad.live, policy: reject
 domain: universe7.top, policy: reject
 domain: universityofinternetscience.com, policy: reject
 domain: universityroadsidecircumstantial.com, policy: reject
@@ -131997,7 +131999,6 @@ domain: v6-devs-data.dutils.com, policy: reject
 domain: v6-fe-pack.pglstatp-toutiao.com, policy: reject
 domain: v6-gdvod.kwaicdn.com, policy: reject
 domain: v6-novelapp-nxyd.fqnovelvod.com, policy: reject
-domain: v6-novelapp.fqnovelvod.com, policy: reject
 domain: v62199.com, policy: reject
 domain: v65hz4cb.b1ondepi8s.ru, policy: reject
 domain: v66-ad.ndcjl.com, policy: reject
