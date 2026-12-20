@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-20 17:52:27（北京时间）
-# 规则总数: 145949
+# 更新时间: 2026-12-21 00:36:35（北京时间）
+# 规则总数: 145947
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -20267,7 +20267,6 @@
 0.0.0.0 app.ziptoss.com
 0.0.0.0 app.zirtue.com
 0.0.0.0 app.zmail.zionsbank.com
-0.0.0.0 app.zol.com.cn
 0.0.0.0 app.zwilling.com
 0.0.0.0 app01.nodes.gslb.mi-idc.com
 0.0.0.0 app02.nodes.gslb.mi-idc.com
@@ -140201,7 +140200,6 @@
 0.0.0.0 xiaxuanfu.com
 0.0.0.0 xiazai.cdren.com
 0.0.0.0 xiazai.downok.com
-0.0.0.0 xiazai.zol.com.cn
 0.0.0.0 xiazaijd.click
 0.0.0.0 xib.deep5ky.ru
 0.0.0.0 xibao100.com

@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-20 17:52:27（北京时间）
-# 规则总数: 145949
+# 更新时间: 2026-12-21 00:36:35（北京时间）
+# 规则总数: 145947
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -20267,7 +20267,6 @@ app.zip.co block
 app.ziptoss.com block
 app.zirtue.com block
 app.zmail.zionsbank.com block
-app.zol.com.cn block
 app.zwilling.com block
 app01.nodes.gslb.mi-idc.com block
 app02.nodes.gslb.mi-idc.com block
@@ -140201,7 +140200,6 @@ xiarikui08.com block
 xiaxuanfu.com block
 xiazai.cdren.com block
 xiazai.downok.com block
-xiazai.zol.com.cn block
 xiazaijd.click block
 xib.deep5ky.ru block
 xibao100.com block

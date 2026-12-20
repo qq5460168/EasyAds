@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-12-20 17:52:26（北京时间）
-# 规则总数: 145949
+# 更新时间: 2026-12-21 00:36:35（北京时间）
+# 规则总数: 145947
 
 payload:
   - '0.myikas.com'
@@ -20268,7 +20268,6 @@ payload:
   - 'app.ziptoss.com'
   - 'app.zirtue.com'
   - 'app.zmail.zionsbank.com'
-  - 'app.zol.com.cn'
   - 'app.zwilling.com'
   - 'app01.nodes.gslb.mi-idc.com'
   - 'app02.nodes.gslb.mi-idc.com'
@@ -140202,7 +140201,6 @@ payload:
   - 'xiaxuanfu.com'
   - 'xiazai.cdren.com'
   - 'xiazai.downok.com'
-  - 'xiazai.zol.com.cn'
   - 'xiazaijd.click'
   - 'xib.deep5ky.ru'
   - 'xibao100.com'

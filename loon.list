@@ -1,6 +1,6 @@
 # Loon规则由GOODBYEADS生成
-# 更新时间(北京时间): 2026-12-20 17:52:25
-# 规则统计: 总计145903条 (IP:146 DOMAIN:0 SUFFIX:145757 KEYWORD:0)
+# 更新时间(北京时间): 2026-12-21 00:36:32
+# 规则统计: 总计145901条 (IP:146 DOMAIN:0 SUFFIX:145755 KEYWORD:0)
 
 # IP规则
 IP-CIDR,10.130.208.223,REJECT,no-resolve
@@ -20264,7 +20264,6 @@ DOMAIN-SUFFIX,app.zip.co,REJECT
 DOMAIN-SUFFIX,app.ziptoss.com,REJECT
 DOMAIN-SUFFIX,app.zirtue.com,REJECT
 DOMAIN-SUFFIX,app.zmail.zionsbank.com,REJECT
-DOMAIN-SUFFIX,app.zol.com.cn,REJECT
 DOMAIN-SUFFIX,app.zwilling.com,REJECT
 DOMAIN-SUFFIX,app01.nodes.gslb.mi-idc.com,REJECT
 DOMAIN-SUFFIX,app02.nodes.gslb.mi-idc.com,REJECT
@@ -140158,7 +140157,6 @@ DOMAIN-SUFFIX,xiarikui08.com,REJECT
 DOMAIN-SUFFIX,xiaxuanfu.com,REJECT
 DOMAIN-SUFFIX,xiazai.cdren.com,REJECT
 DOMAIN-SUFFIX,xiazai.downok.com,REJECT
-DOMAIN-SUFFIX,xiazai.zol.com.cn,REJECT
 DOMAIN-SUFFIX,xiazaijd.click,REJECT
 DOMAIN-SUFFIX,xib.deep5ky.ru,REJECT
 DOMAIN-SUFFIX,xibao100.com,REJECT

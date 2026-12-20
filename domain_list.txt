@@ -1,6 +1,6 @@
 # EasyAds 纯域名列表
-# 生成时间: 2026-12-20 17:52:24（北京时间）
-# 共 145900 个域名
+# 生成时间: 2026-12-21 00:36:31（北京时间）
+# 共 145898 个域名
 
 0.myikas.com
 0.net.easyjet.com
@@ -20253,7 +20253,6 @@ app.zip.co
 app.ziptoss.com
 app.zirtue.com
 app.zmail.zionsbank.com
-app.zol.com.cn
 app.zwilling.com
 app01.nodes.gslb.mi-idc.com
 app02.nodes.gslb.mi-idc.com
@@ -140152,7 +140151,6 @@ xiarikui08.com
 xiaxuanfu.com
 xiazai.cdren.com
 xiazai.downok.com
-xiazai.zol.com.cn
 xiazaijd.click
 xib.deep5ky.ru
 xibao100.com
