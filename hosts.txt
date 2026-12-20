@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-20 11:00:50（北京时间）
-# 规则总数: 145917
+# 更新时间: 2026-12-20 17:52:27（北京时间）
+# 规则总数: 145949
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -1572,6 +1572,7 @@
 0.0.0.0 223f.pandasuite.io
 0.0.0.0 224oztn8dq.com
 0.0.0.0 2264ca26d4.e088b80df3.com
+0.0.0.0 2265.com
 0.0.0.0 2266.cc
 0.0.0.0 2267t.vip
 0.0.0.0 226910mg.obj23q.com
@@ -14974,6 +14975,7 @@
 0.0.0.0 adv-adserver.com
 0.0.0.0 adv-analytics-collector.videograph.ai
 0.0.0.0 adv-api.shenshiads.com
+0.0.0.0 adv-deepseek.com.cn
 0.0.0.0 adv-ettoday.cdn.hinet.net
 0.0.0.0 adv-front.devpnd.com
 0.0.0.0 adv-img.edilportale.com
@@ -20265,6 +20267,7 @@
 0.0.0.0 app.ziptoss.com
 0.0.0.0 app.zirtue.com
 0.0.0.0 app.zmail.zionsbank.com
+0.0.0.0 app.zol.com.cn
 0.0.0.0 app.zwilling.com
 0.0.0.0 app01.nodes.gslb.mi-idc.com
 0.0.0.0 app02.nodes.gslb.mi-idc.com
@@ -24228,6 +24231,7 @@
 0.0.0.0 bear.datingrelationshipsadvice.com
 0.0.0.0 bear.jake.nyc
 0.0.0.0 bear.modulr.design
+0.0.0.0 bear20.com
 0.0.0.0 bearinggall.com
 0.0.0.0 bears.daigostudio.com
 0.0.0.0 bearscutte.com
@@ -38863,6 +38867,7 @@
 0.0.0.0 dbraulmat.com
 0.0.0.0 dbraxb.icu
 0.0.0.0 dbregistration.cuteftp.com
+0.0.0.0 dbrg.tianjimedia.com
 0.0.0.0 dbrpevozgux5y.cloudfront.net
 0.0.0.0 dbrzpwjbmvcok.website
 0.0.0.0 dbsmnmbotbbpn.space
@@ -39394,6 +39399,7 @@
 0.0.0.0 deepem.de5per5eem.ru
 0.0.0.0 deepenhotrod.com
 0.0.0.0 deeperregardingcontend.com
+0.0.0.0 deepersk.com.cn
 0.0.0.0 deepgreen.bluefern.in.net
 0.0.0.0 deeplink-app.olympia.nl
 0.0.0.0 deeplink-staging.tops.co.th
@@ -39441,6 +39447,12 @@
 0.0.0.0 deepretainer.com
 0.0.0.0 deeproot.deepwood.in.net
 0.0.0.0 deepsathegoh.com
+0.0.0.0 deepseek-ai-n785io6.gamma.site
+0.0.0.0 deepseek-hh.com.cn
+0.0.0.0 deepseek-nw.com
+0.0.0.0 deepseekdc.net
+0.0.0.0 deepseekj.com.cn
+0.0.0.0 deepseekmo.com.cn
 0.0.0.0 deepz.cyou
 0.0.0.0 deer.m1x.co
 0.0.0.0 deer.ray.io
@@ -42290,6 +42302,7 @@
 0.0.0.0 downtownit.actonservice.com
 0.0.0.0 downwardsuperioraching.com
 0.0.0.0 downybrushed.com
+0.0.0.0 downza.cn
 0.0.0.0 dowonline.ru
 0.0.0.0 dowrrav.com
 0.0.0.0 dowryhandgripballot.com
@@ -46887,6 +46900,7 @@
 0.0.0.0 erethiceducand.qpon
 0.0.0.0 erewsgferdkwj.site
 0.0.0.0 ereyoumate.org
+0.0.0.0 erfdiasl.com
 0.0.0.0 erfflaqb.com
 0.0.0.0 erfkhakham.cfd
 0.0.0.0 erfskhnpter.xyz
@@ -49392,6 +49406,7 @@
 0.0.0.0 fendergaleae.shop
 0.0.0.0 fendou888.top
 0.0.0.0 fengbuy.com
+0.0.0.0 fengcv.cn
 0.0.0.0 fenggejiaju.com
 0.0.0.0 fengkongcloud.com
 0.0.0.0 fengnimabia.com
@@ -58620,6 +58635,7 @@
 0.0.0.0 hempyhoker.qpon
 0.0.0.0 hemyn.site
 0.0.0.0 hen0qt.ha1fsovnarc0m.ru
+0.0.0.0 hen360.com
 0.0.0.0 henanpenqitu.com
 0.0.0.0 henanqiuzhige.com
 0.0.0.0 henbitscharpoy.qpon
@@ -65512,6 +65528,7 @@
 0.0.0.0 ish.tumedia.no
 0.0.0.0 ishainsight.actonservice.com
 0.0.0.0 ishansong.com
+0.0.0.0 ishaohuang.com
 0.0.0.0 isharemetric.rediff.com
 0.0.0.0 ishbqnmriafnt.store
 0.0.0.0 ishedbritings.com
@@ -77514,6 +77531,7 @@
 0.0.0.0 maithigloab.net
 0.0.0.0 maithuhojaiptib.net
 0.0.0.0 maiwbisqgsdzn.website
+0.0.0.0 maiyadi.com
 0.0.0.0 majaguaglumabegats.cyou
 0.0.0.0 majdmw.gigasport.at
 0.0.0.0 majestic-oven.com
@@ -99399,6 +99417,7 @@
 0.0.0.0 qucvedv.cn
 0.0.0.0 qucwl9kb.crumplejet.ru
 0.0.0.0 qudajie.com
+0.0.0.0 qudonggou.com
 0.0.0.0 queachhewing.qpon
 0.0.0.0 queachycorer.com
 0.0.0.0 queasy-regular.pro
@@ -107795,6 +107814,7 @@
 0.0.0.0 sendpulsetest.branch.rocks
 0.0.0.0 sendszizania.qpon
 0.0.0.0 senegaspay.cyou
+0.0.0.0 sengfeng.cn
 0.0.0.0 sengiprexes.cfd
 0.0.0.0 senhorapeba.cyou
 0.0.0.0 senhorarepeal.cfd
@@ -118610,6 +118630,7 @@
 0.0.0.0 subwardidym.help
 0.0.0.0 subwayhumility.com
 0.0.0.0 subzero6969.site
+0.0.0.0 sucaibar.com
 0.0.0.0 succahsflotsam.cfd
 0.0.0.0 succeedknockweapons.com
 0.0.0.0 success.act-on.com
@@ -121361,6 +121382,9 @@
 0.0.0.0 tbspraffe.rest
 0.0.0.0 tbsrhwrjfrhyf.space
 0.0.0.0 tbsxkmwsmksjj.buzz
+0.0.0.0 tbtool-tx.com.cn
+0.0.0.0 tbtool.ijinshan.com
+0.0.0.0 tbtools.net
 0.0.0.0 tbugquyckdqry.online
 0.0.0.0 tbunkrolo.com
 0.0.0.0 tburybrcvclih.online
@@ -127833,6 +127857,7 @@
 0.0.0.0 tskissuer.cfd
 0.0.0.0 tslamrzckfctp.icu
 0.0.0.0 tslbahi.top
+0.0.0.0 tslcyh.cn
 0.0.0.0 tslianm.com
 0.0.0.0 tsliat.medme.pl
 0.0.0.0 tslomhfys.com
@@ -128006,7 +128031,11 @@
 0.0.0.0 tuaos.xyz
 0.0.0.0 tuarnroyt.shop
 0.0.0.0 tuarthoc.qpon
+0.0.0.0 tubaapp.cn
 0.0.0.0 tubagenoddi.qpon
+0.0.0.0 tubagongju.cn
+0.0.0.0 tubatool.qingmo.net
+0.0.0.0 tubatoolbox.cn
 0.0.0.0 tubberlo.com
 0.0.0.0 tubby-fish.pro
 0.0.0.0 tubby-officer.com
@@ -139380,6 +139409,7 @@
 0.0.0.0 wxx776sxqk.com
 0.0.0.0 wxxjvvnetyomm.website
 0.0.0.0 wxxugpduavcur.site
+0.0.0.0 wxxzwy.cn
 0.0.0.0 wxynyij.icu
 0.0.0.0 wxyzjutyofbjm.space
 0.0.0.0 wxzfixuiickyu.space
@@ -140171,6 +140201,7 @@
 0.0.0.0 xiaxuanfu.com
 0.0.0.0 xiazai.cdren.com
 0.0.0.0 xiazai.downok.com
+0.0.0.0 xiazai.zol.com.cn
 0.0.0.0 xiazaijd.click
 0.0.0.0 xib.deep5ky.ru
 0.0.0.0 xibao100.com
@@ -145611,6 +145642,7 @@
 0.0.0.0 zuijvo.com
 0.0.0.0 zuimeitianqi.inveno.com
 0.0.0.0 zuingdqirviqy.website
+0.0.0.0 zuitie.cn
 0.0.0.0 zuixinyiqi.com
 0.0.0.0 zujz.cn
 0.0.0.0 zukddms.cn

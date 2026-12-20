@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2026-12-20 11:00:46（北京时间）
+# Generated on 2026-12-20 17:52:24（北京时间）
 
 ||1377a.xyz^
 ||180zhengkkl.com^
@@ -17045,6 +17045,38 @@
 ||www.z6tq85dv.com^
 ||y8g6.myxuanxuan.com^
 ||ynhskc.yishenwenhua.xyz^
+||deepseekmo.com.cn^
+||deepersk.com.cn^
+||adv-deepseek.com.cn^
+||deepseekdc.net^
+||deepseek-nw.com^
+||deepseekj.com.cn^
+||deepseek-hh.com.cn^
+||deepseek-ai-n785io6.gamma.site^
+||tubaapp.cn^
+||erfdiasl.com^
+||dbrg.tianjimedia.com^
+||tbtool-tx.com.cn^
+||tubagongju.cn^
+||tbtools.net^
+||tubatoolbox.cn^
+||tbtool.ijinshan.com^
+||tubatool.qingmo.net^
+||qudonggou.com^
+||downza.cn^
+||bear20.com^
+||tslcyh.cn^
+||sucaibar.com^
+||maiyadi.com^
+||2265.com^
+||ishaohuang.com^
+||hen360.com^
+||fengcv.cn^
+||sengfeng.cn^
+||wxxzwy.cn^
+||zuitie.cn^
+||xiazai.zol.com.cn^
+||app.zol.com.cn^
 ||amazonaax.com^
 ||api.hismarttv.com^
 ||api-gps.hismarttv.com^

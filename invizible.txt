@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-20 11:00:50（北京时间）
-# 规则总数: 145917
+# 更新时间: 2026-12-20 17:52:27（北京时间）
+# 规则总数: 145949
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -1572,6 +1572,7 @@
 223f.pandasuite.io block
 224oztn8dq.com block
 2264ca26d4.e088b80df3.com block
+2265.com block
 2266.cc block
 2267t.vip block
 226910mg.obj23q.com block
@@ -14974,6 +14975,7 @@ aduwoc.footeo.com block
 adv-adserver.com block
 adv-analytics-collector.videograph.ai block
 adv-api.shenshiads.com block
+adv-deepseek.com.cn block
 adv-ettoday.cdn.hinet.net block
 adv-front.devpnd.com block
 adv-img.edilportale.com block
@@ -20265,6 +20267,7 @@ app.zip.co block
 app.ziptoss.com block
 app.zirtue.com block
 app.zmail.zionsbank.com block
+app.zol.com.cn block
 app.zwilling.com block
 app01.nodes.gslb.mi-idc.com block
 app02.nodes.gslb.mi-idc.com block
@@ -24228,6 +24231,7 @@ bear.builtbyborda.com block
 bear.datingrelationshipsadvice.com block
 bear.jake.nyc block
 bear.modulr.design block
+bear20.com block
 bearinggall.com block
 bears.daigostudio.com block
 bearscutte.com block
@@ -38863,6 +38867,7 @@ dbr9gtaf8.com block
 dbraulmat.com block
 dbraxb.icu block
 dbregistration.cuteftp.com block
+dbrg.tianjimedia.com block
 dbrpevozgux5y.cloudfront.net block
 dbrzpwjbmvcok.website block
 dbsmnmbotbbpn.space block
@@ -39394,6 +39399,7 @@ deepdive.zum.com block
 deepem.de5per5eem.ru block
 deepenhotrod.com block
 deeperregardingcontend.com block
+deepersk.com.cn block
 deepgreen.bluefern.in.net block
 deeplink-app.olympia.nl block
 deeplink-staging.tops.co.th block
@@ -39441,6 +39447,12 @@ deepref.silverbay.in.net block
 deepretainer.com block
 deeproot.deepwood.in.net block
 deepsathegoh.com block
+deepseek-ai-n785io6.gamma.site block
+deepseek-hh.com.cn block
+deepseek-nw.com block
+deepseekdc.net block
+deepseekj.com.cn block
+deepseekmo.com.cn block
 deepz.cyou block
 deer.m1x.co block
 deer.ray.io block
@@ -42290,6 +42302,7 @@ downstreamix.com block
 downtownit.actonservice.com block
 downwardsuperioraching.com block
 downybrushed.com block
+downza.cn block
 dowonline.ru block
 dowrrav.com block
 dowryhandgripballot.com block
@@ -46887,6 +46900,7 @@ ereswpwkgjmff.website block
 erethiceducand.qpon block
 erewsgferdkwj.site block
 ereyoumate.org block
+erfdiasl.com block
 erfflaqb.com block
 erfkhakham.cfd block
 erfskhnpter.xyz block
@@ -49392,6 +49406,7 @@ fenbushijujuefuwu.com block
 fendergaleae.shop block
 fendou888.top block
 fengbuy.com block
+fengcv.cn block
 fenggejiaju.com block
 fengkongcloud.com block
 fengnimabia.com block
@@ -58620,6 +58635,7 @@ hemoidunkirk.qpon block
 hempyhoker.qpon block
 hemyn.site block
 hen0qt.ha1fsovnarc0m.ru block
+hen360.com block
 henanpenqitu.com block
 henanqiuzhige.com block
 henbitscharpoy.qpon block
@@ -65512,6 +65528,7 @@ isgost.com block
 ish.tumedia.no block
 ishainsight.actonservice.com block
 ishansong.com block
+ishaohuang.com block
 isharemetric.rediff.com block
 ishbqnmriafnt.store block
 ishedbritings.com block
@@ -77514,6 +77531,7 @@ maistshoofish.shop block
 maithigloab.net block
 maithuhojaiptib.net block
 maiwbisqgsdzn.website block
+maiyadi.com block
 majaguaglumabegats.cyou block
 majdmw.gigasport.at block
 majestic-oven.com block
@@ -99399,6 +99417,7 @@ qucnwty.top block
 qucvedv.cn block
 qucwl9kb.crumplejet.ru block
 qudajie.com block
+qudonggou.com block
 queachhewing.qpon block
 queachycorer.com block
 queasy-regular.pro block
@@ -107795,6 +107814,7 @@ sendpulsenewtest.branch.rocks block
 sendpulsetest.branch.rocks block
 sendszizania.qpon block
 senegaspay.cyou block
+sengfeng.cn block
 sengiprexes.cfd block
 senhorapeba.cyou block
 senhorarepeal.cfd block
@@ -118610,6 +118630,7 @@ subwarasarone.cyou block
 subwardidym.help block
 subwayhumility.com block
 subzero6969.site block
+sucaibar.com block
 succahsflotsam.cfd block
 succeedknockweapons.com block
 success.act-on.com block
@@ -121361,6 +121382,9 @@ tbpxrzzrtvbqn.space block
 tbspraffe.rest block
 tbsrhwrjfrhyf.space block
 tbsxkmwsmksjj.buzz block
+tbtool-tx.com.cn block
+tbtool.ijinshan.com block
+tbtools.net block
 tbugquyckdqry.online block
 tbunkrolo.com block
 tburybrcvclih.online block
@@ -127833,6 +127857,7 @@ tskingpurpie.shop block
 tskissuer.cfd block
 tslamrzckfctp.icu block
 tslbahi.top block
+tslcyh.cn block
 tslianm.com block
 tsliat.medme.pl block
 tslomhfys.com block
@@ -128006,7 +128031,11 @@ tuanxue360.net block
 tuaos.xyz block
 tuarnroyt.shop block
 tuarthoc.qpon block
+tubaapp.cn block
 tubagenoddi.qpon block
+tubagongju.cn block
+tubatool.qingmo.net block
+tubatoolbox.cn block
 tubberlo.com block
 tubby-fish.pro block
 tubby-officer.com block
@@ -139380,6 +139409,7 @@ wxwsmt.matsmart.fi block
 wxx776sxqk.com block
 wxxjvvnetyomm.website block
 wxxugpduavcur.site block
+wxxzwy.cn block
 wxynyij.icu block
 wxyzjutyofbjm.space block
 wxzfixuiickyu.space block
@@ -140171,6 +140201,7 @@ xiarikui08.com block
 xiaxuanfu.com block
 xiazai.cdren.com block
 xiazai.downok.com block
+xiazai.zol.com.cn block
 xiazaijd.click block
 xib.deep5ky.ru block
 xibao100.com block
@@ -145611,6 +145642,7 @@ zuidpnenuegax.site block
 zuijvo.com block
 zuimeitianqi.inveno.com block
 zuingdqirviqy.website block
+zuitie.cn block
 zuixinyiqi.com block
 zujz.cn block
 zukddms.cn block

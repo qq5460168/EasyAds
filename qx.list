@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-20 11:00:46（北京时间）
+# 更新时间: 2026-12-20 17:52:24（北京时间）
 
 DOMAIN,1377a.xyz,reject
 DOMAIN,180zhengkkl.com,reject
@@ -17001,6 +17001,38 @@ DOMAIN,www.w65jeq9d.com,reject
 DOMAIN,www.z6tq85dv.com,reject
 DOMAIN,y8g6.myxuanxuan.com,reject
 DOMAIN,ynhskc.yishenwenhua.xyz,reject
+DOMAIN,deepseekmo.com.cn,reject
+DOMAIN,deepersk.com.cn,reject
+DOMAIN,adv-deepseek.com.cn,reject
+DOMAIN,deepseekdc.net,reject
+DOMAIN,deepseek-nw.com,reject
+DOMAIN,deepseekj.com.cn,reject
+DOMAIN,deepseek-hh.com.cn,reject
+DOMAIN,deepseek-ai-n785io6.gamma.site,reject
+DOMAIN,tubaapp.cn,reject
+DOMAIN,erfdiasl.com,reject
+DOMAIN,dbrg.tianjimedia.com,reject
+DOMAIN,tbtool-tx.com.cn,reject
+DOMAIN,tubagongju.cn,reject
+DOMAIN,tbtools.net,reject
+DOMAIN,tubatoolbox.cn,reject
+DOMAIN,tbtool.ijinshan.com,reject
+DOMAIN,tubatool.qingmo.net,reject
+DOMAIN,qudonggou.com,reject
+DOMAIN,downza.cn,reject
+DOMAIN,bear20.com,reject
+DOMAIN,tslcyh.cn,reject
+DOMAIN,sucaibar.com,reject
+DOMAIN,maiyadi.com,reject
+DOMAIN,2265.com,reject
+DOMAIN,ishaohuang.com,reject
+DOMAIN,hen360.com,reject
+DOMAIN,fengcv.cn,reject
+DOMAIN,sengfeng.cn,reject
+DOMAIN,wxxzwy.cn,reject
+DOMAIN,zuitie.cn,reject
+DOMAIN,xiazai.zol.com.cn,reject
+DOMAIN,app.zol.com.cn,reject
 DOMAIN,amazonaax.com,reject
 DOMAIN,api.hismarttv.com,reject
 DOMAIN,api-gps.hismarttv.com,reject

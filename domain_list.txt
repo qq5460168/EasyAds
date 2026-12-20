@@ -1,6 +1,6 @@
 # EasyAds 纯域名列表
-# 生成时间: 2026-12-20 11:00:46（北京时间）
-# 共 145868 个域名
+# 生成时间: 2026-12-20 17:52:24（北京时间）
+# 共 145900 个域名
 
 0.myikas.com
 0.net.easyjet.com
@@ -1570,6 +1570,7 @@
 223f.pandasuite.io
 224oztn8dq.com
 2264ca26d4.e088b80df3.com
+2265.com
 2266.cc
 2267t.vip
 226910mg.obj23q.com
@@ -14960,6 +14961,7 @@ aduwoc.footeo.com
 adv-adserver.com
 adv-analytics-collector.videograph.ai
 adv-api.shenshiads.com
+adv-deepseek.com.cn
 adv-ettoday.cdn.hinet.net
 adv-front.devpnd.com
 adv-img.edilportale.com
@@ -20251,6 +20253,7 @@ app.zip.co
 app.ziptoss.com
 app.zirtue.com
 app.zmail.zionsbank.com
+app.zol.com.cn
 app.zwilling.com
 app01.nodes.gslb.mi-idc.com
 app02.nodes.gslb.mi-idc.com
@@ -24212,6 +24215,7 @@ bear.builtbyborda.com
 bear.datingrelationshipsadvice.com
 bear.jake.nyc
 bear.modulr.design
+bear20.com
 bearinggall.com
 bears.daigostudio.com
 bearscutte.com
@@ -38845,6 +38849,7 @@ dbr9gtaf8.com
 dbraulmat.com
 dbraxb.icu
 dbregistration.cuteftp.com
+dbrg.tianjimedia.com
 dbrpevozgux5y.cloudfront.net
 dbrzpwjbmvcok.website
 dbsmnmbotbbpn.space
@@ -39376,6 +39381,7 @@ deepdive.zum.com
 deepem.de5per5eem.ru
 deepenhotrod.com
 deeperregardingcontend.com
+deepersk.com.cn
 deepgreen.bluefern.in.net
 deeplink-app.olympia.nl
 deeplink-staging.tops.co.th
@@ -39423,6 +39429,12 @@ deepref.silverbay.in.net
 deepretainer.com
 deeproot.deepwood.in.net
 deepsathegoh.com
+deepseek-ai-n785io6.gamma.site
+deepseek-hh.com.cn
+deepseek-nw.com
+deepseekdc.net
+deepseekj.com.cn
+deepseekmo.com.cn
 deepz.cyou
 deer.m1x.co
 deer.ray.io
@@ -42272,6 +42284,7 @@ downstreamix.com
 downtownit.actonservice.com
 downwardsuperioraching.com
 downybrushed.com
+downza.cn
 dowonline.ru
 dowrrav.com
 dowryhandgripballot.com
@@ -46865,6 +46878,7 @@ ereswpwkgjmff.website
 erethiceducand.qpon
 erewsgferdkwj.site
 ereyoumate.org
+erfdiasl.com
 erfflaqb.com
 erfkhakham.cfd
 erfskhnpter.xyz
@@ -49370,6 +49384,7 @@ fenbushijujuefuwu.com
 fendergaleae.shop
 fendou888.top
 fengbuy.com
+fengcv.cn
 fenggejiaju.com
 fengkongcloud.com
 fengnimabia.com
@@ -58599,6 +58614,7 @@ hemoidunkirk.qpon
 hempyhoker.qpon
 hemyn.site
 hen0qt.ha1fsovnarc0m.ru
+hen360.com
 henanpenqitu.com
 henanqiuzhige.com
 henbitscharpoy.qpon
@@ -65484,6 +65500,7 @@ isgost.com
 ish.tumedia.no
 ishainsight.actonservice.com
 ishansong.com
+ishaohuang.com
 isharemetric.rediff.com
 ishbqnmriafnt.store
 ishedbritings.com
@@ -77478,6 +77495,7 @@ maistshoofish.shop
 maithigloab.net
 maithuhojaiptib.net
 maiwbisqgsdzn.website
+maiyadi.com
 majaguaglumabegats.cyou
 majdmw.gigasport.at
 majestic-oven.com
@@ -99355,6 +99373,7 @@ qucnwty.top
 qucvedv.cn
 qucwl9kb.crumplejet.ru
 qudajie.com
+qudonggou.com
 queachhewing.qpon
 queachycorer.com
 queasy-regular.pro
@@ -107751,6 +107770,7 @@ sendpulsenewtest.branch.rocks
 sendpulsetest.branch.rocks
 sendszizania.qpon
 senegaspay.cyou
+sengfeng.cn
 sengiprexes.cfd
 senhorapeba.cyou
 senhorarepeal.cfd
@@ -118566,6 +118586,7 @@ subwarasarone.cyou
 subwardidym.help
 subwayhumility.com
 subzero6969.site
+sucaibar.com
 succahsflotsam.cfd
 succeedknockweapons.com
 success.act-on.com
@@ -121317,6 +121338,9 @@ tbpxrzzrtvbqn.space
 tbspraffe.rest
 tbsrhwrjfrhyf.space
 tbsxkmwsmksjj.buzz
+tbtool-tx.com.cn
+tbtool.ijinshan.com
+tbtools.net
 tbugquyckdqry.online
 tbunkrolo.com
 tburybrcvclih.online
@@ -127789,6 +127813,7 @@ tskingpurpie.shop
 tskissuer.cfd
 tslamrzckfctp.icu
 tslbahi.top
+tslcyh.cn
 tslianm.com
 tsliat.medme.pl
 tslomhfys.com
@@ -127962,7 +127987,11 @@ tuanxue360.net
 tuaos.xyz
 tuarnroyt.shop
 tuarthoc.qpon
+tubaapp.cn
 tubagenoddi.qpon
+tubagongju.cn
+tubatool.qingmo.net
+tubatoolbox.cn
 tubberlo.com
 tubby-fish.pro
 tubby-officer.com
@@ -139334,6 +139363,7 @@ wxwsmt.matsmart.fi
 wxx776sxqk.com
 wxxjvvnetyomm.website
 wxxugpduavcur.site
+wxxzwy.cn
 wxynyij.icu
 wxyzjutyofbjm.space
 wxzfixuiickyu.space
@@ -140122,6 +140152,7 @@ xiarikui08.com
 xiaxuanfu.com
 xiazai.cdren.com
 xiazai.downok.com
+xiazai.zol.com.cn
 xiazaijd.click
 xib.deep5ky.ru
 xibao100.com
@@ -145562,6 +145593,7 @@ zuidpnenuegax.site
 zuijvo.com
 zuimeitianqi.inveno.com
 zuingdqirviqy.website
+zuitie.cn
 zuixinyiqi.com
 zujz.cn
 zukddms.cn

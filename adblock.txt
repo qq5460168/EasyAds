@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! 规则更新时间: 2026-12-20 11:00:50
-! 有效规则数量: 160384 条
+! 规则更新时间: 2026-12-20 17:52:27
+! 有效规则数量: 160416 条
 ! 项目地址: https://github.com/qq5460168/EasyAds
 ! 请不要删除此头部，用于规则识别和更新
 
@@ -6542,46 +6542,46 @@
 ||weilayun.com^
 ||googleads.g.doubleclick.nes^
 ||o2o-ad-dev.oss-cn-shanghai.aliyuncs.com^、
-140.82.114.25                 alive.github.com
+140.82.113.25                 alive.github.com
 20.205.243.168                api.github.com
-140.82.113.21                 api.individual.githubcopilot.com
-185.199.111.133               avatars.githubusercontent.com
-185.199.111.133               avatars0.githubusercontent.com
-185.199.111.133               avatars1.githubusercontent.com
-185.199.111.133               avatars2.githubusercontent.com
-185.199.111.133               avatars3.githubusercontent.com
-185.199.111.133               avatars4.githubusercontent.com
-185.199.111.133               avatars5.githubusercontent.com
-185.199.111.133               camo.githubusercontent.com
-140.82.114.22                 central.github.com
-185.199.111.133               cloud.githubusercontent.com
-20.6.7.16                     codeload.github.com
-140.82.113.21                 collector.github.com
-185.199.111.133               desktop.githubusercontent.com
-185.199.111.133               favicons.githubusercontent.com
-20.205.243.166                gist.github.com
-52.217.133.162                github-cloud.s3.amazonaws.com
-16.15.207.229                 github-com.s3.amazonaws.com
-52.217.136.98                 github-production-release-asset-2e65be.s3.amazonaws.com
-52.217.92.8                   github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.182.102.66                 github-production-user-asset-6210df.s3.amazonaws.com
-185.199.110.105               github.blog
+140.82.112.21                 api.individual.githubcopilot.com
+185.199.109.133               avatars.githubusercontent.com
+185.199.109.133               avatars0.githubusercontent.com
+185.199.109.133               avatars1.githubusercontent.com
+185.199.109.133               avatars2.githubusercontent.com
+185.199.109.133               avatars3.githubusercontent.com
+185.199.109.133               avatars4.githubusercontent.com
+185.199.109.133               avatars5.githubusercontent.com
+185.199.109.133               camo.githubusercontent.com
+140.82.112.22                 central.github.com
+185.199.109.133               cloud.githubusercontent.com
+20.205.243.165                codeload.github.com
+140.82.113.22                 collector.github.com
+185.199.109.133               desktop.githubusercontent.com
+185.199.109.133               favicons.githubusercontent.com
+20.247.166.64                 gist.github.com
+52.217.168.82                 github-cloud.s3.amazonaws.com
+16.15.255.207                 github-com.s3.amazonaws.com
+54.231.128.186                github-production-release-asset-2e65be.s3.amazonaws.com
+52.217.173.218                github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.182.104.122                github-production-user-asset-6210df.s3.amazonaws.com
+185.199.109.105               github.blog
 20.6.7.17                     github.com
 140.82.114.17                 github.community
-185.199.111.215               github.githubassets.com
-31.13.87.34                   github.global.ssl.fastly.net
-185.199.108.153               github.io
-185.199.111.133               github.map.fastly.net
-185.199.108.153               githubstatus.com
-140.82.112.26                 live.github.com
-185.199.111.133               media.githubusercontent.com
-185.199.111.133               objects.githubusercontent.com
+185.199.109.215               github.githubassets.com
+140.248.165.194               github.global.ssl.fastly.net
+185.199.111.153               github.io
+185.199.109.133               github.map.fastly.net
+185.199.111.153               githubstatus.com
+140.82.112.25                 live.github.com
+185.199.109.133               media.githubusercontent.com
+185.199.109.133               objects.githubusercontent.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-185.199.111.133               raw.githubusercontent.com
-185.199.111.133               user-images.githubusercontent.com
+185.199.109.133               raw.githubusercontent.com
+185.199.109.133               user-images.githubusercontent.com
 150.171.110.101               vscode.dev
-140.82.112.21                 education.github.com
-185.199.111.133               private-user-images.githubusercontent.com
+140.82.112.22                 education.github.com
+185.199.109.133               private-user-images.githubusercontent.com
 ||xc.zhongguohao123.com^$important
 ||jtu24k.aoqinglv.cn^$important
 ||i.laifupal.com^$important
@@ -22206,6 +22206,38 @@
 ||www.z6tq85dv.com^
 ||y8g6.myxuanxuan.com^
 ||ynhskc.yishenwenhua.xyz^
+||deepseekmo.com.cn^
+||deepersk.com.cn^
+||adv-deepseek.com.cn^
+||deepseekdc.net^
+||deepseek-nw.com^
+||deepseekj.com.cn^
+||deepseek-hh.com.cn^
+||deepseek-ai-n785io6.gamma.site^
+||tubaapp.cn^
+||erfdiasl.com^
+||dbrg.tianjimedia.com^
+||tbtool-tx.com.cn^
+||tubagongju.cn^
+||tbtools.net^
+||tubatoolbox.cn^
+||tbtool.ijinshan.com^
+||tubatool.qingmo.net^
+||qudonggou.com^
+||downza.cn^
+||bear20.com^
+||tslcyh.cn^
+||sucaibar.com^
+||maiyadi.com^
+||2265.com^
+||ishaohuang.com^
+||hen360.com^
+||fengcv.cn^
+||sengfeng.cn^
+||wxxzwy.cn^
+||zuitie.cn^
+||xiazai.zol.com.cn^
+||app.zol.com.cn^
 ||amazonaax.com^
 ||api.hismarttv.com^
 ||api-gps.hismarttv.com^
