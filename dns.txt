@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2026-12-23 05:13:02（北京时间）
+# Generated on 2026-12-23 12:13:58（北京时间）
 
 ||1377a.xyz^
 ||180zhengkkl.com^
