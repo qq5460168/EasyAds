@@ -15489,7 +15489,6 @@
 ||jqmt.qq.com^
 ||jrlt.beacon.qq.com^
 ||jsapi.html5.qq.com^
-||jsapi.qq.com^
 ||k.ssp.qq.com^
 ||l2.l.qq.com^
 ||lb.l.qq.com^
@@ -17158,6 +17157,7 @@
 ||isdspeed.qq.com^
 ||isee.weishi.qq.com^
 ||jingjia.qq.com^
+||jsapi.qq.com^
 ||jsqmt.qq.c^
 ||jsqmt.qq.com^
 ||kr59779-qq.com^

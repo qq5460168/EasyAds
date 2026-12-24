@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! 规则更新时间: 2026-12-24 12:20:23
-! 有效规则数量: 160414 条
+! 规则更新时间: 2026-12-24 23:18:31
+! 有效规则数量: 160415 条
 ! 项目地址: https://github.com/qq5460168/EasyAds
 ! 请不要删除此头部，用于规则识别和更新
 
@@ -6542,46 +6542,46 @@
 ||weilayun.com^
 ||googleads.g.doubleclick.nes^
 ||o2o-ad-dev.oss-cn-shanghai.aliyuncs.com^、
-140.82.114.26                 alive.github.com
+140.82.112.25                 alive.github.com
 20.205.243.168                api.github.com
-140.82.114.21                 api.individual.githubcopilot.com
-185.199.110.133               avatars.githubusercontent.com
-185.199.110.133               avatars0.githubusercontent.com
-185.199.110.133               avatars1.githubusercontent.com
-185.199.110.133               avatars2.githubusercontent.com
-185.199.110.133               avatars3.githubusercontent.com
-185.199.110.133               avatars4.githubusercontent.com
-185.199.110.133               avatars5.githubusercontent.com
-185.199.110.133               camo.githubusercontent.com
-140.82.114.22                 central.github.com
-185.199.110.133               cloud.githubusercontent.com
-57.155.223.241                codeload.github.com
+140.82.113.22                 api.individual.githubcopilot.com
+185.199.111.133               avatars.githubusercontent.com
+185.199.111.133               avatars0.githubusercontent.com
+185.199.111.133               avatars1.githubusercontent.com
+185.199.111.133               avatars2.githubusercontent.com
+185.199.111.133               avatars3.githubusercontent.com
+185.199.111.133               avatars4.githubusercontent.com
+185.199.111.133               avatars5.githubusercontent.com
+185.199.111.133               camo.githubusercontent.com
+140.82.113.22                 central.github.com
+185.199.111.133               cloud.githubusercontent.com
+20.6.7.16                     codeload.github.com
 140.82.114.22                 collector.github.com
-185.199.110.133               desktop.githubusercontent.com
-185.199.110.133               favicons.githubusercontent.com
-57.155.223.240                gist.github.com
-52.217.80.16                  github-cloud.s3.amazonaws.com
-52.217.196.154                github-com.s3.amazonaws.com
-54.231.164.130                github-production-release-asset-2e65be.s3.amazonaws.com
-54.231.139.194                github-production-repository-file-5c1aeb.s3.amazonaws.com
-52.216.44.242                 github-production-user-asset-6210df.s3.amazonaws.com
-185.199.110.105               github.blog
-20.6.7.17                     github.com
-140.82.114.18                 github.community
-185.199.110.215               github.githubassets.com
+185.199.111.133               desktop.githubusercontent.com
+185.199.111.133               favicons.githubusercontent.com
+20.247.166.64                 gist.github.com
+52.216.33.2                   github-cloud.s3.amazonaws.com
+54.231.163.234                github-com.s3.amazonaws.com
+52.217.114.98                 github-production-release-asset-2e65be.s3.amazonaws.com
+52.217.169.170                github-production-repository-file-5c1aeb.s3.amazonaws.com
+52.217.117.74                 github-production-user-asset-6210df.s3.amazonaws.com
+185.199.111.105               github.blog
+57.155.223.240                github.com
+140.82.112.17                 github.community
+185.199.111.215               github.githubassets.com
 140.248.129.194               github.global.ssl.fastly.net
-185.199.109.153               github.io
-185.199.110.133               github.map.fastly.net
-185.199.109.153               githubstatus.com
+185.199.108.153               github.io
+185.199.111.133               github.map.fastly.net
+185.199.108.153               githubstatus.com
 140.82.113.26                 live.github.com
-185.199.110.133               media.githubusercontent.com
-185.199.110.133               objects.githubusercontent.com
+185.199.111.133               media.githubusercontent.com
+185.199.111.133               objects.githubusercontent.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-185.199.110.133               raw.githubusercontent.com
-185.199.110.133               user-images.githubusercontent.com
-150.171.110.101               vscode.dev
+185.199.111.133               raw.githubusercontent.com
+185.199.111.133               user-images.githubusercontent.com
+150.171.110.105               vscode.dev
 140.82.113.22                 education.github.com
-185.199.110.133               private-user-images.githubusercontent.com
+185.199.111.133               private-user-images.githubusercontent.com
 ||xc.zhongguohao123.com^$important
 ||jtu24k.aoqinglv.cn^$important
 ||i.laifupal.com^$important
@@ -20653,7 +20653,6 @@
 ||jqmt.qq.com^
 ||jrlt.beacon.qq.com^
 ||jsapi.html5.qq.com^
-||jsapi.qq.com^
 ||k.ssp.qq.com^
 ||l2.l.qq.com^
 ||lb.l.qq.com^
@@ -22322,6 +22321,7 @@
 ||isdspeed.qq.com^
 ||isee.weishi.qq.com^
 ||jingjia.qq.com^
+||jsapi.qq.com^
 ||jsqmt.qq.c^
 ||jsqmt.qq.com^
 ||kr59779-qq.com^
@@ -158346,6 +158346,7 @@
 @@||img1.360buyimg.com^
 @@||ssl.msdk.qq.com^
 @@||sqdd.myapp.com^
+@@||jsapi.qq.com^$important
 @@||pacaio.match.qq.com^
 @@||btrace.qq.com^
 @@||cfg.imtt.qq.com^

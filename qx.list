@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-24 12:20:20（北京时间）
+# 更新时间: 2026-12-24 23:18:27（北京时间）
 
 DOMAIN,1377a.xyz,reject
 DOMAIN,180zhengkkl.com,reject
@@ -15449,7 +15449,6 @@ DOMAIN,j.wit.qq.com,reject
 DOMAIN,jqmt.qq.com,reject
 DOMAIN,jrlt.beacon.qq.com,reject
 DOMAIN,jsapi.html5.qq.com,reject
-DOMAIN,jsapi.qq.com,reject
 DOMAIN,k.ssp.qq.com,reject
 DOMAIN,l2.l.qq.com,reject
 DOMAIN,lb.l.qq.com,reject
@@ -17114,6 +17113,7 @@ DOMAIN,huskieaccess.bugly.qq.com,reject
 DOMAIN,img.ssl.msdk.qq.com,reject
 DOMAIN,isdspeed.qq.com,reject
 DOMAIN,jingjia.qq.com,reject
+DOMAIN,jsapi.qq.com,reject
 DOMAIN,jsqmt.qq.c,reject
 DOMAIN,jsqmt.qq.com,reject
 DOMAIN,kr59779-qq.com,reject
