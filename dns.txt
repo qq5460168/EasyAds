@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2026-12-26 18:50:22（北京时间）
+# Generated on 2026-12-27 01:12:20（北京时间）
 
 ||a1.alibabausercontent.com^
 ||aa.birdgesdk.com^
