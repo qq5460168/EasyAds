@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-12-26 12:00:01（北京时间）
-# 规则总数: 145947
+# 更新时间: 2026-12-26 18:50:25（北京时间）
+# 规则总数: 145952
 
 payload:
   - '0.myikas.com'
@@ -12528,6 +12528,7 @@ payload:
   - 'ad.nachtagenten.de'
   - 'ad.napilapcsoport.hu'
   - 'ad.naver.com'
+  - 'ad.nbxskeji.com'
   - 'ad.net-c.com'
   - 'ad.net-tool.jp'
   - 'ad.netmedia.hu'
@@ -106803,6 +106804,7 @@ payload:
   - 'sdk-ab-config.aiclk.com'
   - 'sdk-ab-config.qquanquan.com'
   - 'sdk-ab-config.yunxish.com'
+  - 'sdk-adx.shanghailingye.cn'
   - 'sdk-analytics-web.cloud.itau.com.br'
   - 'sdk-api.beizi.biz'
   - 'sdk-api.kidoz.net'
@@ -106887,6 +106889,7 @@ payload:
   - 'sdkdfjksl.com'
   - 'sdkdm.com'
   - 'sdkfp.jd.com'
+  - 'sdkg.fancyapi.com'
   - 'sdkl.info'
   - 'sdklnlsknvcks.com'
   - 'sdklog.adintl.cn'
@@ -116597,6 +116600,7 @@ payload:
   - 'static.everythingnevada.com'
   - 'static.ezmob.com'
   - 'static.fa-mag.com'
+  - 'static.fancyapi.com'
   - 'static.fbcdn.xyz'
   - 'static.felixads.com'
   - 'static.fengkongcloud.com'
@@ -127881,6 +127885,7 @@ payload:
   - 'tss.sport2000.fr'
   - 'tssyakir.xyz'
   - 'tst-link-ccontact.focuscura.com'
+  - 'tstatic.66mobi.com'
   - 'tstwomzhxzkhf.site'
   - 'tsuh.cn'
   - 'tsuwyehyxvis.com'

@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-26 12:00:02（北京时间）
-# 规则总数: 145947
+# 更新时间: 2026-12-26 18:50:26（北京时间）
+# 规则总数: 145952
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -12527,6 +12527,7 @@ ad.musicmatch.com block
 ad.nachtagenten.de block
 ad.napilapcsoport.hu block
 ad.naver.com block
+ad.nbxskeji.com block
 ad.net-c.com block
 ad.net-tool.jp block
 ad.netmedia.hu block
@@ -106802,6 +106803,7 @@ sdk-ab-config-cdn.yunxish.com block
 sdk-ab-config.aiclk.com block
 sdk-ab-config.qquanquan.com block
 sdk-ab-config.yunxish.com block
+sdk-adx.shanghailingye.cn block
 sdk-analytics-web.cloud.itau.com.br block
 sdk-api.beizi.biz block
 sdk-api.kidoz.net block
@@ -106886,6 +106888,7 @@ sdkconfig.video.qq.com block
 sdkdfjksl.com block
 sdkdm.com block
 sdkfp.jd.com block
+sdkg.fancyapi.com block
 sdkl.info block
 sdklnlsknvcks.com block
 sdklog.adintl.cn block
@@ -116596,6 +116599,7 @@ static.everythingcolorado.com block
 static.everythingnevada.com block
 static.ezmob.com block
 static.fa-mag.com block
+static.fancyapi.com block
 static.fbcdn.xyz block
 static.felixads.com block
 static.fengkongcloud.com block
@@ -127880,6 +127884,7 @@ tsrhscoypwewv.site block
 tss.sport2000.fr block
 tssyakir.xyz block
 tst-link-ccontact.focuscura.com block
+tstatic.66mobi.com block
 tstwomzhxzkhf.site block
 tsuh.cn block
 tsuwyehyxvis.com block

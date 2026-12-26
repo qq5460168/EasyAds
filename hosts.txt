@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-26 12:00:02（北京时间）
-# 规则总数: 145947
+# 更新时间: 2026-12-26 18:50:26（北京时间）
+# 规则总数: 145952
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -12527,6 +12527,7 @@
 0.0.0.0 ad.nachtagenten.de
 0.0.0.0 ad.napilapcsoport.hu
 0.0.0.0 ad.naver.com
+0.0.0.0 ad.nbxskeji.com
 0.0.0.0 ad.net-c.com
 0.0.0.0 ad.net-tool.jp
 0.0.0.0 ad.netmedia.hu
@@ -106802,6 +106803,7 @@
 0.0.0.0 sdk-ab-config.aiclk.com
 0.0.0.0 sdk-ab-config.qquanquan.com
 0.0.0.0 sdk-ab-config.yunxish.com
+0.0.0.0 sdk-adx.shanghailingye.cn
 0.0.0.0 sdk-analytics-web.cloud.itau.com.br
 0.0.0.0 sdk-api.beizi.biz
 0.0.0.0 sdk-api.kidoz.net
@@ -106886,6 +106888,7 @@
 0.0.0.0 sdkdfjksl.com
 0.0.0.0 sdkdm.com
 0.0.0.0 sdkfp.jd.com
+0.0.0.0 sdkg.fancyapi.com
 0.0.0.0 sdkl.info
 0.0.0.0 sdklnlsknvcks.com
 0.0.0.0 sdklog.adintl.cn
@@ -116596,6 +116599,7 @@
 0.0.0.0 static.everythingnevada.com
 0.0.0.0 static.ezmob.com
 0.0.0.0 static.fa-mag.com
+0.0.0.0 static.fancyapi.com
 0.0.0.0 static.fbcdn.xyz
 0.0.0.0 static.felixads.com
 0.0.0.0 static.fengkongcloud.com
@@ -127880,6 +127884,7 @@
 0.0.0.0 tss.sport2000.fr
 0.0.0.0 tssyakir.xyz
 0.0.0.0 tst-link-ccontact.focuscura.com
+0.0.0.0 tstatic.66mobi.com
 0.0.0.0 tstwomzhxzkhf.site
 0.0.0.0 tsuh.cn
 0.0.0.0 tsuwyehyxvis.com

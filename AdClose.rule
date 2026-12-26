@@ -1,6 +1,6 @@
 # Adclose规则 - 自动生成
-# 更新时间: 2026-12-26 12:00:03（北京时间）
-# 规则总数: 145947
+# 更新时间: 2026-12-26 18:50:26（北京时间）
+# 规则总数: 145952
 
 domain, 0.myikas.com
 domain, 0.net.easyjet.com
@@ -12527,6 +12527,7 @@ domain, ad.musicmatch.com
 domain, ad.nachtagenten.de
 domain, ad.napilapcsoport.hu
 domain, ad.naver.com
+domain, ad.nbxskeji.com
 domain, ad.net-c.com
 domain, ad.net-tool.jp
 domain, ad.netmedia.hu
@@ -106802,6 +106803,7 @@ domain, sdk-ab-config-cdn.yunxish.com
 domain, sdk-ab-config.aiclk.com
 domain, sdk-ab-config.qquanquan.com
 domain, sdk-ab-config.yunxish.com
+domain, sdk-adx.shanghailingye.cn
 domain, sdk-analytics-web.cloud.itau.com.br
 domain, sdk-api.beizi.biz
 domain, sdk-api.kidoz.net
@@ -106886,6 +106888,7 @@ domain, sdkconfig.video.qq.com
 domain, sdkdfjksl.com
 domain, sdkdm.com
 domain, sdkfp.jd.com
+domain, sdkg.fancyapi.com
 domain, sdkl.info
 domain, sdklnlsknvcks.com
 domain, sdklog.adintl.cn
@@ -116596,6 +116599,7 @@ domain, static.everythingcolorado.com
 domain, static.everythingnevada.com
 domain, static.ezmob.com
 domain, static.fa-mag.com
+domain, static.fancyapi.com
 domain, static.fbcdn.xyz
 domain, static.felixads.com
 domain, static.fengkongcloud.com
@@ -127880,6 +127884,7 @@ domain, tsrhscoypwewv.site
 domain, tss.sport2000.fr
 domain, tssyakir.xyz
 domain, tst-link-ccontact.focuscura.com
+domain, tstatic.66mobi.com
 domain, tstwomzhxzkhf.site
 domain, tsuh.cn
 domain, tsuwyehyxvis.com

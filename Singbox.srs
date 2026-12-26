@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-26 12:00:02（北京时间）
-# 规则总数: 145947
+# 更新时间: 2026-12-26 18:50:26（北京时间）
+# 规则总数: 145952
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -12528,6 +12528,7 @@ domain: ad.musicmatch.com, policy: reject
 domain: ad.nachtagenten.de, policy: reject
 domain: ad.napilapcsoport.hu, policy: reject
 domain: ad.naver.com, policy: reject
+domain: ad.nbxskeji.com, policy: reject
 domain: ad.net-c.com, policy: reject
 domain: ad.net-tool.jp, policy: reject
 domain: ad.netmedia.hu, policy: reject
@@ -106803,6 +106804,7 @@ domain: sdk-ab-config-cdn.yunxish.com, policy: reject
 domain: sdk-ab-config.aiclk.com, policy: reject
 domain: sdk-ab-config.qquanquan.com, policy: reject
 domain: sdk-ab-config.yunxish.com, policy: reject
+domain: sdk-adx.shanghailingye.cn, policy: reject
 domain: sdk-analytics-web.cloud.itau.com.br, policy: reject
 domain: sdk-api.beizi.biz, policy: reject
 domain: sdk-api.kidoz.net, policy: reject
@@ -106887,6 +106889,7 @@ domain: sdkconfig.video.qq.com, policy: reject
 domain: sdkdfjksl.com, policy: reject
 domain: sdkdm.com, policy: reject
 domain: sdkfp.jd.com, policy: reject
+domain: sdkg.fancyapi.com, policy: reject
 domain: sdkl.info, policy: reject
 domain: sdklnlsknvcks.com, policy: reject
 domain: sdklog.adintl.cn, policy: reject
@@ -116597,6 +116600,7 @@ domain: static.everythingcolorado.com, policy: reject
 domain: static.everythingnevada.com, policy: reject
 domain: static.ezmob.com, policy: reject
 domain: static.fa-mag.com, policy: reject
+domain: static.fancyapi.com, policy: reject
 domain: static.fbcdn.xyz, policy: reject
 domain: static.felixads.com, policy: reject
 domain: static.fengkongcloud.com, policy: reject
@@ -127881,6 +127885,7 @@ domain: tsrhscoypwewv.site, policy: reject
 domain: tss.sport2000.fr, policy: reject
 domain: tssyakir.xyz, policy: reject
 domain: tst-link-ccontact.focuscura.com, policy: reject
+domain: tstatic.66mobi.com, policy: reject
 domain: tstwomzhxzkhf.site, policy: reject
 domain: tsuh.cn, policy: reject
 domain: tsuwyehyxvis.com, policy: reject
