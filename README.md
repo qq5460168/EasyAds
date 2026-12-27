@@ -35,19 +35,19 @@
 <!-- STATS:BEGIN -->
 
 ```text
-更新时间: 2026-12-27 18:52:48（北京时间）
+更新时间: 2026-12-28 01:41:08（北京时间）
 
-拦截规则数量: 160420
-DNS拦截规则数量: 145906
+拦截规则数量: 161198
+DNS拦截规则数量: 146684
 白名单规则数量: 4458
-Hosts规则数量: 145952
-Quantumult X规则数量: 145832
-Clash规则数量: 145952
-Clash Meta规则数量: 145906
-Shadowrocket规则数量: 145952
-Singbox规则数量: 145952
-Invizible Pro规则数量: 145952
-AdClose规则数量: 145952
+Hosts规则数量: 146730
+Quantumult X规则数量: 146606
+Clash规则数量: 146730
+Clash Meta规则数量: 146684
+Shadowrocket规则数量: 146730
+Singbox规则数量: 146730
+Invizible Pro规则数量: 146730
+AdClose规则数量: 146730
 ```
 
 <!-- STATS:END -->
