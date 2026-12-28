@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-12-28 12:03:15（北京时间）
-# 规则总数: 146730
+# 更新时间: 2026-12-29 02:22:48（北京时间）
+# 规则总数: 146740
 
 payload:
   - '0.myikas.com'
@@ -26996,6 +26996,7 @@ payload:
   - 'brands.lookfantastic.com'
   - 'brands.picklebutnotcucumber.com'
   - 'brandshow.58.com'
+  - 'brandvideo.biz.weibo.com'
   - 'brani.site'
   - 'branialcarabus.help'
   - 'brascomarketing.actonservice.com'
@@ -31003,6 +31004,7 @@ payload:
   - 'chegoboxed.cfd'
   - 'chegreacetla.cfd'
   - 'cheh9k4t.com'
+  - 'cheka.biz.weibo.com'
   - 'chekhovarish.cfd'
   - 'chekrilsoumpoab.net'
   - 'chelaology.com'
@@ -96626,6 +96628,8 @@ payload:
   - 'preitem.wshareit.com'
   - 'prelandappslab.com'
   - 'prelecdjladde.website'
+  - 'preload-click.uve.weibo.com'
+  - 'preload-impression.uve.weibo.com'
   - 'preloanplanum.cfd'
   - 'prelude69.com'
   - 'premierbuyer.edm.globalsources.com'
@@ -107473,6 +107477,7 @@ payload:
   - 'sdk.zhangyuyidong.cn'
   - 'sdk2xr232.top'
   - 'sdk4push.com'
+  - 'sdkaction.biz.weibo.com'
   - 'sdkapi-prod.dfinery.ai'
   - 'sdkapi.cloooud.com'
   - 'sdkapi.richmob.cn'
@@ -107482,8 +107487,10 @@ payload:
   - 'sdkauth.hpplay.cn'
   - 'sdkc.vervegroupinc.net'
   - 'sdkcfg.adintl.cn'
+  - 'sdkclick.biz.weibo.com'
   - 'sdkclick.com'
   - 'sdkclick.mobile.sina.cn'
+  - 'sdkclick.uve.weibo.com'
   - 'sdkconf.adbiding.com'
   - 'sdkconf.avlyun.com'
   - 'sdkconfig.ad.india.xiaomi.com'
@@ -107506,6 +107513,7 @@ payload:
   - 'sdklog.uu.cc'
   - 'sdklog.zhangyuyidong.cn'
   - 'sdkm.w.inmobi.cn'
+  - 'sdkmonitor.biz.weibo.com'
   - 'sdknext.com'
   - 'sdkoptedge.chinanetcenter.com'
   - 'sdkpay.uu.cc'
@@ -108274,6 +108282,7 @@ payload:
   - 'seedapp-creative.s3.amazonaws.com'
   - 'seedlingneurotic.com'
   - 'seedlingsaudacious.com'
+  - 'seeds-sina.xycdn.com'
   - 'seefiouewvgfl.space'
   - 'seegroucho.net'
   - 'seehewasde.org'
@@ -134877,6 +134886,7 @@ payload:
   - 'vryjackjkxpov.online'
   - 'vrzbtcmdbzyiq.online'
   - 'vrzmfy.fool.com'
+  - 'vs.biz.weibo.com'
   - 'vs.cl0udland.ru'
   - 'vs.cloudsh1ft.ru'
   - 'vs.funshion.com'

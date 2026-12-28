@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-28 12:03:12（北京时间）
+# 更新时间: 2026-12-29 02:22:46（北京时间）
 
 DOMAIN,1377a.xyz,reject
 DOMAIN,180zhengkkl.com,reject
@@ -5163,7 +5163,6 @@ DOMAIN,ads.95516.com,reject
 DOMAIN,ads.adfunlink.com,reject
 DOMAIN,ads.auctions.yahoo.com,reject
 DOMAIN,ads.finance.yahoo.com,reject
-DOMAIN,ads.google.cn,reject
 DOMAIN,ads.huan.tv,reject
 DOMAIN,ads.huantest.com,reject
 DOMAIN,ads.icloseli.cn,reject
@@ -5183,7 +5182,6 @@ DOMAIN,ads5-normal.zijieapi.com,reject
 DOMAIN,adscdn.baidu.com,reject
 DOMAIN,adse.test.ximalaya.com,reject
 DOMAIN,adsebs.ximalaya.com,reject
-DOMAIN,adsense.google.cn,reject
 DOMAIN,adserviceretry.kugou.com,reject
 DOMAIN,adsfile.qq.com,reject
 DOMAIN,adsfileretry.service.kugou.com,reject
@@ -5235,6 +5233,7 @@ DOMAIN,analysis.yozocloud.cn,reject
 DOMAIN,analytics.adjust.cn,reject
 DOMAIN,analytics.oceanengine.com,reject
 DOMAIN,analytics.rayjump.com,reject
+DOMAIN,analytics.us.tiktok.com,reject
 DOMAIN,analyze.lemurbrowser.com,reject
 DOMAIN,andrqd.play.aiseet.atianqi.com,reject
 DOMAIN,ap.dongdianqiu.com,reject
@@ -5282,6 +5281,8 @@ DOMAIN,bj-td-menta-01-callback.advlion.com,reject
 DOMAIN,bj.ad.track.66mobi.com,reject
 DOMAIN,boost-cmp.hismarttv.com,reject
 DOMAIN,bootpreload.uve.weibo.com,reject
+DOMAIN,bootrealtime.uve.weibo.com,reject
+DOMAIN,brandvideo.biz.weibo.com,reject
 DOMAIN,browser.events.data.msn.cn,reject
 DOMAIN,browser.events.data.msn.com,reject
 DOMAIN,browsercfg-drcn.cloud.dbankcloud.cn,reject
@@ -5306,6 +5307,7 @@ DOMAIN,cdn.iads.unitychina.cn,reject
 DOMAIN,cdn.liftoff-creatives.io,reject
 DOMAIN,cfg.imtt.qq.com,reject
 DOMAIN,chat1.jd.com,reject
+DOMAIN,cheka.biz.weibo.com,reject
 DOMAIN,chiq-cloud.com,reject
 DOMAIN,click.chinaliftoff.io,reject
 DOMAIN,click.liftoff.io,reject
@@ -5570,6 +5572,8 @@ DOMAIN,pkoplink.com,reject
 DOMAIN,plbslog.umeng.com,reject
 DOMAIN,pms.mb.qq.com,reject
 DOMAIN,policy.video.ptqy.gitv.tv,reject
+DOMAIN,preload-click.uve.weibo.com,reject
+DOMAIN,preload-impression.uve.weibo.com,reject
 DOMAIN,prod-mediate-events.applovin.com,reject
 DOMAIN,prom-sdkv2.jysper.net,reject
 DOMAIN,promotion-partner.kuaishou.com,reject
@@ -5620,18 +5624,23 @@ DOMAIN,sdk.hzzfcm.com,reject
 DOMAIN,sdk.markmedia.com.cn,reject
 DOMAIN,sdk.mobads.adwangmai.com,reject
 DOMAIN,sdk.zhangyuyidong.cn,reject
+DOMAIN,sdkaction.biz.weibo.com,reject
 DOMAIN,sdkapi.cloooud.com,reject
 DOMAIN,sdkauth.hpplay.cn,reject
+DOMAIN,sdkclick.biz.weibo.com,reject
+DOMAIN,sdkclick.uve.weibo.com,reject
 DOMAIN,sdkconf.avlyun.com,reject
 DOMAIN,sdkconfig.play.aiseet.atianqi.com,reject
 DOMAIN,sdkconfig.video.qq.com,reject
 DOMAIN,sdkg.fancyapi.com,reject
 DOMAIN,sdklog.zhangyuyidong.cn,reject
+DOMAIN,sdkmonitor.biz.weibo.com,reject
 DOMAIN,sdownload.stargame.com,reject
 DOMAIN,search.ixigua.com,reject
 DOMAIN,search3-search.ixigua.com,reject
 DOMAIN,search5-search-hl.ixigua.com,reject
 DOMAIN,search5-search.ixigua.com,reject
+DOMAIN,seeds-sina.xycdn.com,reject
 DOMAIN,sensors-log.dongqiudi.com,reject
 DOMAIN,sentry.music.163.com,reject
 DOMAIN,service.changhong.upgrade2.huan.tv,reject
@@ -5760,11 +5769,14 @@ DOMAIN,vipgslb.hpplay.cn,reject
 DOMAIN,virusinfo-cloudscan-cn.heytapmobi.com,reject
 DOMAIN,vlive.qqvideo.tc.qq.com,reject
 DOMAIN,volc.bj.ad.track.66mobi.com,reject
+DOMAIN,vs.biz.weibo.com,reject
 DOMAIN,vungle.com,reject
 DOMAIN,w.l.qq.com,reject
 DOMAIN,w1.askwai.com,reject
 DOMAIN,watson.microsoft.com,reject
 DOMAIN,watson.telemetry.microsoft.com,reject
+DOMAIN,wbapp.mobile.sina.cn,reject
+DOMAIN,wbapp.uve.weibo.com,reject
 DOMAIN,wcp.taobao.com,reject
 DOMAIN,weather-community-drcn.weather.dbankcloud.cn,reject
 DOMAIN,webstat.qiumibao.com,reject
@@ -5868,7 +5880,9 @@ DOMAIN,ad.caiyunapp.com,reject
 DOMAIN,log-sdk.clickwifi.net,reject
 DOMAIN,graph.facebook.com,reject
 DOMAIN,admob.com,reject
+DOMAIN,ads.google.cn,reject
 DOMAIN,adsense.com,reject
+DOMAIN,adsense.google.cn,reject
 DOMAIN,adsensecustomsearchads.com,reject
 DOMAIN,adsenseformobileapps.com,reject
 DOMAIN,adservice.google.cn,reject
@@ -6748,7 +6762,6 @@ DOMAIN,dp.im.weibo.cn,reject
 DOMAIN,biz.weibo.com.cn,reject
 DOMAIN,click.uve.weibo.com,reject
 DOMAIN,wax.weibo.com,reject
-DOMAIN,wbapp.uve.weibo.com,reject
 DOMAIN,dsp.edm.weibo.cn,reject
 DOMAIN,alitui.weibo.com.cn,reject
 DOMAIN,tui.weibo.com,reject
@@ -16376,7 +16389,6 @@ DOMAIN,apijsv6.ksapisrv.com,reject
 DOMAIN,asdqfdfb.www71685a.com,reject
 DOMAIN,bdyingxiaocms.cdn.bcebos.com,reject
 DOMAIN,book.d.ireader.com,reject
-DOMAIN,bootrealtime.uve.weibo.com,reject
 DOMAIN,bzres.yigomob.com,reject
 DOMAIN,c.cnzz.com,reject
 DOMAIN,c.sm.cn,reject
@@ -17304,7 +17316,6 @@ DOMAIN,sax8.sina.com.cn,reject
 DOMAIN,sax9.sina.com.cn,reject
 DOMAIN,saxs.sina.cn,reject
 DOMAIN,u1.img.mobile.sina.cn,reject
-DOMAIN,wbapp.mobile.sina.cn,reject
 DOMAIN,ad.sohu.com,reject
 DOMAIN,click.hd.sohu.com.cn,reject
 DOMAIN,click2.hd.sohu.com,reject
@@ -95580,7 +95591,6 @@ DOMAIN,analytics.unive.nl,reject
 DOMAIN,analytics.upworthy.com,reject
 DOMAIN,analytics.urban-vpn.com,reject
 DOMAIN,analytics.us.archive.org,reject
-DOMAIN,analytics.us.tiktok.com,reject
 DOMAIN,analytics.uwindsor.ca,reject
 DOMAIN,analytics.uxmetrics.com,reject
 DOMAIN,analytics.valheimgamer.com,reject

@@ -1,6 +1,6 @@
 # Loon规则由GOODBYEADS生成
-# 更新时间(北京时间): 2026-12-28 12:03:12
-# 规则统计: 总计146684条 (IP:146 DOMAIN:0 SUFFIX:146538 KEYWORD:0)
+# 更新时间(北京时间): 2026-12-29 02:22:46
+# 规则统计: 总计146694条 (IP:146 DOMAIN:0 SUFFIX:146548 KEYWORD:0)
 
 # IP规则
 IP-CIDR,10.130.208.223,REJECT,no-resolve
@@ -26990,6 +26990,7 @@ DOMAIN-SUFFIX,brands.cambrio.com,REJECT
 DOMAIN-SUFFIX,brands.lookfantastic.com,REJECT
 DOMAIN-SUFFIX,brands.picklebutnotcucumber.com,REJECT
 DOMAIN-SUFFIX,brandshow.58.com,REJECT
+DOMAIN-SUFFIX,brandvideo.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,brani.site,REJECT
 DOMAIN-SUFFIX,branialcarabus.help,REJECT
 DOMAIN-SUFFIX,brascomarketing.actonservice.com,REJECT
@@ -30995,6 +30996,7 @@ DOMAIN-SUFFIX,cheftoondiligord.site,REJECT
 DOMAIN-SUFFIX,chegoboxed.cfd,REJECT
 DOMAIN-SUFFIX,chegreacetla.cfd,REJECT
 DOMAIN-SUFFIX,cheh9k4t.com,REJECT
+DOMAIN-SUFFIX,cheka.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,chekhovarish.cfd,REJECT
 DOMAIN-SUFFIX,chekrilsoumpoab.net,REJECT
 DOMAIN-SUFFIX,chelaology.com,REJECT
@@ -96586,6 +96588,8 @@ DOMAIN-SUFFIX,preideatourism.shop,REJECT
 DOMAIN-SUFFIX,preitem.wshareit.com,REJECT
 DOMAIN-SUFFIX,prelandappslab.com,REJECT
 DOMAIN-SUFFIX,prelecdjladde.website,REJECT
+DOMAIN-SUFFIX,preload-click.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,preload-impression.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,preloanplanum.cfd,REJECT
 DOMAIN-SUFFIX,prelude69.com,REJECT
 DOMAIN-SUFFIX,premierbuyer.edm.globalsources.com,REJECT
@@ -107433,6 +107437,7 @@ DOMAIN-SUFFIX,sdk.verification.jiguang.cn,REJECT
 DOMAIN-SUFFIX,sdk.zhangyuyidong.cn,REJECT
 DOMAIN-SUFFIX,sdk2xr232.top,REJECT
 DOMAIN-SUFFIX,sdk4push.com,REJECT
+DOMAIN-SUFFIX,sdkaction.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkapi-prod.dfinery.ai,REJECT
 DOMAIN-SUFFIX,sdkapi.cloooud.com,REJECT
 DOMAIN-SUFFIX,sdkapi.richmob.cn,REJECT
@@ -107442,8 +107447,10 @@ DOMAIN-SUFFIX,sdkapp.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkauth.hpplay.cn,REJECT
 DOMAIN-SUFFIX,sdkc.vervegroupinc.net,REJECT
 DOMAIN-SUFFIX,sdkcfg.adintl.cn,REJECT
+DOMAIN-SUFFIX,sdkclick.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkclick.com,REJECT
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn,REJECT
+DOMAIN-SUFFIX,sdkclick.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkconf.adbiding.com,REJECT
 DOMAIN-SUFFIX,sdkconf.avlyun.com,REJECT
 DOMAIN-SUFFIX,sdkconfig.ad.india.xiaomi.com,REJECT
@@ -107466,6 +107473,7 @@ DOMAIN-SUFFIX,sdklog.cmgame.com,REJECT
 DOMAIN-SUFFIX,sdklog.uu.cc,REJECT
 DOMAIN-SUFFIX,sdklog.zhangyuyidong.cn,REJECT
 DOMAIN-SUFFIX,sdkm.w.inmobi.cn,REJECT
+DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdknext.com,REJECT
 DOMAIN-SUFFIX,sdkoptedge.chinanetcenter.com,REJECT
 DOMAIN-SUFFIX,sdkpay.uu.cc,REJECT
@@ -108234,6 +108242,7 @@ DOMAIN-SUFFIX,seed.j1nxbuckle.ru,REJECT
 DOMAIN-SUFFIX,seedapp-creative.s3.amazonaws.com,REJECT
 DOMAIN-SUFFIX,seedlingneurotic.com,REJECT
 DOMAIN-SUFFIX,seedlingsaudacious.com,REJECT
+DOMAIN-SUFFIX,seeds-sina.xycdn.com,REJECT
 DOMAIN-SUFFIX,seefiouewvgfl.space,REJECT
 DOMAIN-SUFFIX,seegroucho.net,REJECT
 DOMAIN-SUFFIX,seehewasde.org,REJECT
@@ -134837,6 +134846,7 @@ DOMAIN-SUFFIX,vry9.destinia.com,REJECT
 DOMAIN-SUFFIX,vryjackjkxpov.online,REJECT
 DOMAIN-SUFFIX,vrzbtcmdbzyiq.online,REJECT
 DOMAIN-SUFFIX,vrzmfy.fool.com,REJECT
+DOMAIN-SUFFIX,vs.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,vs.cl0udland.ru,REJECT
 DOMAIN-SUFFIX,vs.cloudsh1ft.ru,REJECT
 DOMAIN-SUFFIX,vs.funshion.com,REJECT

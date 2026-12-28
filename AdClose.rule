@@ -1,6 +1,6 @@
 # Adclose规则 - 自动生成
-# 更新时间: 2026-12-28 12:03:16（北京时间）
-# 规则总数: 146730
+# 更新时间: 2026-12-29 02:22:49（北京时间）
+# 规则总数: 146740
 
 domain, 0.myikas.com
 domain, 0.net.easyjet.com
@@ -26995,6 +26995,7 @@ domain, brands.cambrio.com
 domain, brands.lookfantastic.com
 domain, brands.picklebutnotcucumber.com
 domain, brandshow.58.com
+domain, brandvideo.biz.weibo.com
 domain, brani.site
 domain, branialcarabus.help
 domain, brascomarketing.actonservice.com
@@ -31002,6 +31003,7 @@ domain, cheftoondiligord.site
 domain, chegoboxed.cfd
 domain, chegreacetla.cfd
 domain, cheh9k4t.com
+domain, cheka.biz.weibo.com
 domain, chekhovarish.cfd
 domain, chekrilsoumpoab.net
 domain, chelaology.com
@@ -96625,6 +96627,8 @@ domain, preideatourism.shop
 domain, preitem.wshareit.com
 domain, prelandappslab.com
 domain, prelecdjladde.website
+domain, preload-click.uve.weibo.com
+domain, preload-impression.uve.weibo.com
 domain, preloanplanum.cfd
 domain, prelude69.com
 domain, premierbuyer.edm.globalsources.com
@@ -107472,6 +107476,7 @@ domain, sdk.verification.jiguang.cn
 domain, sdk.zhangyuyidong.cn
 domain, sdk2xr232.top
 domain, sdk4push.com
+domain, sdkaction.biz.weibo.com
 domain, sdkapi-prod.dfinery.ai
 domain, sdkapi.cloooud.com
 domain, sdkapi.richmob.cn
@@ -107481,8 +107486,10 @@ domain, sdkapp.uve.weibo.com
 domain, sdkauth.hpplay.cn
 domain, sdkc.vervegroupinc.net
 domain, sdkcfg.adintl.cn
+domain, sdkclick.biz.weibo.com
 domain, sdkclick.com
 domain, sdkclick.mobile.sina.cn
+domain, sdkclick.uve.weibo.com
 domain, sdkconf.adbiding.com
 domain, sdkconf.avlyun.com
 domain, sdkconfig.ad.india.xiaomi.com
@@ -107505,6 +107512,7 @@ domain, sdklog.cmgame.com
 domain, sdklog.uu.cc
 domain, sdklog.zhangyuyidong.cn
 domain, sdkm.w.inmobi.cn
+domain, sdkmonitor.biz.weibo.com
 domain, sdknext.com
 domain, sdkoptedge.chinanetcenter.com
 domain, sdkpay.uu.cc
@@ -108273,6 +108281,7 @@ domain, seed.j1nxbuckle.ru
 domain, seedapp-creative.s3.amazonaws.com
 domain, seedlingneurotic.com
 domain, seedlingsaudacious.com
+domain, seeds-sina.xycdn.com
 domain, seefiouewvgfl.space
 domain, seegroucho.net
 domain, seehewasde.org
@@ -134876,6 +134885,7 @@ domain, vry9.destinia.com
 domain, vryjackjkxpov.online
 domain, vrzbtcmdbzyiq.online
 domain, vrzmfy.fool.com
+domain, vs.biz.weibo.com
 domain, vs.cl0udland.ru
 domain, vs.cloudsh1ft.ru
 domain, vs.funshion.com

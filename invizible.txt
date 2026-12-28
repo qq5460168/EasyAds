@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-28 12:03:15（北京时间）
-# 规则总数: 146730
+# 更新时间: 2026-12-29 02:22:48（北京时间）
+# 规则总数: 146740
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -26995,6 +26995,7 @@ brands.cambrio.com block
 brands.lookfantastic.com block
 brands.picklebutnotcucumber.com block
 brandshow.58.com block
+brandvideo.biz.weibo.com block
 brani.site block
 branialcarabus.help block
 brascomarketing.actonservice.com block
@@ -31002,6 +31003,7 @@ cheftoondiligord.site block
 chegoboxed.cfd block
 chegreacetla.cfd block
 cheh9k4t.com block
+cheka.biz.weibo.com block
 chekhovarish.cfd block
 chekrilsoumpoab.net block
 chelaology.com block
@@ -96625,6 +96627,8 @@ preideatourism.shop block
 preitem.wshareit.com block
 prelandappslab.com block
 prelecdjladde.website block
+preload-click.uve.weibo.com block
+preload-impression.uve.weibo.com block
 preloanplanum.cfd block
 prelude69.com block
 premierbuyer.edm.globalsources.com block
@@ -107472,6 +107476,7 @@ sdk.verification.jiguang.cn block
 sdk.zhangyuyidong.cn block
 sdk2xr232.top block
 sdk4push.com block
+sdkaction.biz.weibo.com block
 sdkapi-prod.dfinery.ai block
 sdkapi.cloooud.com block
 sdkapi.richmob.cn block
@@ -107481,8 +107486,10 @@ sdkapp.uve.weibo.com block
 sdkauth.hpplay.cn block
 sdkc.vervegroupinc.net block
 sdkcfg.adintl.cn block
+sdkclick.biz.weibo.com block
 sdkclick.com block
 sdkclick.mobile.sina.cn block
+sdkclick.uve.weibo.com block
 sdkconf.adbiding.com block
 sdkconf.avlyun.com block
 sdkconfig.ad.india.xiaomi.com block
@@ -107505,6 +107512,7 @@ sdklog.cmgame.com block
 sdklog.uu.cc block
 sdklog.zhangyuyidong.cn block
 sdkm.w.inmobi.cn block
+sdkmonitor.biz.weibo.com block
 sdknext.com block
 sdkoptedge.chinanetcenter.com block
 sdkpay.uu.cc block
@@ -108273,6 +108281,7 @@ seed.j1nxbuckle.ru block
 seedapp-creative.s3.amazonaws.com block
 seedlingneurotic.com block
 seedlingsaudacious.com block
+seeds-sina.xycdn.com block
 seefiouewvgfl.space block
 seegroucho.net block
 seehewasde.org block
@@ -134876,6 +134885,7 @@ vry9.destinia.com block
 vryjackjkxpov.online block
 vrzbtcmdbzyiq.online block
 vrzmfy.fool.com block
+vs.biz.weibo.com block
 vs.cl0udland.ru block
 vs.cloudsh1ft.ru block
 vs.funshion.com block

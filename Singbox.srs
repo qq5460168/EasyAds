@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-28 12:03:15（北京时间）
-# 规则总数: 146730
+# 更新时间: 2026-12-29 02:22:48（北京时间）
+# 规则总数: 146740
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -26996,6 +26996,7 @@ domain: brands.cambrio.com, policy: reject
 domain: brands.lookfantastic.com, policy: reject
 domain: brands.picklebutnotcucumber.com, policy: reject
 domain: brandshow.58.com, policy: reject
+domain: brandvideo.biz.weibo.com, policy: reject
 domain: brani.site, policy: reject
 domain: branialcarabus.help, policy: reject
 domain: brascomarketing.actonservice.com, policy: reject
@@ -31003,6 +31004,7 @@ domain: cheftoondiligord.site, policy: reject
 domain: chegoboxed.cfd, policy: reject
 domain: chegreacetla.cfd, policy: reject
 domain: cheh9k4t.com, policy: reject
+domain: cheka.biz.weibo.com, policy: reject
 domain: chekhovarish.cfd, policy: reject
 domain: chekrilsoumpoab.net, policy: reject
 domain: chelaology.com, policy: reject
@@ -96626,6 +96628,8 @@ domain: preideatourism.shop, policy: reject
 domain: preitem.wshareit.com, policy: reject
 domain: prelandappslab.com, policy: reject
 domain: prelecdjladde.website, policy: reject
+domain: preload-click.uve.weibo.com, policy: reject
+domain: preload-impression.uve.weibo.com, policy: reject
 domain: preloanplanum.cfd, policy: reject
 domain: prelude69.com, policy: reject
 domain: premierbuyer.edm.globalsources.com, policy: reject
@@ -107473,6 +107477,7 @@ domain: sdk.verification.jiguang.cn, policy: reject
 domain: sdk.zhangyuyidong.cn, policy: reject
 domain: sdk2xr232.top, policy: reject
 domain: sdk4push.com, policy: reject
+domain: sdkaction.biz.weibo.com, policy: reject
 domain: sdkapi-prod.dfinery.ai, policy: reject
 domain: sdkapi.cloooud.com, policy: reject
 domain: sdkapi.richmob.cn, policy: reject
@@ -107482,8 +107487,10 @@ domain: sdkapp.uve.weibo.com, policy: reject
 domain: sdkauth.hpplay.cn, policy: reject
 domain: sdkc.vervegroupinc.net, policy: reject
 domain: sdkcfg.adintl.cn, policy: reject
+domain: sdkclick.biz.weibo.com, policy: reject
 domain: sdkclick.com, policy: reject
 domain: sdkclick.mobile.sina.cn, policy: reject
+domain: sdkclick.uve.weibo.com, policy: reject
 domain: sdkconf.adbiding.com, policy: reject
 domain: sdkconf.avlyun.com, policy: reject
 domain: sdkconfig.ad.india.xiaomi.com, policy: reject
@@ -107506,6 +107513,7 @@ domain: sdklog.cmgame.com, policy: reject
 domain: sdklog.uu.cc, policy: reject
 domain: sdklog.zhangyuyidong.cn, policy: reject
 domain: sdkm.w.inmobi.cn, policy: reject
+domain: sdkmonitor.biz.weibo.com, policy: reject
 domain: sdknext.com, policy: reject
 domain: sdkoptedge.chinanetcenter.com, policy: reject
 domain: sdkpay.uu.cc, policy: reject
@@ -108274,6 +108282,7 @@ domain: seed.j1nxbuckle.ru, policy: reject
 domain: seedapp-creative.s3.amazonaws.com, policy: reject
 domain: seedlingneurotic.com, policy: reject
 domain: seedlingsaudacious.com, policy: reject
+domain: seeds-sina.xycdn.com, policy: reject
 domain: seefiouewvgfl.space, policy: reject
 domain: seegroucho.net, policy: reject
 domain: seehewasde.org, policy: reject
@@ -134877,6 +134886,7 @@ domain: vry9.destinia.com, policy: reject
 domain: vryjackjkxpov.online, policy: reject
 domain: vrzbtcmdbzyiq.online, policy: reject
 domain: vrzmfy.fool.com, policy: reject
+domain: vs.biz.weibo.com, policy: reject
 domain: vs.cl0udland.ru, policy: reject
 domain: vs.cloudsh1ft.ru, policy: reject
 domain: vs.funshion.com, policy: reject

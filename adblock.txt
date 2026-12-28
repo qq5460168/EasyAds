@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! 规则更新时间: 2026-12-28 12:03:16
-! 有效规则数量: 161198 条
+! 规则更新时间: 2026-12-29 02:22:49
+! 有效规则数量: 161208 条
 ! 项目地址: https://github.com/qq5460168/EasyAds
 ! 请不要删除此头部，用于规则识别和更新
 
@@ -5287,7 +5287,6 @@
 ||ads.adfunlink.com^
 ||ads.auctions.yahoo.com^
 ||ads.finance.yahoo.com^
-||ads.google.cn^
 ||ads.huan.tv^
 ||ads.huantest.com^
 ||ads.icloseli.cn^
@@ -5307,7 +5306,6 @@
 ||adscdn.baidu.com^
 ||adse.test.ximalaya.com^
 ||adsebs.ximalaya.com^
-||adsense.google.cn^
 ||adserviceretry.kugou.com^
 ||adsfile.qq.com^
 ||adsfileretry.service.kugou.com^
@@ -5359,6 +5357,7 @@
 ||analytics.adjust.cn^
 ||analytics.oceanengine.com^
 ||analytics.rayjump.com^
+||analytics.us.tiktok.com^
 ||analyze.lemurbrowser.com^
 ||andrqd.play.aiseet.atianqi.com^
 ||ap.dongdianqiu.com^
@@ -5407,6 +5406,8 @@
 ||bj.ad.track.66mobi.com^
 ||boost-cmp.hismarttv.com^
 ||bootpreload.uve.weibo.com^
+||bootrealtime.uve.weibo.com^
+||brandvideo.biz.weibo.com^
 ||browser.events.data.msn.cn^
 ||browser.events.data.msn.com^
 ||browsercfg-drcn.cloud.dbankcloud.cn^
@@ -5432,6 +5433,7 @@
 ||cdn.ynuf.aliapp.org^
 ||cfg.imtt.qq.com^
 ||chat1.jd.com^
+||cheka.biz.weibo.com^
 ||chiq-cloud.com^
 ||click.chinaliftoff.io^
 ||click.liftoff.io^
@@ -5698,6 +5700,8 @@
 ||plbslog.umeng.com^
 ||pms.mb.qq.com^
 ||policy.video.ptqy.gitv.tv^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prod-mediate-events.applovin.com^
 ||prom-sdkv2.jysper.net^
 ||promotion-partner.kuaishou.com^
@@ -5748,18 +5752,23 @@
 ||sdk.markmedia.com.cn^
 ||sdk.mobads.adwangmai.com^
 ||sdk.zhangyuyidong.cn^
+||sdkaction.biz.weibo.com^
 ||sdkapi.cloooud.com^
 ||sdkauth.hpplay.cn^
+||sdkclick.biz.weibo.com^
+||sdkclick.uve.weibo.com^
 ||sdkconf.avlyun.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkconfig.video.qq.com^
 ||sdkg.fancyapi.com^
 ||sdklog.zhangyuyidong.cn^
+||sdkmonitor.biz.weibo.com^
 ||sdownload.stargame.com^
 ||search.ixigua.com^
 ||search3-search.ixigua.com^
 ||search5-search-hl.ixigua.com^
 ||search5-search.ixigua.com^
+||seeds-sina.xycdn.com^
 ||sensors-log.dongqiudi.com^
 ||sentry.music.163.com^
 ||service.changhong.upgrade2.huan.tv^
@@ -5890,11 +5899,14 @@
 ||virusinfo-cloudscan-cn.heytapmobi.com^
 ||vlive.qqvideo.tc.qq.com^
 ||volc.bj.ad.track.66mobi.com^
+||vs.biz.weibo.com^
 ||vungle.com^
 ||w.l.qq.com^
 ||w1.askwai.com^
 ||watson.microsoft.com^
 ||watson.telemetry.microsoft.com^
+||wbapp.mobile.sina.cn^
+||wbapp.uve.weibo.com^
 ||wcp.taobao.com^
 ||weather-community-drcn.weather.dbankcloud.cn^
 ||webstat.qiumibao.com^
@@ -6001,7 +6013,9 @@
 ||log-sdk.clickwifi.net^
 ||graph.facebook.com^
 ||admob.com^
+||ads.google.cn^
 ||adsense.com^
+||adsense.google.cn^
 ||adsensecustomsearchads.com^
 ||adsenseformobileapps.com^
 ||adservice.google.cn^
@@ -6550,46 +6564,46 @@
 ||weilayun.com^
 ||googleads.g.doubleclick.nes^
 ||o2o-ad-dev.oss-cn-shanghai.aliyuncs.com^、
-140.82.112.25                 alive.github.com
+140.82.113.25                 alive.github.com
 20.205.243.168                api.github.com
-140.82.112.22                 api.individual.githubcopilot.com
-185.199.109.133               avatars.githubusercontent.com
-185.199.109.133               avatars0.githubusercontent.com
-185.199.109.133               avatars1.githubusercontent.com
-185.199.109.133               avatars2.githubusercontent.com
-185.199.109.133               avatars3.githubusercontent.com
-185.199.109.133               avatars4.githubusercontent.com
-185.199.109.133               avatars5.githubusercontent.com
-185.199.109.133               camo.githubusercontent.com
-140.82.113.22                 central.github.com
-185.199.109.133               cloud.githubusercontent.com
-20.205.243.165                codeload.github.com
-140.82.113.22                 collector.github.com
-185.199.109.133               desktop.githubusercontent.com
-185.199.109.133               favicons.githubusercontent.com
-20.205.243.166                gist.github.com
-52.216.244.96                 github-cloud.s3.amazonaws.com
-52.216.34.10                  github-com.s3.amazonaws.com
-52.216.41.194                 github-production-release-asset-2e65be.s3.amazonaws.com
-52.217.132.226                github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.182.64.58                  github-production-user-asset-6210df.s3.amazonaws.com
-185.199.109.105               github.blog
+140.82.113.22                 api.individual.githubcopilot.com
+185.199.111.133               avatars.githubusercontent.com
+185.199.111.133               avatars0.githubusercontent.com
+185.199.111.133               avatars1.githubusercontent.com
+185.199.111.133               avatars2.githubusercontent.com
+185.199.111.133               avatars3.githubusercontent.com
+185.199.111.133               avatars4.githubusercontent.com
+185.199.111.133               avatars5.githubusercontent.com
+185.199.111.133               camo.githubusercontent.com
+140.82.112.22                 central.github.com
+185.199.111.133               cloud.githubusercontent.com
+20.6.7.16                     codeload.github.com
+140.82.114.21                 collector.github.com
+185.199.111.133               desktop.githubusercontent.com
+185.199.111.133               favicons.githubusercontent.com
+20.6.7.17                     gist.github.com
+16.15.183.240                 github-cloud.s3.amazonaws.com
+52.217.126.66                 github-com.s3.amazonaws.com
+16.182.81.202                 github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.199.102                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+52.217.82.208                 github-production-user-asset-6210df.s3.amazonaws.com
+185.199.110.105               github.blog
 20.6.7.17                     github.com
-140.82.113.18                 github.community
-185.199.108.215               github.githubassets.com
-146.75.45.194                 github.global.ssl.fastly.net
-185.199.109.153               github.io
-185.199.109.133               github.map.fastly.net
-185.199.109.153               githubstatus.com
+140.82.114.17                 github.community
+185.199.111.215               github.githubassets.com
+140.248.129.194               github.global.ssl.fastly.net
+185.199.110.153               github.io
+185.199.111.133               github.map.fastly.net
+185.199.110.153               githubstatus.com
 140.82.113.26                 live.github.com
-185.199.109.133               media.githubusercontent.com
-185.199.109.133               objects.githubusercontent.com
+185.199.111.133               media.githubusercontent.com
+185.199.111.133               objects.githubusercontent.com
 13.107.42.16                  pipelines.actions.githubusercontent.com
-185.199.109.133               raw.githubusercontent.com
-185.199.109.133               user-images.githubusercontent.com
-150.171.110.107               vscode.dev
-140.82.113.22                 education.github.com
-185.199.109.133               private-user-images.githubusercontent.com
+185.199.111.133               raw.githubusercontent.com
+185.199.111.133               user-images.githubusercontent.com
+150.171.110.100               vscode.dev
+140.82.113.21                 education.github.com
+185.199.111.133               private-user-images.githubusercontent.com
 ||xc.zhongguohao123.com^$important
 ||jtu24k.aoqinglv.cn^$important
 ||i.laifupal.com^$important
@@ -6945,7 +6959,6 @@
 ||biz.weibo.com.cn^
 ||click.uve.weibo.com^
 ||wax.weibo.com^
-||wbapp.uve.weibo.com^
 ||dsp.edm.weibo.cn^
 ||alitui.weibo.com.cn^
 ||tui.weibo.com^
@@ -21588,7 +21601,6 @@
 ||asdqfdfb.www71685a.com^
 ||bdyingxiaocms.cdn.bcebos.com^
 ||book.d.ireader.com^
-||bootrealtime.uve.weibo.com^
 ||bzres.yigomob.com^
 ||c.cnzz.com^
 ||c.sm.cn^
@@ -22516,7 +22528,6 @@
 ||sax9.sina.com.cn^
 ||saxs.sina.cn^
 ||u1.img.mobile.sina.cn^
-||wbapp.mobile.sina.cn^
 ||ad.sohu.com^
 ||click.hd.sohu.com.cn^
 ||click2.hd.sohu.com^
@@ -100847,7 +100858,6 @@
 ||analytics.upworthy.com^
 ||analytics.urban-vpn.com^
 ||analytics.us.archive.org^
-||analytics.us.tiktok.com^
 ||analytics.uwindsor.ca^
 ||analytics.uxmetrics.com^
 ||analytics.valheimgamer.com^

@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-28 12:03:16（北京时间）
-# 规则总数: 146730
+# 更新时间: 2026-12-29 02:22:48（北京时间）
+# 规则总数: 146740
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -26995,6 +26995,7 @@
 0.0.0.0 brands.lookfantastic.com
 0.0.0.0 brands.picklebutnotcucumber.com
 0.0.0.0 brandshow.58.com
+0.0.0.0 brandvideo.biz.weibo.com
 0.0.0.0 brani.site
 0.0.0.0 branialcarabus.help
 0.0.0.0 brascomarketing.actonservice.com
@@ -31002,6 +31003,7 @@
 0.0.0.0 chegoboxed.cfd
 0.0.0.0 chegreacetla.cfd
 0.0.0.0 cheh9k4t.com
+0.0.0.0 cheka.biz.weibo.com
 0.0.0.0 chekhovarish.cfd
 0.0.0.0 chekrilsoumpoab.net
 0.0.0.0 chelaology.com
@@ -96625,6 +96627,8 @@
 0.0.0.0 preitem.wshareit.com
 0.0.0.0 prelandappslab.com
 0.0.0.0 prelecdjladde.website
+0.0.0.0 preload-click.uve.weibo.com
+0.0.0.0 preload-impression.uve.weibo.com
 0.0.0.0 preloanplanum.cfd
 0.0.0.0 prelude69.com
 0.0.0.0 premierbuyer.edm.globalsources.com
@@ -107472,6 +107476,7 @@
 0.0.0.0 sdk.zhangyuyidong.cn
 0.0.0.0 sdk2xr232.top
 0.0.0.0 sdk4push.com
+0.0.0.0 sdkaction.biz.weibo.com
 0.0.0.0 sdkapi-prod.dfinery.ai
 0.0.0.0 sdkapi.cloooud.com
 0.0.0.0 sdkapi.richmob.cn
@@ -107481,8 +107486,10 @@
 0.0.0.0 sdkauth.hpplay.cn
 0.0.0.0 sdkc.vervegroupinc.net
 0.0.0.0 sdkcfg.adintl.cn
+0.0.0.0 sdkclick.biz.weibo.com
 0.0.0.0 sdkclick.com
 0.0.0.0 sdkclick.mobile.sina.cn
+0.0.0.0 sdkclick.uve.weibo.com
 0.0.0.0 sdkconf.adbiding.com
 0.0.0.0 sdkconf.avlyun.com
 0.0.0.0 sdkconfig.ad.india.xiaomi.com
@@ -107505,6 +107512,7 @@
 0.0.0.0 sdklog.uu.cc
 0.0.0.0 sdklog.zhangyuyidong.cn
 0.0.0.0 sdkm.w.inmobi.cn
+0.0.0.0 sdkmonitor.biz.weibo.com
 0.0.0.0 sdknext.com
 0.0.0.0 sdkoptedge.chinanetcenter.com
 0.0.0.0 sdkpay.uu.cc
@@ -108273,6 +108281,7 @@
 0.0.0.0 seedapp-creative.s3.amazonaws.com
 0.0.0.0 seedlingneurotic.com
 0.0.0.0 seedlingsaudacious.com
+0.0.0.0 seeds-sina.xycdn.com
 0.0.0.0 seefiouewvgfl.space
 0.0.0.0 seegroucho.net
 0.0.0.0 seehewasde.org
@@ -134876,6 +134885,7 @@
 0.0.0.0 vryjackjkxpov.online
 0.0.0.0 vrzbtcmdbzyiq.online
 0.0.0.0 vrzmfy.fool.com
+0.0.0.0 vs.biz.weibo.com
 0.0.0.0 vs.cl0udland.ru
 0.0.0.0 vs.cloudsh1ft.ru
 0.0.0.0 vs.funshion.com
