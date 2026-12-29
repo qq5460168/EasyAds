@@ -5242,6 +5242,7 @@
 ||analysis.chatglm.cn^
 ||analysis.yozocloud.cn^
 ||analytics.adjust.cn^
+||analytics.map.qq.com^
 ||analytics.oceanengine.com^
 ||analytics.rayjump.com^
 ||analytics.us.tiktok.com^
@@ -5283,6 +5284,7 @@
 ||bdad.123pan.cn^
 ||bdapi.ads.oppomobile.com^
 ||bdcdncnc.inter.71edge.com^
+||bdlog.tanx.com^
 ||beaconcdn.qq.com^
 ||beacons.gvt2.com^
 ||beizi.biz^
@@ -5372,6 +5374,7 @@
 ||event.tradplusad.com^
 ||events-drcn.op.dbankcloud.cn^
 ||eventv1.leidong.rayenergytech.com^
+||ex.m.jd.com^
 ||fancyapi.com^
 ||file.daihuo.qq.com^
 ||firebaselogging-pa.googleapis.com^
@@ -5662,6 +5665,7 @@
 ||service.vmos.cn^
 ||sf16-static.i18n-pglstatp.com^
 ||sf6-fe-tos.pglstatp-toutiao.com^
+||sh.jd.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
@@ -15415,7 +15419,6 @@
 ||agstat.html5.qq.com^
 ||ahf.bugly.qq.com^
 ||analy.qq.com^
-||analytics.map.qq.com^
 ||android.rqd.qq.com^
 ||apd-pcdnvodstat.teg.tencent-cloud.net^
 ||apd-vodp2plogin.teg.tencent-cloud.net^
@@ -15716,7 +15719,6 @@
 ||api7.tuisong.baidu.com^
 ||baidu-mipdx.cn.miaozhen.com^
 ||bdbus-turbonet.baidu.com^
-||bdlog.tanx.com^
 ||bdstatic.eastmoney.com^
 ||besc.baidustatic.com^
 ||bzsfvi.fnacpro.com^
@@ -107801,7 +107803,6 @@
 ||ewrd3.ga8tukh1yat.ru^
 ||ewrerwe.s3m4m.lol^
 ||ewygto.swanicoco.co.kr^
-||ex.m.jd.com^
 ||ex6.ma5cotw2ter.ru^
 ||ex8.lostporntube.com^
 ||exacttarget.api.mashery.com^

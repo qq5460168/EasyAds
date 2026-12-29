@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-12-29 02:22:48（北京时间）
-# 规则总数: 146740
+# 更新时间: 2026-12-29 10:43:29（北京时间）
+# 规则总数: 146741
 
 payload:
   - '0.myikas.com'
@@ -109138,6 +109138,7 @@ payload:
   - 'sh-qiruizx.com'
   - 'sh.apigw.tencentcs.com'
   - 'sh.b.inhaabit.com'
+  - 'sh.jd.com'
   - 'sh.qihoo.com'
   - 'sh.shuqw.com'
   - 'sh0w-me-h0w.net'

@@ -1,6 +1,6 @@
 # Loon规则由GOODBYEADS生成
-# 更新时间(北京时间): 2026-12-29 02:22:46
-# 规则统计: 总计146694条 (IP:146 DOMAIN:0 SUFFIX:146548 KEYWORD:0)
+# 更新时间(北京时间): 2026-12-29 10:43:27
+# 规则统计: 总计146695条 (IP:146 DOMAIN:0 SUFFIX:146549 KEYWORD:0)
 
 # IP规则
 IP-CIDR,10.130.208.223,REJECT,no-resolve
@@ -109098,6 +109098,7 @@ DOMAIN-SUFFIX,sgziucofrczxh.website,REJECT
 DOMAIN-SUFFIX,sh-qiruizx.com,REJECT
 DOMAIN-SUFFIX,sh.apigw.tencentcs.com,REJECT
 DOMAIN-SUFFIX,sh.b.inhaabit.com,REJECT
+DOMAIN-SUFFIX,sh.jd.com,REJECT
 DOMAIN-SUFFIX,sh.qihoo.com,REJECT
 DOMAIN-SUFFIX,sh.shuqw.com,REJECT
 DOMAIN-SUFFIX,sh0w-me-h0w.net,REJECT

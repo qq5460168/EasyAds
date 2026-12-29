@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-29 02:22:48（北京时间）
-# 规则总数: 146740
+# 更新时间: 2026-12-29 10:43:29（北京时间）
+# 规则总数: 146741
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -109137,6 +109137,7 @@ sgziucofrczxh.website block
 sh-qiruizx.com block
 sh.apigw.tencentcs.com block
 sh.b.inhaabit.com block
+sh.jd.com block
 sh.qihoo.com block
 sh.shuqw.com block
 sh0w-me-h0w.net block

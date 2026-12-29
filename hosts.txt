@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-29 02:22:48（北京时间）
-# 规则总数: 146740
+# 更新时间: 2026-12-29 10:43:29（北京时间）
+# 规则总数: 146741
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -109137,6 +109137,7 @@
 0.0.0.0 sh-qiruizx.com
 0.0.0.0 sh.apigw.tencentcs.com
 0.0.0.0 sh.b.inhaabit.com
+0.0.0.0 sh.jd.com
 0.0.0.0 sh.qihoo.com
 0.0.0.0 sh.shuqw.com
 0.0.0.0 sh0w-me-h0w.net

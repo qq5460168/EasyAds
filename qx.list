@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-29 02:22:46（北京时间）
+# 更新时间: 2026-12-29 10:43:27（北京时间）
 
 DOMAIN,1377a.xyz,reject
 DOMAIN,180zhengkkl.com,reject
@@ -5231,6 +5231,7 @@ DOMAIN,alogus.umeng.com,reject
 DOMAIN,analysis.chatglm.cn,reject
 DOMAIN,analysis.yozocloud.cn,reject
 DOMAIN,analytics.adjust.cn,reject
+DOMAIN,analytics.map.qq.com,reject
 DOMAIN,analytics.oceanengine.com,reject
 DOMAIN,analytics.rayjump.com,reject
 DOMAIN,analytics.us.tiktok.com,reject
@@ -5271,6 +5272,7 @@ DOMAIN,b1-data.ads.heytapmobi.com,reject
 DOMAIN,bdad.123pan.cn,reject
 DOMAIN,bdapi.ads.oppomobile.com,reject
 DOMAIN,bdcdncnc.inter.71edge.com,reject
+DOMAIN,bdlog.tanx.com,reject
 DOMAIN,beaconcdn.qq.com,reject
 DOMAIN,beacons.gvt2.com,reject
 DOMAIN,beizi.biz,reject
@@ -5359,6 +5361,7 @@ DOMAIN,et-eus.w.inmobi.com,reject
 DOMAIN,event.tradplusad.com,reject
 DOMAIN,events-drcn.op.dbankcloud.cn,reject
 DOMAIN,eventv1.leidong.rayenergytech.com,reject
+DOMAIN,ex.m.jd.com,reject
 DOMAIN,fancyapi.com,reject
 DOMAIN,file.daihuo.qq.com,reject
 DOMAIN,firebaselogging-pa.googleapis.com,reject
@@ -5647,6 +5650,7 @@ DOMAIN,service.changhong.upgrade2.huan.tv,reject
 DOMAIN,service.vmos.cn,reject
 DOMAIN,sf16-static.i18n-pglstatp.com,reject
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com,reject
+DOMAIN,sh.jd.com,reject
 DOMAIN,shihuo-new.log.shihuocdn.cn,reject
 DOMAIN,shihuo.log.shihuocdn.cn,reject
 DOMAIN,shouji.sogou.com,reject
@@ -15374,7 +15378,6 @@ DOMAIN,ag.qq.com,reject
 DOMAIN,agstat.html5.qq.com,reject
 DOMAIN,ahf.bugly.qq.com,reject
 DOMAIN,analy.qq.com,reject
-DOMAIN,analytics.map.qq.com,reject
 DOMAIN,android.rqd.qq.com,reject
 DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net,reject
 DOMAIN,apd-vodp2plogin.teg.tencent-cloud.net,reject
@@ -15674,7 +15677,6 @@ DOMAIN,api.packmusicpro.fun,reject
 DOMAIN,api7.tuisong.baidu.com,reject
 DOMAIN,baidu-mipdx.cn.miaozhen.com,reject
 DOMAIN,bdbus-turbonet.baidu.com,reject
-DOMAIN,bdlog.tanx.com,reject
 DOMAIN,bdstatic.eastmoney.com,reject
 DOMAIN,besc.baidustatic.com,reject
 DOMAIN,bzsfvi.fnacpro.com,reject
@@ -107741,7 +107743,6 @@ DOMAIN,ewp3.bul1upd2ted.ru,reject
 DOMAIN,ewrd3.ga8tukh1yat.ru,reject
 DOMAIN,ewrerwe.s3m4m.lol,reject
 DOMAIN,ewygto.swanicoco.co.kr,reject
-DOMAIN,ex.m.jd.com,reject
 DOMAIN,ex6.ma5cotw2ter.ru,reject
 DOMAIN,ex8.lostporntube.com,reject
 DOMAIN,exacttarget.api.mashery.com,reject
