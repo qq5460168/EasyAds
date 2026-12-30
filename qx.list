@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2026-12-30 19:29:28（北京时间）
+# 更新时间: 2026-12-31 02:56:00（北京时间）
 
 DOMAIN,1377a.xyz,reject
 DOMAIN,180zhengkkl.com,reject
@@ -5281,6 +5281,7 @@ DOMAIN,bianxian.com,reject
 DOMAIN,bid.shanghailingye.cn,reject
 DOMAIN,bj-td-menta-01-callback.advlion.com,reject
 DOMAIN,bj.ad.track.66mobi.com,reject
+DOMAIN,bjuser.jpush.cn,reject
 DOMAIN,boost-cmp.hismarttv.com,reject
 DOMAIN,bootpreload.uve.weibo.com,reject
 DOMAIN,bootrealtime.uve.weibo.com,reject
@@ -5307,6 +5308,8 @@ DOMAIN,cdn.chinaliftoff-creatives.io,reject
 DOMAIN,cdn.hpplay.com.cn,reject
 DOMAIN,cdn.iads.unitychina.cn,reject
 DOMAIN,cdn.liftoff-creatives.io,reject
+DOMAIN,ce3e75d5-ipv6.jpush.cn,reject
+DOMAIN,ce3e75d5.jpush.cn,reject
 DOMAIN,cfg.imtt.qq.com,reject
 DOMAIN,chat1.jd.com,reject
 DOMAIN,cheka.biz.weibo.com,reject
@@ -5325,6 +5328,7 @@ DOMAIN,collect.kugou.com,reject
 DOMAIN,commercial.shouji.360.cn,reject
 DOMAIN,config.chsmarttv.com,reject
 DOMAIN,config.inmobi.com,reject
+DOMAIN,config.jpush.cn,reject
 DOMAIN,cpc-service-square.aiclk.com,reject
 DOMAIN,crash2.zhihu.com,reject
 DOMAIN,crashlyticsreports-pa.googleapis.com,reject
@@ -5419,6 +5423,7 @@ DOMAIN,iadmoo.apple.com,reject
 DOMAIN,iadmusicmat.music.126.net,reject
 DOMAIN,ifacelog.iqiyi.com,reject
 DOMAIN,ifs.tanx.com,reject
+DOMAIN,im64.jpush.cn,reject
 DOMAIN,image-ad.sm.cn,reject
 DOMAIN,image.hpplay.cn,reject
 DOMAIN,images.outbrainimg.com,reject
@@ -5436,9 +5441,7 @@ DOMAIN,inner-hw.huazirc.com,reject
 DOMAIN,ipv4.kkmh.com,reject
 DOMAIN,irc.qubiankeji.com,reject
 DOMAIN,ixav-cse.avlyun.com,reject
-DOMAIN,jiguang.cn,reject
 DOMAIN,jp.ad.gameley.com,reject
-DOMAIN,jpush.cn,reject
 DOMAIN,jpush.html5.qq.com,reject
 DOMAIN,jpush.io,reject
 DOMAIN,jswebcollects.kugou.com,reject
@@ -5662,6 +5665,8 @@ DOMAIN,smartad.10010.com,reject
 DOMAIN,sms.ads.oppomobile.com,reject
 DOMAIN,sngmta.qq.com,reject
 DOMAIN,ssapi.anythinktech.com,reject
+DOMAIN,ssp-sdk-api.jiguang.cn,reject
+DOMAIN,ssp-sdk-status.jiguang.cn,reject
 DOMAIN,ssp.cloooud.com,reject
 DOMAIN,staging-notify.sec.miui.com,reject
 DOMAIN,stat.dongqiudi.com,reject
@@ -5669,6 +5674,8 @@ DOMAIN,stat.y.qq.com,reject
 DOMAIN,static-s.iqiyi.com,reject
 DOMAIN,static.fancyapi.com,reject
 DOMAIN,statichf.shihuocdn.cn,reject
+DOMAIN,stats-ipv6.jpush.cn,reject
+DOMAIN,stats.jpush.cn,reject
 DOMAIN,statsigapi.net,reject
 DOMAIN,stg-data.ads.heytapmobi.com,reject
 DOMAIN,stun.hitv.com,reject
@@ -5730,6 +5737,7 @@ DOMAIN,track.lc.quark.cn,reject
 DOMAIN,tracker-prd.aldi.com.cn,reject
 DOMAIN,tracker.gitee.com,reject
 DOMAIN,tracking-adnet.vivo.com.cn,reject
+DOMAIN,tsis.jpush.cn,reject
 DOMAIN,tstatic.66mobi.com,reject
 DOMAIN,tuiguang.meitu.com,reject
 DOMAIN,tvuser-ch.cedock.com,reject
@@ -5755,6 +5763,7 @@ DOMAIN,update.lejiao.tv,reject
 DOMAIN,update0.aiclk.com,reject
 DOMAIN,upgrade-update.hismarttv.com,reject
 DOMAIN,uranus.jd.com,reject
+DOMAIN,user.jpush.cn,reject
 DOMAIN,usr-api.aiclk.com,reject
 DOMAIN,v.110route.cn,reject
 DOMAIN,v.adintl.cn,reject
@@ -5916,6 +5925,7 @@ DOMAIN,ads.heytapmobile.com,reject
 DOMAIN,ads.oppomobile.com,reject
 DOMAIN,ads.union.jd.com,reject
 DOMAIN,log.jd.com,reject
+DOMAIN,jpush.cn,reject
 DOMAIN,jpushjd.m.jd.com,reject
 DOMAIN,jpushoa.com,reject
 DOMAIN,ad.a.yximgs.com,reject
@@ -6048,6 +6058,7 @@ DOMAIN,analytics.immersivetranslate.com,reject
 DOMAIN,analytics.cherry-ai.com,reject
 DOMAIN,cws-cctv.conviva.com,reject
 DOMAIN,data-track.yingxiong.com,reject
+DOMAIN,jiguang.cn,reject
 DOMAIN,gjfzpt.cn,reject
 DOMAIN,bsccdn.net,reject
 DOMAIN,kuiniuca.com,reject
@@ -16967,7 +16978,6 @@ DOMAIN,eaus2watcab02.blob.core.windows.net,reject
 DOMAIN,eu.vortex-win.data.microsoft.com,reject
 DOMAIN,fd2.qchannel03.cn,reject
 DOMAIN,g.doubleclick.net,reject
-DOMAIN,im64.jpush.cn,reject
 DOMAIN,ios-dc.51y5.net,reject
 DOMAIN,kmwatsonc.telemetry.microsoft.com,reject
 DOMAIN,log.qchannel03.cn,reject
@@ -135170,7 +135180,6 @@ DOMAIN,stats.jiosaavn.com,reject
 DOMAIN,stats.jjude.com,reject
 DOMAIN,stats.jkdesa.com,reject
 DOMAIN,stats.joaopedro.dev,reject
-DOMAIN,stats.jpush.cn,reject
 DOMAIN,stats.jtrees.io,reject
 DOMAIN,stats.jun-etan.com,reject
 DOMAIN,stats.justinwilliams.ca,reject

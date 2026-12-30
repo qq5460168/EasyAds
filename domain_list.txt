@@ -1,6 +1,6 @@
 # EasyAds 纯域名列表
-# 生成时间: 2026-12-30 19:29:28（北京时间）
-# 共 146692 个域名
+# 生成时间: 2026-12-31 02:56:00（北京时间）
+# 共 146701 个域名
 
 0.myikas.com
 0.net.easyjet.com
@@ -25615,6 +25615,7 @@ bjtlukksnzrlb.space
 bjtvacwkzetxc.store
 bjtvyfqp.acouguegbcompras.com
 bju1b4zl.websphere.digital
+bjuser.jpush.cn
 bjuvux.andgino.jp
 bjvhcjulwwnmk.space
 bjxqoqvztoreb.site
@@ -30340,6 +30341,8 @@ cdwqxjtpptrxm.online
 cdyqc.com
 ce.x-opt.io
 ce2b8dz.com
+ce3e75d5-ipv6.jpush.cn
+ce3e75d5.jpush.cn
 ce4f19e315.com
 ce676egok5l3tvb.cfd
 ce6b6837ab.com
@@ -33643,6 +33646,7 @@ config.emb-api.com
 config.htplayground.com
 config.inmobi.com
 config.ioam.de
+config.jpush.cn
 config.kuyun.com
 config.mobisage.cn
 config.push.sogou.com
@@ -116212,7 +116216,9 @@ ssp-bidder.i-mobile.co.jp
 ssp-landing.taptap.cn
 ssp-monitor.adstarcharm.com
 ssp-rtb.sape.ru
+ssp-sdk-api.jiguang.cn
 ssp-sdk-config.uc.cn
+ssp-sdk-status.jiguang.cn
 ssp-track.adn-plus.com.cn
 ssp.08160.cn
 ssp.1rtb.com
@@ -117455,6 +117461,7 @@ stats-dc1.frz.io
 stats-dev.brid.tv
 stats-factory.digitregroup.io
 stats-iobit-com.us-east-1.elasticbeanstalk.com
+stats-ipv6.jpush.cn
 stats-locations.com
 stats-messages.gifs.com
 stats-newyork1.bloxcms.com
@@ -128498,6 +128505,7 @@ tshlbkef.net
 tshmhp.icu
 tshuxi.bbqguys.com
 tsinkfxlfmihx.site
+tsis.jpush.cn
 tsiumwgouezfm.website
 tsiwedgiefrenzic.cyou
 tsiwoulukdlike.org
@@ -131642,6 +131650,7 @@ user-node4.mintvoucher.coupons
 user-red.com
 user-signals.production-public.tubi.io
 user.headlines.pw
+user.jpush.cn
 user.keio.ac.jp
 user.tiankongzudui.com
 user.userguiding.com

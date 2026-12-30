@@ -1,6 +1,6 @@
 # Adclose规则 - 自动生成
-# 更新时间: 2026-12-30 19:29:31（北京时间）
-# 规则总数: 146741
+# 更新时间: 2026-12-31 02:56:03（北京时间）
+# 规则总数: 146750
 
 domain, 0.myikas.com
 domain, 0.net.easyjet.com
@@ -25630,6 +25630,7 @@ domain, bjtlukksnzrlb.space
 domain, bjtvacwkzetxc.store
 domain, bjtvyfqp.acouguegbcompras.com
 domain, bju1b4zl.websphere.digital
+domain, bjuser.jpush.cn
 domain, bjuvux.andgino.jp
 domain, bjvhcjulwwnmk.space
 domain, bjxqoqvztoreb.site
@@ -30357,6 +30358,8 @@ domain, cdwqxjtpptrxm.online
 domain, cdyqc.com
 domain, ce.x-opt.io
 domain, ce2b8dz.com
+domain, ce3e75d5-ipv6.jpush.cn
+domain, ce3e75d5.jpush.cn
 domain, ce4f19e315.com
 domain, ce676egok5l3tvb.cfd
 domain, ce6b6837ab.com
@@ -33661,6 +33664,7 @@ domain, config.emb-api.com
 domain, config.htplayground.com
 domain, config.inmobi.com
 domain, config.ioam.de
+domain, config.jpush.cn
 domain, config.kuyun.com
 domain, config.mobisage.cn
 domain, config.push.sogou.com
@@ -116256,7 +116260,9 @@ domain, ssp-bidder.i-mobile.co.jp
 domain, ssp-landing.taptap.cn
 domain, ssp-monitor.adstarcharm.com
 domain, ssp-rtb.sape.ru
+domain, ssp-sdk-api.jiguang.cn
 domain, ssp-sdk-config.uc.cn
+domain, ssp-sdk-status.jiguang.cn
 domain, ssp-track.adn-plus.com.cn
 domain, ssp.08160.cn
 domain, ssp.1rtb.com
@@ -117499,6 +117505,7 @@ domain, stats-dc1.frz.io
 domain, stats-dev.brid.tv
 domain, stats-factory.digitregroup.io
 domain, stats-iobit-com.us-east-1.elasticbeanstalk.com
+domain, stats-ipv6.jpush.cn
 domain, stats-locations.com
 domain, stats-messages.gifs.com
 domain, stats-newyork1.bloxcms.com
@@ -128542,6 +128549,7 @@ domain, tshlbkef.net
 domain, tshmhp.icu
 domain, tshuxi.bbqguys.com
 domain, tsinkfxlfmihx.site
+domain, tsis.jpush.cn
 domain, tsiumwgouezfm.website
 domain, tsiwedgiefrenzic.cyou
 domain, tsiwoulukdlike.org
@@ -131685,6 +131693,7 @@ domain, user-node4.mintvoucher.coupons
 domain, user-red.com
 domain, user-signals.production-public.tubi.io
 domain, user.headlines.pw
+domain, user.jpush.cn
 domain, user.keio.ac.jp
 domain, user.tiankongzudui.com
 domain, user.userguiding.com

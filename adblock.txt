@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! 规则更新时间: 2026-12-30 19:29:31
-! 有效规则数量: 161209 条
+! 规则更新时间: 2026-12-31 02:56:03
+! 有效规则数量: 161218 条
 ! 项目地址: https://github.com/qq5460168/EasyAds
 ! 请不要删除此头部，用于规则识别和更新
 
@@ -5406,6 +5406,7 @@
 ||bid.shanghailingye.cn^
 ||bj-td-menta-01-callback.advlion.com^
 ||bj.ad.track.66mobi.com^
+||bjuser.jpush.cn^
 ||boost-cmp.hismarttv.com^
 ||bootpreload.uve.weibo.com^
 ||bootrealtime.uve.weibo.com^
@@ -5433,6 +5434,8 @@
 ||cdn.iads.unitychina.cn^
 ||cdn.liftoff-creatives.io^
 ||cdn.ynuf.aliapp.org^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||cfg.imtt.qq.com^
 ||chat1.jd.com^
 ||cheka.biz.weibo.com^
@@ -5451,6 +5454,7 @@
 ||commercial.shouji.360.cn^
 ||config.chsmarttv.com^
 ||config.inmobi.com^
+||config.jpush.cn^
 ||cpc-service-square.aiclk.com^
 ||crash2.zhihu.com^
 ||crashlyticsreports-pa.googleapis.com^
@@ -5546,6 +5550,7 @@
 ||iadmusicmat.music.126.net^
 ||ifacelog.iqiyi.com^
 ||ifs.tanx.com^
+||im64.jpush.cn^
 ||image-ad.sm.cn^
 ||image.hpplay.cn^
 ||images.outbrainimg.com^
@@ -5563,9 +5568,7 @@
 ||ipv4.kkmh.com^
 ||irc.qubiankeji.com^
 ||ixav-cse.avlyun.com^
-||jiguang.cn^
 ||jp.ad.gameley.com^
-||jpush.cn^
 ||jpush.html5.qq.com^
 ||jpush.io^
 ||jswebcollects.kugou.com^
@@ -5791,6 +5794,8 @@
 ||sms.ads.oppomobile.com^
 ||sngmta.qq.com^
 ||ssapi.anythinktech.com^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp.cloooud.com^
 ||staging-notify.sec.miui.com^
 ||stat.dongqiudi.com^
@@ -5798,6 +5803,8 @@
 ||static-s.iqiyi.com^
 ||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
+||stats-ipv6.jpush.cn^
+||stats.jpush.cn^
 ||statsigapi.net^
 ||stg-data.ads.heytapmobi.com^
 ||stun.hitv.com^
@@ -5859,6 +5866,7 @@
 ||tracker-prd.aldi.com.cn^
 ||tracker.gitee.com^
 ||tracking-adnet.vivo.com.cn^
+||tsis.jpush.cn^
 ||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvapp.hpplay.cn^
@@ -5885,6 +5893,7 @@
 ||update0.aiclk.com^
 ||upgrade-update.hismarttv.com^
 ||uranus.jd.com^
+||user.jpush.cn^
 ||usr-api.aiclk.com^
 ||v.110route.cn^
 ||v.adintl.cn^
@@ -6049,6 +6058,7 @@
 ||ads.oppomobile.com^
 ||ads.union.jd.com^
 ||log.jd.com^
+||jpush.cn^
 ||jpushjd.m.jd.com^
 ||jpushoa.com^
 ||ad.a.yximgs.com^
@@ -6181,6 +6191,7 @@
 ||analytics.cherry-ai.com^
 ||cws-cctv.conviva.com^
 ||data-track.yingxiong.com^
+||jiguang.cn^
 ||gjfzpt.cn^
 ||bsccdn.net^
 ||kuiniuca.com^
@@ -6570,7 +6581,7 @@
 ||o2o-ad-dev.oss-cn-shanghai.aliyuncs.com^、
 140.82.112.25                 alive.github.com
 20.205.243.168                api.github.com
-140.82.113.22                 api.individual.githubcopilot.com
+140.82.112.21                 api.individual.githubcopilot.com
 185.199.111.133               avatars.githubusercontent.com
 185.199.111.133               avatars0.githubusercontent.com
 185.199.111.133               avatars1.githubusercontent.com
@@ -6579,23 +6590,23 @@
 185.199.111.133               avatars4.githubusercontent.com
 185.199.111.133               avatars5.githubusercontent.com
 185.199.111.133               camo.githubusercontent.com
-140.82.114.21                 central.github.com
+140.82.114.22                 central.github.com
 185.199.111.133               cloud.githubusercontent.com
-20.247.166.65                 codeload.github.com
-140.82.114.21                 collector.github.com
+20.6.7.16                     codeload.github.com
+140.82.112.21                 collector.github.com
 185.199.111.133               desktop.githubusercontent.com
 185.199.111.133               favicons.githubusercontent.com
-20.247.166.64                 gist.github.com
-54.231.132.250                github-cloud.s3.amazonaws.com
-16.182.68.162                 github-com.s3.amazonaws.com
-16.15.212.178                 github-production-release-asset-2e65be.s3.amazonaws.com
-52.216.88.198                 github-production-repository-file-5c1aeb.s3.amazonaws.com
-52.217.66.16                  github-production-user-asset-6210df.s3.amazonaws.com
+20.205.243.166                gist.github.com
+54.231.228.50                 github-cloud.s3.amazonaws.com
+52.217.236.26                 github-com.s3.amazonaws.com
+54.231.227.2                  github-production-release-asset-2e65be.s3.amazonaws.com
+54.231.130.34                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+54.231.161.66                 github-production-user-asset-6210df.s3.amazonaws.com
 185.199.110.105               github.blog
-20.247.166.64                 github.com
-140.82.114.18                 github.community
+57.155.223.240                github.com
+140.82.114.17                 github.community
 185.199.110.215               github.githubassets.com
-146.75.45.194                 github.global.ssl.fastly.net
+140.248.165.194               github.global.ssl.fastly.net
 185.199.110.153               github.io
 185.199.111.133               github.map.fastly.net
 185.199.110.153               githubstatus.com
@@ -6605,8 +6616,8 @@
 13.107.42.16                  pipelines.actions.githubusercontent.com
 185.199.111.133               raw.githubusercontent.com
 185.199.111.133               user-images.githubusercontent.com
-150.171.110.98                vscode.dev
-140.82.114.21                 education.github.com
+150.171.110.65                vscode.dev
+140.82.113.21                 education.github.com
 185.199.111.133               private-user-images.githubusercontent.com
 ||xc.zhongguohao123.com^$important
 ||jtu24k.aoqinglv.cn^$important
@@ -22179,7 +22190,6 @@
 ||eu.vortex-win.data.microsoft.com^
 ||fd2.qchannel03.cn^
 ||g.doubleclick.net^
-||im64.jpush.cn^
 ||ios-dc.51y5.net^
 ||kmwatsonc.telemetry.microsoft.com^
 ||log.qchannel03.cn^
@@ -140449,7 +140459,6 @@
 ||stats.jjude.com^
 ||stats.jkdesa.com^
 ||stats.joaopedro.dev^
-||stats.jpush.cn^
 ||stats.jsbible.com^
 ||stats.jtrees.io^
 ||stats.jun-etan.com^

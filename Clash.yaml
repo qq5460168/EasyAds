@@ -1,6 +1,6 @@
 # Clash规则 - 自动生成
-# 更新时间: 2026-12-30 19:29:30（北京时间）
-# 规则总数: 146741
+# 更新时间: 2026-12-31 02:56:02（北京时间）
+# 规则总数: 146750
 
 payload:
   - '0.myikas.com'
@@ -25631,6 +25631,7 @@ payload:
   - 'bjtvacwkzetxc.store'
   - 'bjtvyfqp.acouguegbcompras.com'
   - 'bju1b4zl.websphere.digital'
+  - 'bjuser.jpush.cn'
   - 'bjuvux.andgino.jp'
   - 'bjvhcjulwwnmk.space'
   - 'bjxqoqvztoreb.site'
@@ -30358,6 +30359,8 @@ payload:
   - 'cdyqc.com'
   - 'ce.x-opt.io'
   - 'ce2b8dz.com'
+  - 'ce3e75d5-ipv6.jpush.cn'
+  - 'ce3e75d5.jpush.cn'
   - 'ce4f19e315.com'
   - 'ce676egok5l3tvb.cfd'
   - 'ce6b6837ab.com'
@@ -33662,6 +33665,7 @@ payload:
   - 'config.htplayground.com'
   - 'config.inmobi.com'
   - 'config.ioam.de'
+  - 'config.jpush.cn'
   - 'config.kuyun.com'
   - 'config.mobisage.cn'
   - 'config.push.sogou.com'
@@ -116257,7 +116261,9 @@ payload:
   - 'ssp-landing.taptap.cn'
   - 'ssp-monitor.adstarcharm.com'
   - 'ssp-rtb.sape.ru'
+  - 'ssp-sdk-api.jiguang.cn'
   - 'ssp-sdk-config.uc.cn'
+  - 'ssp-sdk-status.jiguang.cn'
   - 'ssp-track.adn-plus.com.cn'
   - 'ssp.08160.cn'
   - 'ssp.1rtb.com'
@@ -117500,6 +117506,7 @@ payload:
   - 'stats-dev.brid.tv'
   - 'stats-factory.digitregroup.io'
   - 'stats-iobit-com.us-east-1.elasticbeanstalk.com'
+  - 'stats-ipv6.jpush.cn'
   - 'stats-locations.com'
   - 'stats-messages.gifs.com'
   - 'stats-newyork1.bloxcms.com'
@@ -128543,6 +128550,7 @@ payload:
   - 'tshmhp.icu'
   - 'tshuxi.bbqguys.com'
   - 'tsinkfxlfmihx.site'
+  - 'tsis.jpush.cn'
   - 'tsiumwgouezfm.website'
   - 'tsiwedgiefrenzic.cyou'
   - 'tsiwoulukdlike.org'
@@ -131686,6 +131694,7 @@ payload:
   - 'user-red.com'
   - 'user-signals.production-public.tubi.io'
   - 'user.headlines.pw'
+  - 'user.jpush.cn'
   - 'user.keio.ac.jp'
   - 'user.tiankongzudui.com'
   - 'user.userguiding.com'

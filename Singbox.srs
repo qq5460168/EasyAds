@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2026-12-30 19:29:31（北京时间）
-# 规则总数: 146741
+# 更新时间: 2026-12-31 02:56:02（北京时间）
+# 规则总数: 146750
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -25631,6 +25631,7 @@ domain: bjtlukksnzrlb.space, policy: reject
 domain: bjtvacwkzetxc.store, policy: reject
 domain: bjtvyfqp.acouguegbcompras.com, policy: reject
 domain: bju1b4zl.websphere.digital, policy: reject
+domain: bjuser.jpush.cn, policy: reject
 domain: bjuvux.andgino.jp, policy: reject
 domain: bjvhcjulwwnmk.space, policy: reject
 domain: bjxqoqvztoreb.site, policy: reject
@@ -30358,6 +30359,8 @@ domain: cdwqxjtpptrxm.online, policy: reject
 domain: cdyqc.com, policy: reject
 domain: ce.x-opt.io, policy: reject
 domain: ce2b8dz.com, policy: reject
+domain: ce3e75d5-ipv6.jpush.cn, policy: reject
+domain: ce3e75d5.jpush.cn, policy: reject
 domain: ce4f19e315.com, policy: reject
 domain: ce676egok5l3tvb.cfd, policy: reject
 domain: ce6b6837ab.com, policy: reject
@@ -33662,6 +33665,7 @@ domain: config.emb-api.com, policy: reject
 domain: config.htplayground.com, policy: reject
 domain: config.inmobi.com, policy: reject
 domain: config.ioam.de, policy: reject
+domain: config.jpush.cn, policy: reject
 domain: config.kuyun.com, policy: reject
 domain: config.mobisage.cn, policy: reject
 domain: config.push.sogou.com, policy: reject
@@ -116257,7 +116261,9 @@ domain: ssp-bidder.i-mobile.co.jp, policy: reject
 domain: ssp-landing.taptap.cn, policy: reject
 domain: ssp-monitor.adstarcharm.com, policy: reject
 domain: ssp-rtb.sape.ru, policy: reject
+domain: ssp-sdk-api.jiguang.cn, policy: reject
 domain: ssp-sdk-config.uc.cn, policy: reject
+domain: ssp-sdk-status.jiguang.cn, policy: reject
 domain: ssp-track.adn-plus.com.cn, policy: reject
 domain: ssp.08160.cn, policy: reject
 domain: ssp.1rtb.com, policy: reject
@@ -117500,6 +117506,7 @@ domain: stats-dc1.frz.io, policy: reject
 domain: stats-dev.brid.tv, policy: reject
 domain: stats-factory.digitregroup.io, policy: reject
 domain: stats-iobit-com.us-east-1.elasticbeanstalk.com, policy: reject
+domain: stats-ipv6.jpush.cn, policy: reject
 domain: stats-locations.com, policy: reject
 domain: stats-messages.gifs.com, policy: reject
 domain: stats-newyork1.bloxcms.com, policy: reject
@@ -128543,6 +128550,7 @@ domain: tshlbkef.net, policy: reject
 domain: tshmhp.icu, policy: reject
 domain: tshuxi.bbqguys.com, policy: reject
 domain: tsinkfxlfmihx.site, policy: reject
+domain: tsis.jpush.cn, policy: reject
 domain: tsiumwgouezfm.website, policy: reject
 domain: tsiwedgiefrenzic.cyou, policy: reject
 domain: tsiwoulukdlike.org, policy: reject
@@ -131686,6 +131694,7 @@ domain: user-node4.mintvoucher.coupons, policy: reject
 domain: user-red.com, policy: reject
 domain: user-signals.production-public.tubi.io, policy: reject
 domain: user.headlines.pw, policy: reject
+domain: user.jpush.cn, policy: reject
 domain: user.keio.ac.jp, policy: reject
 domain: user.tiankongzudui.com, policy: reject
 domain: user.userguiding.com, policy: reject

@@ -1,6 +1,6 @@
 # Loon规则由GOODBYEADS生成
-# 更新时间(北京时间): 2026-12-30 19:29:28
-# 规则统计: 总计146695条 (IP:146 DOMAIN:0 SUFFIX:146549 KEYWORD:0)
+# 更新时间(北京时间): 2026-12-31 02:56:00
+# 规则统计: 总计146704条 (IP:146 DOMAIN:0 SUFFIX:146558 KEYWORD:0)
 
 # IP规则
 IP-CIDR,10.130.208.223,REJECT,no-resolve
@@ -25625,6 +25625,7 @@ DOMAIN-SUFFIX,bjtlukksnzrlb.space,REJECT
 DOMAIN-SUFFIX,bjtvacwkzetxc.store,REJECT
 DOMAIN-SUFFIX,bjtvyfqp.acouguegbcompras.com,REJECT
 DOMAIN-SUFFIX,bju1b4zl.websphere.digital,REJECT
+DOMAIN-SUFFIX,bjuser.jpush.cn,REJECT
 DOMAIN-SUFFIX,bjuvux.andgino.jp,REJECT
 DOMAIN-SUFFIX,bjvhcjulwwnmk.space,REJECT
 DOMAIN-SUFFIX,bjxqoqvztoreb.site,REJECT
@@ -30350,6 +30351,8 @@ DOMAIN-SUFFIX,cdwqxjtpptrxm.online,REJECT
 DOMAIN-SUFFIX,cdyqc.com,REJECT
 DOMAIN-SUFFIX,ce.x-opt.io,REJECT
 DOMAIN-SUFFIX,ce2b8dz.com,REJECT
+DOMAIN-SUFFIX,ce3e75d5-ipv6.jpush.cn,REJECT
+DOMAIN-SUFFIX,ce3e75d5.jpush.cn,REJECT
 DOMAIN-SUFFIX,ce4f19e315.com,REJECT
 DOMAIN-SUFFIX,ce676egok5l3tvb.cfd,REJECT
 DOMAIN-SUFFIX,ce6b6837ab.com,REJECT
@@ -33653,6 +33656,7 @@ DOMAIN-SUFFIX,config.emb-api.com,REJECT
 DOMAIN-SUFFIX,config.htplayground.com,REJECT
 DOMAIN-SUFFIX,config.inmobi.com,REJECT
 DOMAIN-SUFFIX,config.ioam.de,REJECT
+DOMAIN-SUFFIX,config.jpush.cn,REJECT
 DOMAIN-SUFFIX,config.kuyun.com,REJECT
 DOMAIN-SUFFIX,config.mobisage.cn,REJECT
 DOMAIN-SUFFIX,config.push.sogou.com,REJECT
@@ -116217,7 +116221,9 @@ DOMAIN-SUFFIX,ssp-bidder.i-mobile.co.jp,REJECT
 DOMAIN-SUFFIX,ssp-landing.taptap.cn,REJECT
 DOMAIN-SUFFIX,ssp-monitor.adstarcharm.com,REJECT
 DOMAIN-SUFFIX,ssp-rtb.sape.ru,REJECT
+DOMAIN-SUFFIX,ssp-sdk-api.jiguang.cn,REJECT
 DOMAIN-SUFFIX,ssp-sdk-config.uc.cn,REJECT
+DOMAIN-SUFFIX,ssp-sdk-status.jiguang.cn,REJECT
 DOMAIN-SUFFIX,ssp-track.adn-plus.com.cn,REJECT
 DOMAIN-SUFFIX,ssp.08160.cn,REJECT
 DOMAIN-SUFFIX,ssp.1rtb.com,REJECT
@@ -117460,6 +117466,7 @@ DOMAIN-SUFFIX,stats-dc1.frz.io,REJECT
 DOMAIN-SUFFIX,stats-dev.brid.tv,REJECT
 DOMAIN-SUFFIX,stats-factory.digitregroup.io,REJECT
 DOMAIN-SUFFIX,stats-iobit-com.us-east-1.elasticbeanstalk.com,REJECT
+DOMAIN-SUFFIX,stats-ipv6.jpush.cn,REJECT
 DOMAIN-SUFFIX,stats-locations.com,REJECT
 DOMAIN-SUFFIX,stats-messages.gifs.com,REJECT
 DOMAIN-SUFFIX,stats-newyork1.bloxcms.com,REJECT
@@ -128503,6 +128510,7 @@ DOMAIN-SUFFIX,tshlbkef.net,REJECT
 DOMAIN-SUFFIX,tshmhp.icu,REJECT
 DOMAIN-SUFFIX,tshuxi.bbqguys.com,REJECT
 DOMAIN-SUFFIX,tsinkfxlfmihx.site,REJECT
+DOMAIN-SUFFIX,tsis.jpush.cn,REJECT
 DOMAIN-SUFFIX,tsiumwgouezfm.website,REJECT
 DOMAIN-SUFFIX,tsiwedgiefrenzic.cyou,REJECT
 DOMAIN-SUFFIX,tsiwoulukdlike.org,REJECT
@@ -131647,6 +131655,7 @@ DOMAIN-SUFFIX,user-node4.mintvoucher.coupons,REJECT
 DOMAIN-SUFFIX,user-red.com,REJECT
 DOMAIN-SUFFIX,user-signals.production-public.tubi.io,REJECT
 DOMAIN-SUFFIX,user.headlines.pw,REJECT
+DOMAIN-SUFFIX,user.jpush.cn,REJECT
 DOMAIN-SUFFIX,user.keio.ac.jp,REJECT
 DOMAIN-SUFFIX,user.tiankongzudui.com,REJECT
 DOMAIN-SUFFIX,user.userguiding.com,REJECT

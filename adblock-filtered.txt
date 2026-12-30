@@ -5293,6 +5293,7 @@
 ||bid.shanghailingye.cn^
 ||bj-td-menta-01-callback.advlion.com^
 ||bj.ad.track.66mobi.com^
+||bjuser.jpush.cn^
 ||boost-cmp.hismarttv.com^
 ||bootpreload.uve.weibo.com^
 ||bootrealtime.uve.weibo.com^
@@ -5320,6 +5321,8 @@
 ||cdn.iads.unitychina.cn^
 ||cdn.liftoff-creatives.io^
 ||cdn.ynuf.aliapp.org^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||cfg.imtt.qq.com^
 ||chat1.jd.com^
 ||cheka.biz.weibo.com^
@@ -5338,6 +5341,7 @@
 ||commercial.shouji.360.cn^
 ||config.chsmarttv.com^
 ||config.inmobi.com^
+||config.jpush.cn^
 ||cpc-service-square.aiclk.com^
 ||crash2.zhihu.com^
 ||crashlyticsreports-pa.googleapis.com^
@@ -5433,6 +5437,7 @@
 ||iadmusicmat.music.126.net^
 ||ifacelog.iqiyi.com^
 ||ifs.tanx.com^
+||im64.jpush.cn^
 ||image-ad.sm.cn^
 ||image.hpplay.cn^
 ||images.outbrainimg.com^
@@ -5450,9 +5455,7 @@
 ||ipv4.kkmh.com^
 ||irc.qubiankeji.com^
 ||ixav-cse.avlyun.com^
-||jiguang.cn^
 ||jp.ad.gameley.com^
-||jpush.cn^
 ||jpush.html5.qq.com^
 ||jpush.io^
 ||jswebcollects.kugou.com^
@@ -5678,6 +5681,8 @@
 ||sms.ads.oppomobile.com^
 ||sngmta.qq.com^
 ||ssapi.anythinktech.com^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp.cloooud.com^
 ||staging-notify.sec.miui.com^
 ||stat.dongqiudi.com^
@@ -5685,6 +5690,8 @@
 ||static-s.iqiyi.com^
 ||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
+||stats-ipv6.jpush.cn^
+||stats.jpush.cn^
 ||statsigapi.net^
 ||stg-data.ads.heytapmobi.com^
 ||stun.hitv.com^
@@ -5746,6 +5753,7 @@
 ||tracker-prd.aldi.com.cn^
 ||tracker.gitee.com^
 ||tracking-adnet.vivo.com.cn^
+||tsis.jpush.cn^
 ||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvapp.hpplay.cn^
@@ -5772,6 +5780,7 @@
 ||update0.aiclk.com^
 ||upgrade-update.hismarttv.com^
 ||uranus.jd.com^
+||user.jpush.cn^
 ||usr-api.aiclk.com^
 ||v.110route.cn^
 ||v.adintl.cn^
@@ -5936,6 +5945,7 @@
 ||ads.oppomobile.com^
 ||ads.union.jd.com^
 ||log.jd.com^
+||jpush.cn^
 ||jpushjd.m.jd.com^
 ||jpushoa.com^
 ||ad.a.yximgs.com^
@@ -6068,6 +6078,7 @@
 ||analytics.cherry-ai.com^
 ||cws-cctv.conviva.com^
 ||data-track.yingxiong.com^
+||jiguang.cn^
 ||gjfzpt.cn^
 ||bsccdn.net^
 ||kuiniuca.com^
@@ -17015,7 +17026,6 @@
 ||eu.vortex-win.data.microsoft.com^
 ||fd2.qchannel03.cn^
 ||g.doubleclick.net^
-||im64.jpush.cn^
 ||ios-dc.51y5.net^
 ||kmwatsonc.telemetry.microsoft.com^
 ||log.qchannel03.cn^
@@ -135239,7 +135249,6 @@
 ||stats.jjude.com^
 ||stats.jkdesa.com^
 ||stats.joaopedro.dev^
-||stats.jpush.cn^
 ||stats.jsbible.com^
 ||stats.jtrees.io^
 ||stats.jun-etan.com^

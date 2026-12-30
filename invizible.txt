@@ -1,6 +1,6 @@
 # Invizible规则 - 自动生成
-# 更新时间: 2026-12-30 19:29:31（北京时间）
-# 规则总数: 146741
+# 更新时间: 2026-12-31 02:56:03（北京时间）
+# 规则总数: 146750
 
 0.myikas.com block
 0.net.easyjet.com block
@@ -25630,6 +25630,7 @@ bjtlukksnzrlb.space block
 bjtvacwkzetxc.store block
 bjtvyfqp.acouguegbcompras.com block
 bju1b4zl.websphere.digital block
+bjuser.jpush.cn block
 bjuvux.andgino.jp block
 bjvhcjulwwnmk.space block
 bjxqoqvztoreb.site block
@@ -30357,6 +30358,8 @@ cdwqxjtpptrxm.online block
 cdyqc.com block
 ce.x-opt.io block
 ce2b8dz.com block
+ce3e75d5-ipv6.jpush.cn block
+ce3e75d5.jpush.cn block
 ce4f19e315.com block
 ce676egok5l3tvb.cfd block
 ce6b6837ab.com block
@@ -33661,6 +33664,7 @@ config.emb-api.com block
 config.htplayground.com block
 config.inmobi.com block
 config.ioam.de block
+config.jpush.cn block
 config.kuyun.com block
 config.mobisage.cn block
 config.push.sogou.com block
@@ -116256,7 +116260,9 @@ ssp-bidder.i-mobile.co.jp block
 ssp-landing.taptap.cn block
 ssp-monitor.adstarcharm.com block
 ssp-rtb.sape.ru block
+ssp-sdk-api.jiguang.cn block
 ssp-sdk-config.uc.cn block
+ssp-sdk-status.jiguang.cn block
 ssp-track.adn-plus.com.cn block
 ssp.08160.cn block
 ssp.1rtb.com block
@@ -117499,6 +117505,7 @@ stats-dc1.frz.io block
 stats-dev.brid.tv block
 stats-factory.digitregroup.io block
 stats-iobit-com.us-east-1.elasticbeanstalk.com block
+stats-ipv6.jpush.cn block
 stats-locations.com block
 stats-messages.gifs.com block
 stats-newyork1.bloxcms.com block
@@ -128542,6 +128549,7 @@ tshlbkef.net block
 tshmhp.icu block
 tshuxi.bbqguys.com block
 tsinkfxlfmihx.site block
+tsis.jpush.cn block
 tsiumwgouezfm.website block
 tsiwedgiefrenzic.cyou block
 tsiwoulukdlike.org block
@@ -131685,6 +131693,7 @@ user-node4.mintvoucher.coupons block
 user-red.com block
 user-signals.production-public.tubi.io block
 user.headlines.pw block
+user.jpush.cn block
 user.keio.ac.jp block
 user.tiankongzudui.com block
 user.userguiding.com block

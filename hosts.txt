@@ -1,6 +1,6 @@
 # Hosts规则 - 自动生成
-# 更新时间: 2026-12-30 19:29:31（北京时间）
-# 规则总数: 146741
+# 更新时间: 2026-12-31 02:56:03（北京时间）
+# 规则总数: 146750
 
 0.0.0.0 0.myikas.com
 0.0.0.0 0.net.easyjet.com
@@ -25630,6 +25630,7 @@
 0.0.0.0 bjtvacwkzetxc.store
 0.0.0.0 bjtvyfqp.acouguegbcompras.com
 0.0.0.0 bju1b4zl.websphere.digital
+0.0.0.0 bjuser.jpush.cn
 0.0.0.0 bjuvux.andgino.jp
 0.0.0.0 bjvhcjulwwnmk.space
 0.0.0.0 bjxqoqvztoreb.site
@@ -30357,6 +30358,8 @@
 0.0.0.0 cdyqc.com
 0.0.0.0 ce.x-opt.io
 0.0.0.0 ce2b8dz.com
+0.0.0.0 ce3e75d5-ipv6.jpush.cn
+0.0.0.0 ce3e75d5.jpush.cn
 0.0.0.0 ce4f19e315.com
 0.0.0.0 ce676egok5l3tvb.cfd
 0.0.0.0 ce6b6837ab.com
@@ -33661,6 +33664,7 @@
 0.0.0.0 config.htplayground.com
 0.0.0.0 config.inmobi.com
 0.0.0.0 config.ioam.de
+0.0.0.0 config.jpush.cn
 0.0.0.0 config.kuyun.com
 0.0.0.0 config.mobisage.cn
 0.0.0.0 config.push.sogou.com
@@ -116256,7 +116260,9 @@
 0.0.0.0 ssp-landing.taptap.cn
 0.0.0.0 ssp-monitor.adstarcharm.com
 0.0.0.0 ssp-rtb.sape.ru
+0.0.0.0 ssp-sdk-api.jiguang.cn
 0.0.0.0 ssp-sdk-config.uc.cn
+0.0.0.0 ssp-sdk-status.jiguang.cn
 0.0.0.0 ssp-track.adn-plus.com.cn
 0.0.0.0 ssp.08160.cn
 0.0.0.0 ssp.1rtb.com
@@ -117499,6 +117505,7 @@
 0.0.0.0 stats-dev.brid.tv
 0.0.0.0 stats-factory.digitregroup.io
 0.0.0.0 stats-iobit-com.us-east-1.elasticbeanstalk.com
+0.0.0.0 stats-ipv6.jpush.cn
 0.0.0.0 stats-locations.com
 0.0.0.0 stats-messages.gifs.com
 0.0.0.0 stats-newyork1.bloxcms.com
@@ -128542,6 +128549,7 @@
 0.0.0.0 tshmhp.icu
 0.0.0.0 tshuxi.bbqguys.com
 0.0.0.0 tsinkfxlfmihx.site
+0.0.0.0 tsis.jpush.cn
 0.0.0.0 tsiumwgouezfm.website
 0.0.0.0 tsiwedgiefrenzic.cyou
 0.0.0.0 tsiwoulukdlike.org
@@ -131685,6 +131693,7 @@
 0.0.0.0 user-red.com
 0.0.0.0 user-signals.production-public.tubi.io
 0.0.0.0 user.headlines.pw
+0.0.0.0 user.jpush.cn
 0.0.0.0 user.keio.ac.jp
 0.0.0.0 user.tiankongzudui.com
 0.0.0.0 user.userguiding.com
