@@ -1,5 +1,5 @@
 # Quantumult X 规则 - 自动生成
-# 更新时间: 2027-01-01 09:03:37（北京时间）
+# 更新时间: 2027-01-01 20:01:55（北京时间）
 
 DOMAIN,000123456789.online,reject
 DOMAIN,000123456789.site,reject
@@ -137956,6 +137956,8 @@ DOMAIN,ztstn.020kqy.com,reject
 DOMAIN,zz101.ufueng.cn,reject
 DOMAIN,vs1.szcu.u3.ucweb.com,reject
 DOMAIN,vs2.bjct.u3.ucweb.com,reject
+DOMAIN,xunlaot.com,reject
+DOMAIN,rqauqnr.com,reject
 DOMAIN,dstmsz.click,reject
 DOMAIN,usnorbert.com,reject
 DOMAIN,cloudflareinsights.com,reject

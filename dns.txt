@@ -1,5 +1,5 @@
 # DNS rules extracted from adblock.txt
-# Generated on 2027-01-01 09:03:36（北京时间）
+# Generated on 2027-01-01 20:01:55（北京时间）
 
 ||000123456789.online^
 ||000123456789.site^
@@ -138013,6 +138013,8 @@
 ||zz101.ufueng.cn^
 ||vs1.szcu.u3.ucweb.com^
 ||vs2.bjct.u3.ucweb.com^
+||xunlaot.com^
+||rqauqnr.com^
 ||dstmsz.click^
 ||usnorbert.com^
 ||cloudflareinsights.com^

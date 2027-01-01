@@ -1,6 +1,6 @@
 # Singbox规则 - 自动生成
-# 更新时间: 2027-01-01 09:03:39（北京时间）
-# 规则总数: 146750
+# 更新时间: 2027-01-01 20:01:58（北京时间）
+# 规则总数: 146752
 # 注意：本文件为旧版文本格式，sing-box 请使用 Singbox.json
 
 domain: 0.myikas.com, policy: reject
@@ -103837,6 +103837,7 @@ domain: rq44wt3c.a9uedmu5eum.ru, policy: reject
 domain: rq5aflxn.blu3field.ru, policy: reject
 domain: rq5pec.br-2-qin-5-pect.ru, policy: reject
 domain: rqaefhvkkxls.com, policy: reject
+domain: rqauqnr.com, policy: reject
 domain: rqbdyk.evo.com, policy: reject
 domain: rqbvgm.aleupominek.pl, policy: reject
 domain: rqcuizmakyyma.online, policy: reject
@@ -142483,6 +142484,7 @@ domain: xulixnionnxrs.website, policy: reject
 domain: xulizui6.com, policy: reject
 domain: xulnvruig.net, policy: reject
 domain: xulryfwligvot.site, policy: reject
+domain: xunlaot.com, policy: reject
 domain: xunqrutsl.com, policy: reject
 domain: xunuzotensoza.website, policy: reject
 domain: xunzbx.mon-abri-de-jardin.com, policy: reject
